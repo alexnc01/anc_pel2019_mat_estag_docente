@@ -1,0 +1,94 @@
+\documentclass{beamer}
+\usetheme{default}
+\usecolortheme{cormorant}
+\usepackage[brazil]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage{multirow}
+\usepackage{graphicx}
+
+\usepackage{minted}
+
+\title{Sobre Paralelismo e Redes Intra-chip}
+\subtitle{(melhor, só pão de forma)}
+\author{Alexandre N. Cardoso}
+
+\begin{document}
+\begin{frame}[plain]
+    \maketitle
+\end{frame}
+
+\begin{frame}{Agenda}
+\tableofcontents
+\end{frame}
+
+\section{Sobre Paralelismo}
+
+\begin{frame}{Serial x Paralelo}
+Qual animal seria o mais perigoso?
+	\begin{figure}
+		\centering
+		\includegraphics[width=0.49\linewidth]{figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlife}
+		\includegraphics[width=0.49\linewidth]{figuras/bees-4954665_960_720}
+		\label{fig:animais}
+	\end{figure}
+\end{frame}
+
+\begin{frame}{A "Era Pós-Moore"}
+	\begin{figure}
+		\centering
+		\includegraphics[width=0.95\linewidth]{figuras/42-years-processor-trend}
+		\caption[Evolução dos microprocessadores em cinco décadas]{Evolução dos microprocessadores em cinco décadas}
+		\label{fig:42-years-processor-trend}
+	\end{figure}	
+\end{frame}
+
+\begin{frame}{Máquinas Paralelas}
+	\begin{figure}
+		\centering
+		\includegraphics[width=0.95\linewidth]{figuras/theMatrixSmithClones}
+		\caption[Os clones do Agente Smith em "The Matrix - Reloaded"]{Os clones do Agente Smith em "The Matrix - Reloaded"}
+	\end{figure}
+\end{frame}
+
+\begin{frame}{Máquinas Paralelas - Conceito}
+(um diagrama para ilustrar o conceito geral de máquinas paralelas)
+\end{frame}
+
+\begin{frame}{Máquinas Paralelas - Topologia de Flynn}
+	\begin{center}
+		\begin{tabular}{*{4}{c}}
+			\cline{3-4}
+			\multicolumn{2}{c}{} & \multicolumn{2}{c}{instruções}  \\ 
+			\cline{3-4}
+			\multicolumn{2}{c}{} & única & múltiplas \\ 
+			\hline 
+			\multirow{4}{*}{\rotatebox{90}{dados}} & \multirow{2}{*}{únicos} & \tiny{Single Instruction, Single Data} & \tiny{Multiple Instructions, Single Data} \\ 
+			&  & SISD & MISD \\ 
+			\cline{2-4} 
+			&  \multirow{2}{*}{múltiplos} & \tiny{Single Instruction, Multiple Data} & \tiny{Multiple Instructions, Multiple Data} \\ 
+			&  & SIMD & MIMD \\ 
+			\hline 
+		\end{tabular} 
+	\end{center}
+\end{frame}
+
+\begin{frame}{Máquinas Paralelas - Lei de Amdahl}
+content...
+\end{frame}
+
+\begin{frame}{Máquinas Paralelas - Lei de Amdahl}
+content...
+\end{frame}
+
+%\begin{frame}[fragile]
+% \begin{minted}{R}
+%# Teste de R
+%teste <- c("huguinho", "zezinho", "fininho")
+%for (i in 1:3) {
+%	print(teste[i])
+%	}
+% \end{minted}
+%\end{frame}
+
+
+\end{document}

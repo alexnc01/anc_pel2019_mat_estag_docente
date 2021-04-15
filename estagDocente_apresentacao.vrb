@@ -1,0 +1,7 @@
+\begin{minted}{R}
+# Teste de R
+teste <- c("huguinho", "zezinho", "fininho")
+for (i in 1:3) {
+	print(teste[i])
+	}
+ \end{minted}
