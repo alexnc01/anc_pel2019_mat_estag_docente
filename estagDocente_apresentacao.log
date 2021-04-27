@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2019/dev/Debian) (preloaded format=pdflatex 2020.3.22)  20 APR 2021 09:56
+This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2019/dev/Debian) (preloaded format=pdflatex 2020.3.22)  27 APR 2021 11:53
 entering extended mode
  \write18 enabled.
  %&-line parsing enabled.
@@ -642,6 +642,13 @@ Package: amsthm 2017/10/31 v2.20.4
 \beamer@dimb=\dimen186
 )
 (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerouterthemedefault.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerthemeHannover.sty
+(/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerouterthemesidebar.sty
+\beamer@sidebarwidth=\dimen187
+\beamer@headheight=\dimen188
+)
+(/usr/share/texlive/texmf-dist/tex/latex/beamer/beamercolorthemeseahorse.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerinnerthemecircles.sty))
 (./beamercolorthemecormorant.sty)
 (/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
 Package: babel 2018/11/13 3.27 The Babel package
@@ -655,7 +662,7 @@ Language: portuges 2008/03/18 v1.2q Portuguese support from the babel system
 (/usr/share/texlive/texmf-dist/tex/generic/babel/babel.def
 File: babel.def 2018/11/13 3.27 Babel common definitions
 \babel@savecnt=\count156
-\U@D=\dimen187
+\U@D=\dimen189
 
 (/usr/share/texlive/texmf-dist/tex/generic/babel/txtbabel.def)
 LaTeX Info: Redefining \textlatin on input line 2003.
@@ -674,7 +681,7 @@ Package: multirow 2019/01/01 v2.4 Span multiple rows of a table
 \multirow@colwidth=\skip57
 \multirow@cntb=\count158
 \multirow@dima=\skip58
-\bigstrutjot=\dimen188
+\bigstrutjot=\dimen190
 )
 (/usr/share/texlive/texmf-dist/tex/latex/minted/minted.sty
 Package: minted 2017/07/19 v2.5 Yet another Pygments shim for LaTeX
@@ -705,16 +712,16 @@ Package: lineno 2005/11/02 line numbers on paragraphs v4.41
 \linenopenalty=\count162
 \output=\toks45
 \linenoprevgraf=\count163
-\linenumbersep=\dimen189
-\linenumberwidth=\dimen190
+\linenumbersep=\dimen191
+\linenumberwidth=\dimen192
 \c@linenumber=\count164
 \c@pagewiselinenumber=\count165
 \c@LN@truepage=\count166
 \c@internallinenumber=\count167
 \c@internallinenumbers=\count168
-\quotelinenumbersep=\dimen191
-\bframerule=\dimen192
-\bframesep=\dimen193
+\quotelinenumbersep=\dimen193
+\bframerule=\dimen194
+\bframesep=\dimen195
 \bframebox=\box55
 LaTeX Info: Redefining \\ on input line 3056.
 )
@@ -726,27 +733,27 @@ LaTeX Info: Redefining \\ on input line 3056.
 \c@FV@HighlightLinesStop=\count172
 \FV@LoopCount=\count173
 \FV@NCharsBox=\box57
-\FV@BreakIndent=\dimen194
+\FV@BreakIndent=\dimen196
 \FV@BreakIndentNChars=\count174
-\FV@BreakSymbolSepLeft=\dimen195
+\FV@BreakSymbolSepLeft=\dimen197
 \FV@BreakSymbolSepLeftNChars=\count175
-\FV@BreakSymbolSepRight=\dimen196
+\FV@BreakSymbolSepRight=\dimen198
 \FV@BreakSymbolSepRightNChars=\count176
-\FV@BreakSymbolIndentLeft=\dimen197
+\FV@BreakSymbolIndentLeft=\dimen199
 \FV@BreakSymbolIndentLeftNChars=\count177
-\FV@BreakSymbolIndentRight=\dimen198
+\FV@BreakSymbolIndentRight=\dimen256
 \FV@BreakSymbolIndentRightNChars=\count178
 \c@FancyVerbLineBreakLast=\count179
 \FV@LineBox=\box58
 \FV@LineIndentBox=\box59
-\FV@LineWidth=\dimen199
+\FV@LineWidth=\dimen257
 )
 (/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty
 Package: calc 2017/05/25 v4.3 Infix arithmetic (KKT,FJ)
 \calc@Acount=\count180
 \calc@Bcount=\count181
-\calc@Adimen=\dimen256
-\calc@Bdimen=\dimen257
+\calc@Adimen=\dimen258
+\calc@Bdimen=\dimen259
 \calc@Askip=\skip60
 \calc@Bskip=\skip61
 LaTeX Info: Redefining \setlength on input line 80.
@@ -781,10 +788,10 @@ Package: xstring 2019/02/06 v1.83 String manipulations (CT)
 (/usr/share/texlive/texmf-dist/tex/latex/framed/framed.sty
 Package: framed 2011/10/22 v 0.96: framed or shaded text with page breaks
 \OuterFrameSep=\skip63
-\fb@frw=\dimen258
-\fb@frh=\dimen259
-\FrameRule=\dimen260
-\FrameSep=\dimen261
+\fb@frw=\dimen260
+\fb@frh=\dimen261
+\FrameRule=\dimen262
+\FrameSep=\dimen263
 )
 (/usr/share/texlive/texmf-dist/tex/latex/float/float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
@@ -804,6 +811,18 @@ Package: float 2001/11/08 v1.3d Float enhancements (AL)
 )
 runsystem(mkdir -p _minted-estagDocente_apresentacao)...executed.
 
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphbox/graphbox.sty
+Package: graphbox 2018/01/17 v1.1 extension for graphicx to adjust containing b
+ox
+\Gin@box@box=\box63
+\Gin@box@width=\skip64
+\Gin@box@height=\skip65
+\Gin@box@raise=\skip66
+\Gin@box@hspace=\skip67
+\Gin@box@bwidth=\skip68
+\Gin@box@bheight=\skip69
+)
 runsystem(which pygmentize && touch estagDocente_apresentacao.aex)...executed.
 
 runsystem(rm estagDocente_apresentacao.aex)...executed.
@@ -812,20 +831,20 @@ runsystem(rm estagDocente_apresentacao.aex)...executed.
 (./estagDocente_apresentacao.aux)
 \openout1 = `estagDocente_apresentacao.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 14.
-LaTeX Font Info:    ... okay on input line 14.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 14.
-LaTeX Font Info:    ... okay on input line 14.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 14.
-LaTeX Font Info:    ... okay on input line 14.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 14.
-LaTeX Font Info:    ... okay on input line 14.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 14.
-LaTeX Font Info:    ... okay on input line 14.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 14.
-LaTeX Font Info:    ... okay on input line 14.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 14.
-LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -835,14 +854,14 @@ LaTeX Font Info:    ... okay on input line 14.
 * layout: <same size as paper>
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
 * modes: includehead includefoot 
-* h-part:(L,W,R)=(28.45274pt, 307.28987pt, 28.45274pt)
+* h-part:(L,W,R)=(59.22636pt, 290.74263pt, 14.22636pt)
 * v-part:(T,H,B)=(0.0pt, 273.14662pt, 0.0pt)
 * \paperwidth=364.19536pt
 * \paperheight=273.14662pt
-* \textwidth=307.28987pt
+* \textwidth=290.74263pt
 * \textheight=244.6939pt
-* \oddsidemargin=-43.81725pt
-* \evensidemargin=-43.81725pt
+* \oddsidemargin=-13.04362pt
+* \evensidemargin=-13.04362pt
 * \topmargin=-72.26999pt
 * \headheight=14.22636pt
 * \headsep=0.0pt
@@ -864,13 +883,13 @@ LaTeX Font Info:    ... okay on input line 14.
 (/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count189
-\scratchdimen=\dimen262
-\scratchbox=\box63
+\scratchdimen=\dimen264
+\scratchbox=\box64
 \nofMPsegments=\count190
 \nofMParguments=\count191
 \everyMPshowfont=\toks49
 \MPscratchCnt=\count192
-\MPscratchDim=\dimen263
+\MPscratchDim=\dimen265
 \MPnumerator=\count193
 \makeMPintoPDFobject=\count194
 \everyMPtoPDFconversion=\toks50
@@ -892,8 +911,8 @@ File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
 ABD: EveryShipout initializing macros
-\AtBeginShipoutBox=\box64
-Package hyperref Info: Link coloring OFF on input line 14.
+\AtBeginShipoutBox=\box65
+Package hyperref Info: Link coloring OFF on input line 16.
 
 (/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
 Package: nameref 2016/05/21 v2.44 Cross-referencing by name of section
@@ -903,66 +922,66 @@ Package: gettitlestring 2016/05/16 v1.5 Cleanup title references (HO)
 )
 \c@section@level=\count195
 )
-LaTeX Info: Redefining \ref on input line 14.
-LaTeX Info: Redefining \pageref on input line 14.
-LaTeX Info: Redefining \nameref on input line 14.
+LaTeX Info: Redefining \ref on input line 16.
+LaTeX Info: Redefining \pageref on input line 16.
+LaTeX Info: Redefining \nameref on input line 16.
 
 (./estagDocente_apresentacao.out) (./estagDocente_apresentacao.out)
 \@outlinefile=\write7
 \openout7 = `estagDocente_apresentacao.out'.
 
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> OT1/cmss/m/n on input line 14.
+(Font)                  OT1/cmr/m/n --> OT1/cmss/m/n on input line 16.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmr/bx/n --> OT1/cmss/bx/n on input line 14.
+(Font)                  OT1/cmr/bx/n --> OT1/cmss/bx/n on input line 16.
 \symnumbers=\mathgroup6
 \sympureletters=\mathgroup7
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `normal'
-(Font)                  OT1/cmss/m/n --> OT1/cmr/m/n on input line 14.
-LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 14.
+(Font)                  OT1/cmss/m/n --> OT1/cmr/m/n on input line 16.
+LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 16.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/cmr/bx/n --> OT1/cmss/bx/n on input line 14.
+(Font)                  OT1/cmr/bx/n --> OT1/cmss/bx/n on input line 16.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  OT1/cmr/bx/n --> OT1/cmss/bx/n on input line 14.
-LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 14.
+(Font)                  OT1/cmr/bx/n --> OT1/cmss/bx/n on input line 16.
+LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 16.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> OT1/cmss/m/n on input line 14.
+(Font)                  OT1/cmss/m/n --> OT1/cmss/m/n on input line 16.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> OT1/cmss/m/n on input line 14.
-LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 14.
+(Font)                  OT1/cmss/bx/n --> OT1/cmss/m/n on input line 16.
+LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 16.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/cmr/m/it --> OT1/cmss/m/it on input line 14.
+(Font)                  OT1/cmr/m/it --> OT1/cmss/m/it on input line 16.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmr/bx/it --> OT1/cmss/m/it on input line 14.
-LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 14.
+(Font)                  OT1/cmr/bx/it --> OT1/cmss/m/it on input line 16.
+LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 16.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 14.
+(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 16.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 14.
+(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 16.
 LaTeX Font Info:    Overwriting symbol font `numbers' in version `bold'
-(Font)                  OT1/cmss/m/n --> OT1/cmss/bx/n on input line 14.
+(Font)                  OT1/cmss/m/n --> OT1/cmss/bx/n on input line 16.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
-(Font)                  OT1/cmss/m/it --> OT1/cmss/bx/it on input line 14.
+(Font)                  OT1/cmss/m/it --> OT1/cmss/bx/it on input line 16.
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `bold'
-(Font)                  OT1/cmss/bx/n --> OT1/cmr/bx/n on input line 14.
+(Font)                  OT1/cmss/bx/n --> OT1/cmr/bx/n on input line 16.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> OT1/cmss/bx/n on input line 14.
+(Font)                  OT1/cmss/bx/n --> OT1/cmss/bx/n on input line 16.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/m/n --> OT1/cmss/bx/n on input line 14.
+(Font)                  OT1/cmss/m/n --> OT1/cmss/bx/n on input line 16.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmss/m/it --> OT1/cmss/bx/it on input line 14.
+(Font)                  OT1/cmss/m/it --> OT1/cmss/bx/it on input line 16.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> OT1/cmtt/bx/n on input line 14.
-LaTeX Font Info:    Redeclaring symbol font `pureletters' on input line 14.
+(Font)                  OT1/cmtt/m/n --> OT1/cmtt/bx/n on input line 16.
+LaTeX Font Info:    Redeclaring symbol font `pureletters' on input line 16.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `normal'
 (Font)                  OT1/cmss/m/it --> OT1/mathkerncmss/m/sl on input line 1
-4.
+6.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
 (Font)                  OT1/cmss/bx/it --> OT1/mathkerncmss/m/sl on input line 
-14.
+16.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
 (Font)                  OT1/mathkerncmss/m/sl --> OT1/mathkerncmss/bx/sl on inp
-ut line 14.
+ut line 16.
 
 (/usr/share/texlive/texmf-dist/tex/latex/translator/translator-basic-dictionary
 -English.dict
@@ -994,32 +1013,32 @@ ao.toc) [2
 
 ]
 <figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlife.jpg
-, id=101, 883.3pt x 591.20876pt>
+, id=144, 883.3pt x 591.20876pt>
 File: figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlif
 e.jpg Graphic file (type jpg)
 <use figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlife
 .jpg>
 Package pdftex.def Info: figuras/bison-european-bison-animal-large-wild-anger-b
-ull-animals-wildlife.jpg  used on input line 37.
-(pdftex.def)             Requested size: 150.57372pt x 100.77478pt.
-<figuras/bees-4954665_960_720.jpg, id=102, 963.6pt x 642.4pt>
+ull-animals-wildlife.jpg  used on input line 39.
+(pdftex.def)             Requested size: 142.46548pt x 95.3531pt.
+<figuras/bees-4954665_960_720.jpg, id=145, 963.6pt x 642.4pt>
 File: figuras/bees-4954665_960_720.jpg Graphic file (type jpg)
 <use figuras/bees-4954665_960_720.jpg>
 Package pdftex.def Info: figuras/bees-4954665_960_720.jpg  used on input line 3
-7.
-(pdftex.def)             Requested size: 150.57372pt x 100.37476pt.
+9.
+(pdftex.def)             Requested size: 142.46548pt x 94.97372pt.
  [3
 
  <./figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlife.
 jpg> <./figuras/bees-4954665_960_720.jpg>] [4
 
 ]
-<figuras/42-years-processor-trend.png, id=154, 380.1402pt x 240.9pt>
+<figuras/42-years-processor-trend.png, id=222, 380.1402pt x 240.9pt>
 File: figuras/42-years-processor-trend.png Graphic file (type png)
 <use figuras/42-years-processor-trend.png>
 Package pdftex.def Info: figuras/42-years-processor-trend.png  used on input li
-ne 53.
-(pdftex.def)             Requested size: 291.92444pt x 185.00099pt.
+ne 55.
+(pdftex.def)             Requested size: 276.2046pt x 175.03949pt.
  [5
 
  <./figuras/42-years-processor-trend.png>] [6
@@ -1030,29 +1049,79 @@ ne 53.
 
 ] [9
 
-] [10
+]
+<figuras/speedUp01.png, id=412, 569.9694pt x 455.301pt>
+File: figuras/speedUp01.png Graphic file (type png)
+<use figuras/speedUp01.png>
+Package pdftex.def Info: figuras/speedUp01.png  used on input line 86.
+(pdftex.def)             Requested size: 232.59499pt x 185.79926pt.
+ [10
 
-] [11
+ <./figuras/speedUp01.png
+
+pdfTeX warning: /usr/bin/pdflatex (file ./figuras/speedUp01.png): large interla
+ced PNG might cause out of memory (use non-interlaced PNG to fix this)
+>]
+<figuras/nn_dense.png, id=453, 570.13pt x 632.3625pt>
+File: figuras/nn_dense.png Graphic file (type png)
+<use figuras/nn_dense.png>
+Package pdftex.def Info: figuras/nn_dense.png  used on input line 96.
+(pdftex.def)             Requested size: 127.92746pt x 141.88945pt.
+<figuras/Rosenblattperceptron.png, id=454, 192.72pt x 91.542pt>
+File: figuras/Rosenblattperceptron.png Graphic file (type png)
+<use figuras/Rosenblattperceptron.png>
+Package pdftex.def Info: figuras/Rosenblattperceptron.png  used on input line 9
+6.
+(pdftex.def)             Requested size: 156.99905pt x 74.57465pt.
+ [11
+
+ <./figuras/nn_dense.png> <./figuras/Rosenblattperceptron.png>] [12
 
 ]
-LaTeX Font Info:    Try loading font information for U+msa on input line 104.
+[13
 
-(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
+] [14
+
+]
+LaTeX Font Info:    Try loading font information for U+msa on input line 129.
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Try loading font information for U+msb on input line 104.
+LaTeX Font Info:    Try loading font information for U+msb on input line 129.
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 LaTeX Font Info:    Try loading font information for OT1+mathkerncmss on input 
-line 104.
+line 129.
 
 (/usr/share/texlive/texmf-dist/tex/latex/sansmathaccent/ot1mathkerncmss.fd
 File: ot1mathkerncmss.fd 2013/03/27 Fontinst v1.933 font definitions for OT1/ma
 thkerncmss.
 )
-[12
+[15
+
+] [16
+
+] [17
+
+] [18
+
+] [19
+
+] [20
+
+] [21
+
+] [22
+
+] [23
+
+] [24
+
+] [25
+
+] [26
 
 ]
 \tf@nav=\write8
@@ -1064,30 +1133,32 @@ thkerncmss.
 \tf@snm=\write10
 \openout10 = `estagDocente_apresentacao.snm'.
 
-Package atveryend Info: Empty hook `BeforeClearDocument' on input line 134.
-Package atveryend Info: Empty hook `AfterLastShipout' on input line 134.
- (./estagDocente_apresentacao.aux)
-Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 134.
-Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 134.
+Package atveryend Info: Empty hook `BeforeClearDocument' on input line 200.
+Package atveryend Info: Empty hook `AfterLastShipout' on input line 200.
+
+(./estagDocente_apresentacao.aux)
+Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 200.
+Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 200.
 Package rerunfilecheck Info: File `estagDocente_apresentacao.out' has not chang
 ed.
-(rerunfilecheck)             Checksum: DA86B5769CA2CFCE69980E9DA5254F48;427.
+(rerunfilecheck)             Checksum: EF9674D7A5FBBF418CDEEF615418C9D8;778.
  ) 
 Here is how much of TeX's memory you used:
- 20393 strings out of 492615
- 391497 string characters out of 6131390
- 529852 words of memory out of 5000000
- 23807 multiletter control sequences out of 15000+600000
- 10695 words of font info for 39 fonts, out of 8000000 for 9000
+ 20684 strings out of 492615
+ 398693 string characters out of 6131390
+ 535020 words of memory out of 5000000
+ 24043 multiletter control sequences out of 15000+600000
+ 11054 words of font info for 40 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 56i,14n,71p,810b,575s stack positions out of 5000i,500n,10000p,200000b,80000s
+ 56i,16n,94p,811b,625s stack positions out of 5000i,500n,10000p,200000b,80000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmss10.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmss12.pfb></usr/shar
-e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmss8.pfb>
-Output written on estagDocente_apresentacao.pdf (12 pages, 362778 bytes).
+e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmss8.pfb></usr/share/texli
+ve/texmf-dist/fonts/type1/public/amsfonts/cm/cmssi12.pfb>
+Output written on estagDocente_apresentacao.pdf (26 pages, 888851 bytes).
 PDF statistics:
- 379 PDF objects out of 1000 (max. 8388607)
- 348 compressed objects within 4 object streams
- 33 named destinations out of 1000 (max. 500000)
- 106 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1084 PDF objects out of 1200 (max. 8388607)
+ 1025 compressed objects within 11 object streams
+ 68 named destinations out of 1000 (max. 500000)
+ 161 words of extra memory for PDF output out of 10000 (max. 10000000)
 

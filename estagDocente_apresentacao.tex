@@ -1,11 +1,13 @@
 \documentclass{beamer}
-\usetheme{default}
+\usetheme{Hannover}
 \usecolortheme{cormorant}
 \usepackage[brazil]{babel}
 \usepackage[utf8]{inputenc}
 \usepackage{multirow}
 \usepackage{graphicx}
 \usepackage{minted}
+\usepackage{graphbox}
+
 
 \title{Sobre Paralelismo e Redes Intra-chip}
 \subtitle{(melhor, só pão de forma)}
@@ -30,8 +32,8 @@
 Qual animal seria o mais perigoso?
 	\begin{figure}
 		\centering
-		\includegraphics[width=0.49\linewidth]{figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlife}
-		\includegraphics[width=0.49\linewidth]{figuras/bees-4954665_960_720}
+		\includegraphics[align=c,width=0.49\linewidth]{figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlife}
+		\includegraphics[align=c,width=0.49\linewidth]{figuras/bees-4954665_960_720}
 		\label{fig:animais}
 	\end{figure}
 \end{frame}
@@ -63,7 +65,7 @@ content...
 content...
 \end{frame}
 
-\begin{frame}{Elemento Processador: um "Computador Completo"}
+\begin{frame}{Elemento Processador: "Computador Completo"}
 content...
 \end{frame}
 
@@ -74,8 +76,31 @@ content...
 
 \subsection{Programação Paralela}
 
+\begin{frame}{O que é "paralelizar"?}
+	\begin{figure}
+		\centering
+		\includegraphics[width=0.8\linewidth]{figuras/speedUp01}
+		\caption[``Paralelizando'' trechos ``caros'' do seu programa.]{``Paralelizando'' trechos ``caros'' do seu programa.}
+		\label{speedup01}
+	\end{figure}
+\end{frame}
+
+\begin{frame}{O que é "paralelizar"?}
+\begin{figure}
+	\centering
+	\includegraphics[align=c,width=0.44\linewidth]{figuras/nn_dense}
+	\includegraphics[align=c,width=0.54\linewidth]{figuras/Rosenblattperceptron}
+	\caption[Alguns problemas são ``embaraçosamente paralelos''.]{Alguns problemas são ``embaraçosamente paralelos''.}
+	\label{nn_dense}
+\end{figure}
+\end{frame}
+
 \begin{frame}{Multiprocessamento e Paralelismo - Conceito}
 (um diagrama para ilustrar o conceito geral de máquinas paralelas)
+\end{frame}
+
+\begin{frame}{Estratégias de Comunicação}
+(como abordar..?)
 \end{frame}
 
 \begin{frame}{Máquinas Paralelas - Lei de Amdahl}
@@ -106,17 +131,58 @@ content...
 
 \subsection{System(s) on Chip(s)}
 
+\begin{frame}{MPSoCs}
+content...
+\end{frame}
 
 \subsection{Esquemas clássicos de interconexão}
 
+\begin{frame}{Conexões Ponto a Ponto}
+content...
+\end{frame}
+
+\begin{frame}{Barramentos}
+content...
+\end{frame}
 
 \section{Sobre Redes Intra-chip}
+
+\begin{frame}{Redes de Comutação de Pacotes (\textit{intra-chip?!})}
+content...
+\end{frame}
 
 
 \subsection{Network(s) on Chip(s)}
 
+\begin{frame}{Redes Intra-chip - Vantagens}
+content...
+\end{frame}
+
+\begin{frame}{Redes Intra-chip - Vantagens}
+content...
+\end{frame}
+
+\begin{frame}{Redes Intra-chip - Topologias}
+content...
+\end{frame}
+
+\begin{frame}{Redes Intra-chip - Nós x Recursos}
+content...
+\end{frame}
+
+\begin{frame}{Redes Intra-chip - Roteadores?}
+mensagens, pacotes, flits etc. - definições, estruturas e exemplos
+\end{frame}
+
+\begin{frame}{Redes Intra-chip - Roteadores?}
+content...
+\end{frame}
 
 \section{Demonstração}
+
+\begin{frame}{Prática}
+MEMPHIS
+\end{frame}
 
 
 
