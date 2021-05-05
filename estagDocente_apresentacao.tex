@@ -1,4 +1,4 @@
-\documentclass{beamer}
+\documentclass[tikz]{beamer}
 \usetheme{Hannover}
 \usecolortheme{cormorant}
 \usepackage[brazil]{babel}
@@ -8,6 +8,8 @@
 \usepackage{minted}
 \usepackage{graphbox}
 
+\usepackage{tikz}
+\usetikzlibrary{positioning, calc}
 
 \title{Sobre Paralelismo e Redes Intra-chip}
 \subtitle{(melhor, só pão de forma)}
@@ -28,6 +30,7 @@
 
 \subsection{Processamento Serial x Processamento Paralelo}
 
+
 \begin{frame}{Serial x Paralelo}
 Qual animal seria o mais perigoso?
 	\begin{figure}
@@ -38,12 +41,14 @@ Qual animal seria o mais perigoso?
 	\end{figure}
 \end{frame}
 
+
 \begin{frame}{Processamento: Serial x Paralelo}
 content...
 \end{frame}
 
 
 \subsection{A Era Pós-Moore}
+
 
 \begin{frame}{A "Era Pós-Moore"}
 	\begin{figure}
@@ -57,17 +62,21 @@ content...
 
 \subsection{Máquinas Paralelas}
 
+
 \begin{frame}{Sistemas Distribuídos x Máquinas Paralelas}
 content...
 \end{frame}
+
 
 \begin{frame}{Elemento Processador: Conceito}
 content...
 \end{frame}
 
+
 \begin{frame}{Elemento Processador: "Computador Completo"}
 content...
 \end{frame}
+
 
 \begin{frame}{Elemento Processador: Comunicação}
 content...
@@ -75,6 +84,7 @@ content...
 
 
 \subsection{Programação Paralela}
+
 
 \begin{frame}{O que é "paralelizar"?}
 	\begin{figure}
@@ -85,23 +95,77 @@ content...
 	\end{figure}
 \end{frame}
 
+
+\begin{frame}{O que é "paralelizar"?}
+	\begin{figure}
+		\centering		
+		\begin{tikzpicture}
+			[
+			node distance=3mm and 20mm, >=stealth, auto,
+			circulogrande/.style={circle, draw=black!10, fill=black!90, very thick, minimum size=7mm},
+			circulopequeno/.style={circle, draw=black!10, fill=black!90, very thick, minimum size=3mm},
+			quadrado/.style={rectangle, draw=black!10, fill=black!90, very thick, minimum size=7mm},
+			]
+			
+			\node[circulogrande, label={[align=center] \scriptsize f.transferência}]  (combinador)                              {\Huge $\Sigma$};
+			\node[quadrado, label={[align=center] \scriptsize f.ativação}]       (ativacao)  [right=10mm of combinador]      {\Huge $\varphi$};
+			\node[circulopequeno, label={[align=center] \scriptsize pesos}] (w1j)          [above left=of combinador] {$w_{1j}$};
+			\node[circulopequeno] (w2j)          [below=of w1j] {$w_{2j}$};
+			\node[circulopequeno] (w3j)          [below=of w2j] {$w_{3j}$};
+			\node[circulopequeno] (wnj)          [below=7mm of w3j] {$w_{nj}$};
+			\node at ($(w3j)!.45!(wnj)$) {\vdots};
+			\node[draw=none,fill=none] (x1) [left=10mm of w1j] {$x_1$};
+			\node[draw=none,fill=none] (x2) [left=10mm of w2j] {$x_2$};
+			\node[draw=none,fill=none] (x3) [left=10mm of w3j] {$x_3$};
+			\node[draw=none,fill=none] (xn) [left=10mm of wnj] {$x_n$};
+			\node at ($(x3)!.45!(xn)$) {\vdots};
+			\node[draw=none,fill=none, label=below: \scriptsize (bias)] (tetaj) [below=10mm of combinador] {$x_0 \cdot \theta_j$};
+			\node[draw=none,fill=none, label=below: \scriptsize (saída)] (yj) [right=10mm of ativacao] {$y_j$};
+			
+			\draw[->] (combinador) -- (ativacao);
+			\draw[->] (w1j) -- (combinador);
+			\draw[->] (w2j) -- (combinador);
+			\draw[->] (w3j) -- (combinador);
+			\draw[->] (wnj) -- (combinador);
+			
+			\draw[->] (x1) -- (w1j);
+			\draw[->] (x2) -- (w2j);
+			\draw[->] (x3) -- (w3j);
+			\draw[->] (xn) -- (wnj);
+			
+			\draw[->] (tetaj) -- (combinador);
+			\draw[->] (ativacao) -- (yj);
+			
+			
+		\end{tikzpicture}	
+		
+		%\includegraphics[width=0.54\linewidth]{figuras/Rosenblattperceptron}
+		
+		\caption[Um Perceptron de Rosenblatt]{Um Perceptron de Rosenblatt}
+		\label{rosenblatt_perceptron}
+	\end{figure}
+\end{frame}
+
+
 \begin{frame}{O que é "paralelizar"?}
 \begin{figure}
 	\centering
-	\includegraphics[align=c,width=0.44\linewidth]{figuras/nn_dense}
-	\includegraphics[align=c,width=0.54\linewidth]{figuras/Rosenblattperceptron}
-	\caption[Alguns problemas são ``embaraçosamente paralelos''.]{Alguns problemas são ``embaraçosamente paralelos''.}
+	\includegraphics[width=0.60\linewidth]{figuras/nn_dense}	
+	\caption[Vários Perceptrons formando uma rede. Alguns problemas são ``embaraçosamente paralelos''.]{Vários Perceptrons formando uma rede. Alguns problemas são ``embaraçosamente paralelos''.}
 	\label{nn_dense}
 \end{figure}
 \end{frame}
+
 
 \begin{frame}{Multiprocessamento e Paralelismo - Conceito}
 (um diagrama para ilustrar o conceito geral de máquinas paralelas)
 \end{frame}
 
+
 \begin{frame}{Estratégias de Comunicação}
 (como abordar..?)
 \end{frame}
+
 
 \begin{frame}{Máquinas Paralelas - Lei de Amdahl}
 content...
@@ -109,6 +173,7 @@ content...
 
 
 \subsection{Taxonomia de Flynn}
+
 
 \begin{frame}{Paralelismo - Taxonomia de Flynn}
 	\begin{center}
@@ -131,21 +196,27 @@ content...
 
 \subsection{System(s) on Chip(s)}
 
+
 \begin{frame}{MPSoCs}
 content...
 \end{frame}
 
+
 \subsection{Esquemas clássicos de interconexão}
+
 
 \begin{frame}{Conexões Ponto a Ponto}
 content...
 \end{frame}
 
+
 \begin{frame}{Barramentos}
 content...
 \end{frame}
 
+
 \section{Sobre Redes Intra-chip}
+
 
 \begin{frame}{Redes de Comutação de Pacotes (\textit{intra-chip?!})}
 content...
@@ -154,31 +225,39 @@ content...
 
 \subsection{Network(s) on Chip(s)}
 
-\begin{frame}{Redes Intra-chip - Vantagens}
-content...
-\end{frame}
 
 \begin{frame}{Redes Intra-chip - Vantagens}
 content...
 \end{frame}
+
+
+\begin{frame}{Redes Intra-chip - Vantagens}
+content...
+\end{frame}
+
 
 \begin{frame}{Redes Intra-chip - Topologias}
 content...
 \end{frame}
 
+
 \begin{frame}{Redes Intra-chip - Nós x Recursos}
 content...
 \end{frame}
+
 
 \begin{frame}{Redes Intra-chip - Roteadores?}
 mensagens, pacotes, flits etc. - definições, estruturas e exemplos
 \end{frame}
 
+
 \begin{frame}{Redes Intra-chip - Roteadores?}
 content...
 \end{frame}
 
+
 \section{Demonstração}
+
 
 \begin{frame}{Prática}
 MEMPHIS
