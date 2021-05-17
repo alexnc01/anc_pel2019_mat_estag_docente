@@ -7,18 +7,23 @@
 \usepackage{graphicx}
 \usepackage{minted}
 \usepackage{graphbox}
+\usepackage{ragged2e}
+\usepackage{url}
 
 \usepackage{tikz}
 \usetikzlibrary{positioning, calc}
 
 \title{Sobre Paralelismo e Redes Intra-chip}
-\subtitle{(melhor, só pão de forma)}
-\author{Alexandre N. Cardoso}
+\author[Alexandre N. Cardoso]{\includegraphics[height=3.7cm]{figuras/Bolota2021}\\Alexandre N. Cardoso}
+
 
 \begin{document}
+
+
 \begin{frame}[plain]
     \maketitle
 \end{frame}
+
 
 \begin{frame}{Agenda}
 \tableofcontents
@@ -32,7 +37,7 @@
 
 
 \begin{frame}{Serial x Paralelo}
-Qual animal seria o mais perigoso?
+Provocação: qual animal seria o mais perigoso?
 	\begin{figure}
 		\centering
 		\includegraphics[align=c,width=0.49\linewidth]{figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlife}
@@ -42,12 +47,119 @@ Qual animal seria o mais perigoso?
 \end{frame}
 
 
+\begin{frame}{Motivação}
+
+{\Large Demandas por computação paralela:}
+\begin{itemize}
+	\item Inteligência Artificial
+	\item Ciência de Dados
+	\item Modelagem e Simulação de Sistemas (vários)
+	\item Criptografia
+	\item Internet das Coisas
+	\item Alta Disponibilidade e Tolerância a Falhas
+	\item Multimídia
+	\item Microsserviços
+	\item ...
+\end{itemize}
+\vfill
+Provocação: ``Tem mercado..?''
+\end{frame}
+
+
+\begin{frame}{Motivação}
+
+{\Large As dificuldades:}
+\begin{itemize}
+	\item Computação / Tempo: demanda (eternamente) crescente.
+	\begin{itemize}
+		\item Velocidade: ``quero resolver um problema mais rapidamente.''
+		\item Escalabilidade:
+			\begin{itemize}
+				\item ``Quero resolver uma versão maior de um problema.''
+				\item ``Quero resolver um problema impraticável até então.''
+			\end{itemize}
+		\item Escopo crescente: problemas novos.
+	\end{itemize}
+	\vfill
+	\item Máquinas sequenciais: mais eficientes e produzidas em grande escala.
+	\item Gargalo de Von Neumann: banda passante das memórias.
+	\item Limite de Flynn: ``teto teórico'' para o \textit{clock}.
+	\item Lei de Moore: esgota-se por limitações físicas.
+	\item Arquiteturas paralelas: a comunicação é crítica.
+\end{itemize}
+\end{frame}
+
+
 \begin{frame}{Processamento: Serial x Paralelo}
-content...
+\begin{figure}
+	\centering
+	\includegraphics[width=0.9\linewidth]{figuras/speedUp00}
+	\caption[Paralelizando etapas do processo sem interdependência]{Paralelizando tarefas sem interdependência}
+	\label{fig:speedup00}
+\end{figure}
+
+\end{frame}
+
+
+\begin{frame}{Processamento: Serial x Paralelo}
+
+\begin{figure}
+	\centering
+	\includegraphics[height=0.75\textheight]{figuras/ProcParalelo_alocTarefas}
+	\caption[Alocação de tarefas em diferentes unidades de processamento]{Alocação de tarefas em diferentes unidades de processamento}
+\end{figure}
+
+\end{frame}
+
+
+\begin{frame}{Processamento: Serial x Paralelo}
+\begin{figure}
+	\centering
+	\includegraphics[width=0.70\linewidth]{figuras/pipeline}
+	\caption[Processamento paralelo: Pipeline]{Processamento paralelo: Pipeline}
+	\label{fig:pipeline}
+\end{figure}
+\vfill
+\begin{itemize}
+	\item Em quanto tempo será entregue o primeiro resultado
+	\item E em quanto tempo depois, entrega-se os demais..?
+\end{itemize}
 \end{frame}
 
 
 \subsection{A Era Pós-Moore}
+
+
+\begin{frame}{Moore \& Dennard}
+\justify
+{\Large Lei de Moore (1965):}\\
+``O número de componentes que se pode colocar em um circuito integrado dobra (sem custo em área) a cada um ou dois anos.''\\
+\vfill
+Implica dizer que os transistores poderiam ser reduzidos mais e mais, permitindo mais componentes por pastilha.\\
+\vfill
+
+\begin{figure}
+	\centering
+	\includegraphics[height=0.3\textheight]{figuras/Row_of_2_nm_nanosheet_devices}
+	\caption[IBM, FinFETs @ 2nm]{\href{https://singularityhub.com/2021/05/09/ibms-next-generation-chip-tech-shows-off-next-step-in-moores-law/}{IBM, FinFETs @ 2nm}}
+	\label{fig:rowof2nmnanosheetdevices}
+\end{figure}
+
+\end{frame}
+
+
+\begin{frame}{Moore \& Dennard}
+\justify
+{\Large Escalonamento de Dennard (1974):}\\
+\begin{itemize}
+	\item ``A potência dissipada pelos transistores diminui proporcionalmente com as suas dimensões.'' 
+	\item Se poderia, assim, aumentar a frequência do \textit{clock} sem um incremento em potência dissipada conjugado.
+\end{itemize}
+\vfill
+\hrulefill
+\vfill
+\textbf{Na década de 2000, o Escalonamento de Dennard esgotou-se por limitações físicas dos materiais usados na construção dos transistores (\textit{clocks} de 3-4GHz).}
+\end{frame}
 
 
 \begin{frame}{A "Era Pós-Moore"}
@@ -64,12 +176,51 @@ content...
 
 
 \begin{frame}{Sistemas Distribuídos x Máquinas Paralelas}
-content...
+\justify
+	{\Large Sistemas Distribuídos:}\\
+	Sistema cujos componentes se encontram em diferentes máquinas, eventualmente executando um sistema operacional próprio e conectadas por uma rede de comunicação, permitindo que interajam por meio de trocas de mensagens, sem partilha de memória ou sincronização por um \textit{clock} comum. \\ Ex.: servidores em \textit{cluster}.
+	\vfill
+	\begin{figure}
+		\centering
+		\includegraphics[height=0.3\textheight]{figuras/inpe-DSC00561}
+		\caption[Um \textit{cluster} de computadores pode ser considerado um sistema distribuído. Fonte: INPE]{Um \textit{cluster} de computadores pode ser considerado um sistema distribuído. Fonte: INPE}
+		\label{fig:inpe-dsc00561}
+	\end{figure}
+	
+	
+\end{frame}
+
+
+\begin{frame}{Sistemas Distribuídos x Máquinas Paralelas}
+\justify
+{\Large Máquinas Paralelas:}\\
+Sistema cujos componentes se encontram em diferentes elementos processadores, à semelhança de um Sistema Distribuído, porém comunicando-se por abordagens que não necessariamente consistiriam em troca de mensagens e partilhando mecanismos de memória e sincronização. \\ Ex.: certos microprocessadores, GPUs etc.
+
+\begin{figure}
+	\centering
+	\includegraphics[height=0.35\textheight]{figuras/xeon-phi-processor-block-diagram_invertedColors}
+	\caption[Diagrama em blocos de um processador Xeon Phi. Fonte: INTEL]{Diagrama em blocos de um processador Xeon Phi. Fonte: INTEL}
+	\label{fig:xeon-phi-processor-block-diagraminvertedcolors}
+\end{figure}
+
+
 \end{frame}
 
 
 \begin{frame}{Elemento Processador: Conceito}
-content...
+
+{\Large Elemento Processador (\textit{Processing Unit - PE})}
+
+\vfill
+
+Definições várias:
+
+\begin{itemize}
+	\item Um elemento de \textit{hardware} que execute um programa.
+	\item Um circuito eletrônico que efetue computações sobre um conjunto de dados.
+	\item Um artefato que consiste em uma Unidade Central de Processamento (CPU), um sistema de Memória e uma Interface de Entrada e Saída (I/O).
+\end{itemize}
+
 \end{frame}
 
 
@@ -96,6 +247,11 @@ content...
 \end{frame}
 
 
+\begin{frame}{Máquinas Paralelas - Lei de Amdahl}
+content...
+\end{frame}
+
+
 \begin{frame}{O que é "paralelizar"?}
 	\begin{figure}
 		\centering		
@@ -119,7 +275,7 @@ content...
 			\node[draw=none,fill=none] (x3) [left=10mm of w3j] {$x_3$};
 			\node[draw=none,fill=none] (xn) [left=10mm of wnj] {$x_n$};
 			\node at ($(x3)!.45!(xn)$) {\vdots};
-			\node[draw=none,fill=none, label=below: \scriptsize (bias)] (tetaj) [below=10mm of combinador] {$x_0 \cdot \theta_j$};
+			\node[draw=none,fill=none, label=below: \scriptsize (bias)] (tetaj) [below=10mm of combinador] {$x_0 \cdot w_{0j}$};
 			\node[draw=none,fill=none, label=below: \scriptsize (saída)] (yj) [right=10mm of ativacao] {$y_j$};
 			
 			\draw[->] (combinador) -- (ativacao);
@@ -163,12 +319,20 @@ content...
 
 
 \begin{frame}{Estratégias de Comunicação}
-(como abordar..?)
+\begin{itemize}
+	\item Compartilhamento de Memória
+	\item Troca de Mensagens
+\end{itemize}
 \end{frame}
 
 
-\begin{frame}{Máquinas Paralelas - Lei de Amdahl}
-content...
+\begin{frame}{Comunicação :: Compartilhamento de Memória}
+
+\end{frame}
+
+
+\begin{frame}{Comunicação :: Troca de Mensagens}
+
 \end{frame}
 
 
@@ -191,6 +355,53 @@ content...
 			\hline 
 		\end{tabular} 
 	\end{center}
+\end{frame}
+
+
+\begin{frame}{Paralelismo - Taxonomia de Flynn}
+	\begin{figure}
+		\centering
+		\includegraphics[height=0.6\textheight]{figuras/SISD}
+		\caption[Os computadores pessoais eram, predominantemente e até 2010, SISD.]{Os computadores pessoais eram, predominantemente e  até 2010, SISD.}
+		\label{fig:sisd}
+	\end{figure}
+\end{frame}
+
+\begin{frame}{Paralelismo - Taxonomia de Flynn}
+	\begin{figure}
+		\centering
+		\includegraphics[height=0.6\textheight]{figuras/SIMD}
+		\caption[De certa maneira, uma GPU pode ser considerada uma arquitetura SIMD.]{De certa maneira, uma GPU pode ser considerada uma arquitetura SIMD.}
+		\label{fig:simd}
+	\end{figure}
+\end{frame}
+
+\begin{frame}{Paralelismo - Taxonomia de Flynn}
+\begin{figure}
+	\centering
+	\includegraphics[height=0.6\textheight]{figuras/MISD}
+	\caption[Arquiteturas MISD são comuns em, porém não limitadas a, cenários de multimídia ou que demandam tolerância a falhas.]{Arquiteturas MISD são comuns em, porém não limitadas a, cenários de multimídia ou que demandam tolerância a falhas.}
+	\label{fig:misd}
+\end{figure}
+\end{frame}
+
+\begin{frame}{Paralelismo - Taxonomia de Flynn}
+\begin{figure}
+	\centering
+	\includegraphics[height=0.6\textheight]{figuras/MIMD}
+	\caption[Computadores modernos e sistemas distribuídos, em geral, podem ser entendidos como arquiteturas MIMD.]{Computadores modernos e sistemas distribuídos, em geral, podem ser entendidos como arquiteturas MIMD.}
+	\label{fig:mimd}
+\end{figure}
+\end{frame}
+
+
+\begin{frame}{Paralelismo - Taxonomia de Flynn}
+\begin{figure}
+	\centering
+	\includegraphics[width=0.8\linewidth]{figuras/brinquedao}
+	\caption[Nem todas as arquiteturas são naturalmente acomodadas em uma classe na Taxonomia de Flynn.]{Nem todas as arquiteturas são naturalmente acomodadas em uma classe na Taxonomia de Flynn.}
+	\label{fig:pipeline_brinquedao}
+\end{figure}
 \end{frame}
 
 
@@ -264,6 +475,26 @@ MEMPHIS
 \end{frame}
 
 
+\section{Referências}
+
+\begin{frame}
+\begin{itemize}
+	\item Mourelle, Luiza (Profª.): curso de Arquitetura de Computadores (2021)
+	\item Bentes, Cristiana (Profª.): curso de Microcomputadores e Microprocessadores (2016)
+	\item Stenström, Per (D.Sc.): "Efficient Computing in the Post-Moore Era" (2017)
+\end{itemize}
+\end{frame}
+
+
+\section*{:: fim ::}
+
+\begin{frame}
+\begin{center}
+	\Large Obrigado \\
+	\vspace{0.5cm}
+	\includegraphics[height=0.3\textheight]{figuras/logo_uerj_cinza}
+\end{center}
+\end{frame}
 
 %\begin{frame}[fragile]
 % \begin{minted}{R}
