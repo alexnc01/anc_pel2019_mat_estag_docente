@@ -8,6 +8,8 @@
 \beamer@slide {speedup01}{17}
 \beamer@slide {rosenblatt_perceptron}{19}
 \beamer@slide {nn_dense}{20}
+\beamer@slide {fig:memcompartilhada}{23}
+\beamer@slide {fig:trocamensagens}{24}
 \beamer@slide {fig:sisd}{26}
 \beamer@slide {fig:simd}{27}
 \beamer@slide {fig:misd}{28}
