@@ -248,7 +248,28 @@ content...
 
 
 \begin{frame}{Máquinas Paralelas - Lei de Amdahl}
-content...
+
+{\Large ``O \textit{speedup} de um programa que utilize computação paralela é limitado pelo tempo necessário à execução de suas porções sequenciais.'' (Gene Amdahl, 1967)}
+
+\end{frame}
+
+
+\begin{frame}{Máquinas Paralelas - Lei de Amdahl}
+Seja 
+\\$F_s \in [0,1]$ a fração não-paralelizável do programa,
+\\$S(n)$ o \textit{speedup} para $n$ \textit{threads},
+\\$T(1)$ o tempo de execução ``serial'' e 
+\\$T(n)$ o tempo de execução para $n$ \textit{threads}.
+\\Diz-se que:\\
+
+{\Large $S(n) = \frac{T(1)}{T(n)}$}\\
+
+mas $T(n) = T(1) \left(F_s + \frac{1}{n}(1 - F_s)\right)$\\
+
+logo {\Large $S(n) = \frac{T(1)}{T(1) \left(F_s + \frac{1}{n}(1 - F_s)\right)} = \frac{1}{F_s + \frac{1}{n}(1 - F_s)}$}\\
+
+Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
+
 \end{frame}
 
 
