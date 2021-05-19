@@ -100,25 +100,30 @@
 \headcommand {\beamer@framepages {39}{39}}
 \headcommand {\slideentry {2}{1}{5}{40/40}{Network(s) on Chip(s)}{0}}
 \headcommand {\beamer@framepages {40}{40}}
-\headcommand {\slideentry {2}{1}{6}{41/41}{Network(s) on Chip(s)}{0}}
+\headcommand {\beamer@sectionpages {35}{40}}
+\headcommand {\beamer@subsectionpages {36}{40}}
+\headcommand {\sectionentry {3}{Demonstra\IeC {\c c}\IeC {\~a}o}{41}{Demonstra\IeC {\c c}\IeC {\~a}o}{0}}
+\headcommand {\slideentry {3}{0}{1}{41/41}{}{0}}
 \headcommand {\beamer@framepages {41}{41}}
-\headcommand {\beamer@sectionpages {35}{41}}
-\headcommand {\beamer@subsectionpages {36}{41}}
-\headcommand {\sectionentry {3}{Demonstra\IeC {\c c}\IeC {\~a}o}{42}{Demonstra\IeC {\c c}\IeC {\~a}o}{0}}
-\headcommand {\slideentry {3}{0}{1}{42/42}{}{0}}
+\headcommand {\beamer@sectionpages {41}{41}}
+\headcommand {\beamer@subsectionpages {41}{41}}
+\headcommand {\sectionentry {4}{Conclus\IeC {\~a}o}{42}{Conclus\IeC {\~a}o}{0}}
+\headcommand {\slideentry {4}{0}{1}{42/42}{}{0}}
 \headcommand {\beamer@framepages {42}{42}}
-\headcommand {\beamer@sectionpages {42}{42}}
-\headcommand {\beamer@subsectionpages {42}{42}}
-\headcommand {\sectionentry {4}{Refer\IeC {\^e}ncias}{43}{Refer\IeC {\^e}ncias}{0}}
-\headcommand {\slideentry {4}{0}{1}{43/43}{}{0}}
+\headcommand {\slideentry {4}{0}{2}{43/43}{}{0}}
 \headcommand {\beamer@framepages {43}{43}}
-\headcommand {\beamer@sectionpages {43}{43}}
-\headcommand {\beamer@subsectionpages {43}{43}}
-\headcommand {\sectionentry {5}{:: fim ::}{44}{:: fim ::}{0}}
+\headcommand {\beamer@sectionpages {42}{43}}
+\headcommand {\beamer@subsectionpages {42}{43}}
+\headcommand {\sectionentry {5}{Refer\IeC {\^e}ncias}{44}{Refer\IeC {\^e}ncias}{0}}
 \headcommand {\slideentry {5}{0}{1}{44/44}{}{0}}
 \headcommand {\beamer@framepages {44}{44}}
-\headcommand {\beamer@partpages {1}{44}}
-\headcommand {\beamer@subsectionpages {44}{44}}
 \headcommand {\beamer@sectionpages {44}{44}}
-\headcommand {\beamer@documentpages {44}}
-\headcommand {\gdef \inserttotalframenumber {44}}
+\headcommand {\beamer@subsectionpages {44}{44}}
+\headcommand {\sectionentry {6}{:: fim ::}{45}{:: fim ::}{0}}
+\headcommand {\slideentry {6}{0}{1}{45/45}{}{0}}
+\headcommand {\beamer@framepages {45}{45}}
+\headcommand {\beamer@partpages {1}{45}}
+\headcommand {\beamer@subsectionpages {45}{45}}
+\headcommand {\beamer@sectionpages {45}{45}}
+\headcommand {\beamer@documentpages {45}}
+\headcommand {\gdef \inserttotalframenumber {45}}

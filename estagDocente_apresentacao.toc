@@ -9,5 +9,6 @@
 \beamer@subsectionintoc {1}{7}{Esquemas cl\IeC {\'a}ssicos de interconex\IeC {\~a}o}{33}{0}{1}
 \beamer@sectionintoc {2}{Sobre Redes Intra-chip}{35}{0}{2}
 \beamer@subsectionintoc {2}{1}{Network(s) on Chip(s)}{36}{0}{2}
-\beamer@sectionintoc {3}{Demonstra\IeC {\c c}\IeC {\~a}o}{42}{0}{3}
-\beamer@sectionintoc {4}{Refer\IeC {\^e}ncias}{43}{0}{4}
+\beamer@sectionintoc {3}{Demonstra\IeC {\c c}\IeC {\~a}o}{41}{0}{3}
+\beamer@sectionintoc {4}{Conclus\IeC {\~a}o}{42}{0}{4}
+\beamer@sectionintoc {5}{Refer\IeC {\^e}ncias}{44}{0}{5}

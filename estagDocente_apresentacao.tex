@@ -352,7 +352,7 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 	\begin{itemize}
 			\item ``Multicomputadores''
 		    \item Cada PE terá seu próprio sistema de memória.
-			\item A comunicação se dá por meio de transações em um meio compartilhado. 
+			\item As mensagens transportarão dados a processar, mas também serão usadas para controle e coordenação entre PEs. 
 			\item Novamente, o meio de comunicação pode representar um gargalo.
 			\item O \textit{overhead} de comunicação é outro fator a ser considerado.
 	\end{itemize}
@@ -478,7 +478,7 @@ content...
 \begin{figure}
 	\centering
 	\includegraphics[width=0.9\linewidth]{figuras/PEs_NoC_mesh}
-	\caption[Um conjunto de 8x8 PEs, conectados por uma NoC.]{Um conjunto de 8x8 PEs, conectados por uma NoC.}
+	\caption[Um conjunto de PEs conectados por uma rede em malha.]{Um conjunto de PEs conectados por uma rede em malha.}
 	\label{fig:pesnocmesh}
 \end{figure}
 
@@ -487,14 +487,13 @@ content...
 
 \subsection{Network(s) on Chip(s)}
 
-
 \begin{frame}{Redes Intra-chip - Vantagens}
-content...
-\end{frame}
-
-
-\begin{frame}{Redes Intra-chip - Vantagens}
-content...
+\begin{itemize}
+	\item O meio de interconexão é pouco sujeito a disputas.
+	\item Robustez: as rotas podem ser reconfiguradas dinamicamente.
+	\item Flexibilidade: a estrutura física não é restrição à arquitetura lógica.
+	\item Princípios gerais de Redes de Computadores podem ser aplicados aqui.
+\end{itemize}
 \end{frame}
 
 
@@ -509,12 +508,26 @@ content...
 
 
 \begin{frame}{Redes Intra-chip - Roteadores?}
-mensagens, pacotes, flits etc. - definições, estruturas e exemplos
+
+\begin{itemize}
+	\item Mensagens: a unidade lógica de comunicação, em uma rede de interconexão.
+	\item Pacotes: a unidade ``física'' de comunicação, em uma rede de interconexão.
+	\item Flits (\textit{Flow Control Units}): fragmentos lógicos de um dado pacote, efetivamente despachados através do meio de interconexão.
+	\item Phits (\textit{Physical Units}): fragmentos de um Flit que definem quantos bits podem ser efetivamente transmitidos em paralelo, através do meio de interconexão. 
+\end{itemize}
+
 \end{frame}
 
 
 \begin{frame}{Redes Intra-chip - Roteadores?}
-content...
+
+\begin{figure}
+	\centering
+	\includegraphics[height=0.7\textheight]{figuras/MensagemPacoteFlit}
+	\caption[Mensagens, Pacotes e Flits.]{Mensagens, Pacotes e Flits.}
+	\label{fig:mensagempacoteflit}
+\end{figure}
+
 \end{frame}
 
 
@@ -533,13 +546,35 @@ MEMPHIS \\
 \end{frame}
 
 
+
+\section{Conclusão}
+
+\begin{frame}{Não mencionamos...}
+	\begin{itemize}
+		\item Superposição entre I/O e operações de CPU
+	\end{itemize}
+	
+\end{frame}
+
+
+\begin{frame}{``Mensagem de Amor Fraterno'' $\heartsuit$}
+	\begin{enumerate}
+		\item O domínio de técnicas de processamento paralelo não é uma unanimidade.
+		\item O raciocínio paralelo pode ser aplicado a domínios tão diversos quanto os de computação em nuvem ou neblina, ou o \textit{intra-chip}.
+		\item Na chamada "Era Pós-Moore" associada a um tempo que demanda computação mais e mais, os \textit{chips} voltam a ser concebidos sob certo grau de especialização ou são simplesmente customizáveis (a exemplo dos FPGAs), além de ``verdes''. O raciocínio paralelo pode ajudar a viabilizar o uso ótimo de recursos de hardware.
+	\end{enumerate}
+\end{frame}
+
+
 \section{Referências}
 
-\begin{frame}
+\begin{frame}{Referências}
 \begin{itemize}
 	\item Mourelle, Luiza (Profª.): curso de Arquitetura de Computadores (2021)
+	\item Nedjah, Nadia (Profª.): curso de Sistemas Embutidos (2020)
 	\item Bentes, Cristiana (Profª.): curso de Microcomputadores e Microprocessadores (2016)
 	\item Stenström, Per (D.Sc.): "Efficient Computing in the Post-Moore Era" (2017)
+	\item Jerger, Natalie D. Enright / Peh, Li-Shiuan: "On-Chip Networks". Morgan \& Claypool Publishers, 2009.
 \end{itemize}
 \end{frame}
 
