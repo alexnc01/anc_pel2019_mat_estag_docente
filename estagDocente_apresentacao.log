@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2019/dev/Debian) (preloaded format=pdflatex 2020.3.22)  18 MAY 2021 20:47
+This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2019/dev/Debian) (preloaded format=pdflatex 2020.3.22)  18 MAY 2021 21:09
 entering extended mode
  \write18 enabled.
  %&-line parsing enabled.
@@ -1299,7 +1299,7 @@ Overfull \vbox (3.69023pt too high) detected at line 334
 <figuras/memCompartilhada.png, id=1031, 284.9847pt x 135.1449pt>
 File: figuras/memCompartilhada.png Graphic file (type png)
 <use figuras/memCompartilhada.png>
-Package pdftex.def Info: figuras/memCompartilhada.png  used on input line 358.
+Package pdftex.def Info: figuras/memCompartilhada.png  used on input line 371.
 (pdftex.def)             Requested size: 203.51895pt x 96.51651pt.
  [24
 
@@ -1307,7 +1307,7 @@ Package pdftex.def Info: figuras/memCompartilhada.png  used on input line 358.
 <figuras/trocaMensagens.png, id=1072, 284.9847pt x 257.5221pt>
 File: figuras/trocaMensagens.png Graphic file (type png)
 <use figuras/trocaMensagens.png>
-Package pdftex.def Info: figuras/trocaMensagens.png  used on input line 368.
+Package pdftex.def Info: figuras/trocaMensagens.png  used on input line 381.
 (pdftex.def)             Requested size: 203.51895pt x 183.9147pt.
 
 [25
@@ -1318,7 +1318,7 @@ Package pdftex.def Info: figuras/trocaMensagens.png  used on input line 368.
 <figuras/SISD.png, id=1154, 284.9847pt x 1157.5245pt>
 File: figuras/SISD.png Graphic file (type png)
 <use figuras/SISD.png>
-Package pdftex.def Info: figuras/SISD.png  used on input line 400.
+Package pdftex.def Info: figuras/SISD.png  used on input line 413.
 (pdftex.def)             Requested size: 39.75842pt x 161.48961pt.
  [27
 
@@ -1326,7 +1326,7 @@ Package pdftex.def Info: figuras/SISD.png  used on input line 400.
 <figuras/SIMD.png, id=1196, 284.9847pt x 259.54774pt>
 File: figuras/SIMD.png Graphic file (type png)
 <use figuras/SIMD.png>
-Package pdftex.def Info: figuras/SIMD.png  used on input line 409.
+Package pdftex.def Info: figuras/SIMD.png  used on input line 422.
 (pdftex.def)             Requested size: 177.31487pt x 161.48961pt.
 
 [28
@@ -1335,7 +1335,7 @@ Package pdftex.def Info: figuras/SIMD.png  used on input line 409.
 <figuras/MISD.png, id=1239, 284.9847pt x 259.54774pt>
 File: figuras/MISD.png Graphic file (type png)
 <use figuras/MISD.png>
-Package pdftex.def Info: figuras/MISD.png  used on input line 418.
+Package pdftex.def Info: figuras/MISD.png  used on input line 431.
 (pdftex.def)             Requested size: 177.31487pt x 161.48961pt.
  [29
 
@@ -1343,7 +1343,7 @@ Package pdftex.def Info: figuras/MISD.png  used on input line 418.
 <figuras/MIMD.png, id=1281, 284.9847pt x 259.54774pt>
 File: figuras/MIMD.png Graphic file (type png)
 <use figuras/MIMD.png>
-Package pdftex.def Info: figuras/MIMD.png  used on input line 427.
+Package pdftex.def Info: figuras/MIMD.png  used on input line 440.
 (pdftex.def)             Requested size: 177.31487pt x 161.48961pt.
  [30
 
@@ -1351,7 +1351,7 @@ Package pdftex.def Info: figuras/MIMD.png  used on input line 427.
 <figuras/brinquedao.jpg, id=1322, 1003.75pt x 543.02875pt>
 File: figuras/brinquedao.jpg Graphic file (type jpg)
 <use figuras/brinquedao.jpg>
-Package pdftex.def Info: figuras/brinquedao.jpg  used on input line 437.
+Package pdftex.def Info: figuras/brinquedao.jpg  used on input line 450.
 (pdftex.def)             Requested size: 232.59499pt x 125.83029pt.
 
 [31
@@ -1366,7 +1366,7 @@ Package pdftex.def Info: figuras/brinquedao.jpg  used on input line 437.
 <figuras/PEs_NoC_mesh.png, id=1479, 569.9694pt x 290.5254pt>
 File: figuras/PEs_NoC_mesh.png Graphic file (type png)
 <use figuras/PEs_NoC_mesh.png>
-Package pdftex.def Info: figuras/PEs_NoC_mesh.png  used on input line 472.
+Package pdftex.def Info: figuras/PEs_NoC_mesh.png  used on input line 485.
 (pdftex.def)             Requested size: 261.66658pt x 133.38174pt.
  [35
 
@@ -1386,7 +1386,7 @@ Package pdftex.def Info: figuras/PEs_NoC_mesh.png  used on input line 472.
 <figuras/Memphis.png, id=1758, 501.37312pt x 499.8675pt>
 File: figuras/Memphis.png Graphic file (type png)
 <use figuras/Memphis.png>
-Package pdftex.def Info: figuras/Memphis.png  used on input line 520.
+Package pdftex.def Info: figuras/Memphis.png  used on input line 533.
 (pdftex.def)             Requested size: 174.44734pt x 173.92654pt.
  [42
 
@@ -1396,7 +1396,7 @@ Package pdftex.def Info: figuras/Memphis.png  used on input line 520.
 <figuras/logo_uerj_cinza.png, id=1838, 292.4526pt x 321.8424pt>
 File: figuras/logo_uerj_cinza.png Graphic file (type png)
 <use figuras/logo_uerj_cinza.png>
-Package pdftex.def Info: figuras/logo_uerj_cinza.png  used on input line 542.
+Package pdftex.def Info: figuras/logo_uerj_cinza.png  used on input line 555.
 (pdftex.def)             Requested size: 73.37178pt x 80.7448pt.
  [44
 
@@ -1410,11 +1410,11 @@ Package pdftex.def Info: figuras/logo_uerj_cinza.png  used on input line 542.
 \tf@snm=\write10
 \openout10 = `estagDocente_apresentacao.snm'.
 
-Package atveryend Info: Empty hook `BeforeClearDocument' on input line 555.
-Package atveryend Info: Empty hook `AfterLastShipout' on input line 555.
+Package atveryend Info: Empty hook `BeforeClearDocument' on input line 568.
+Package atveryend Info: Empty hook `AfterLastShipout' on input line 568.
  (./estagDocente_apresentacao.aux)
-Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 555.
-Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 555.
+Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 568.
+Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 568.
 Package rerunfilecheck Info: File `estagDocente_apresentacao.out' has not chang
 ed.
 (rerunfilecheck)             Checksum: 9F8D85199678393FC2F82B3C20ED1072;874.
@@ -1424,11 +1424,11 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
  ) 
 Here is how much of TeX's memory you used:
- 24252 strings out of 492615
- 480592 string characters out of 6131390
+ 24255 strings out of 492615
+ 480632 string characters out of 6131390
  611529 words of memory out of 5000000
- 27464 multiletter control sequences out of 15000+600000
- 25185 words of font info for 91 fonts, out of 8000000 for 9000
+ 27467 multiletter control sequences out of 15000+600000
+ 25492 words of font info for 92 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  56i,16n,94p,811b,837s stack positions out of 5000i,500n,10000p,200000b,80000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></us
@@ -1445,7 +1445,7 @@ s/cm/cmssi12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/
 cmssi8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10
 .pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></
 usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt8.pfb>
-Output written on estagDocente_apresentacao.pdf (44 pages, 4075901 bytes).
+Output written on estagDocente_apresentacao.pdf (44 pages, 4076514 bytes).
 PDF statistics:
  1959 PDF objects out of 2073 (max. 8388607)
  1836 compressed objects within 19 object streams

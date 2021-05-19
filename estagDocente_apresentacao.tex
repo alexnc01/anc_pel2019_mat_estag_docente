@@ -341,8 +341,21 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 
 \begin{frame}{Estratégias de Comunicação}
 \begin{itemize}
-	\item Compartilhamento de Memória
-	\item Troca de Mensagens
+	\item {\large Compartilhamento de Memória}
+	\begin{itemize}
+			\item ``Multiprocessadores''
+		    \item Todos os PEs compartilham alguns níveis da hierarquia de memória.
+			\item É necessário garantir a proteção de áreas de memória em uso pelas tarefas executando nas PEs.
+			\item A banda passante dos níveis de memória pode ser um complicador.
+	\end{itemize}
+	\item {\large Troca de Mensagens}
+	\begin{itemize}
+			\item ``Multicomputadores''
+		    \item Cada PE terá seu próprio sistema de memória.
+			\item A comunicação se dá por meio de transações em um meio compartilhado. 
+			\item Novamente, o meio de comunicação pode representar um gargalo.
+			\item O \textit{overhead} de comunicação é outro fator a ser considerado.
+	\end{itemize}
 \end{itemize}
 \end{frame}
 
@@ -352,7 +365,7 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 \begin{figure}
 	\centering
 	\includegraphics[width=0.7\linewidth]{figuras/memCompartilhada}
-	\caption[Comunicação: memória compartilhada (``Multiprocessadores'')]{Comunicação: memória compartilhada (``Multiprocessadores'')}
+	\caption[Comunicação: memória compartilhada]{Comunicação: memória compartilhada}
 	\label{fig:memcompartilhada}
 \end{figure}
 \end{frame}
@@ -362,7 +375,7 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 \begin{figure}
 	\centering
 	\includegraphics[width=0.7\linewidth]{figuras/trocaMensagens}
-	\caption[Comunicação: troca de mensagens (``Multicomputadores'')]{Comunicação: troca de mensagens (``Multicomputadores'')}
+	\caption[Comunicação: troca de mensagens]{Comunicação: troca de mensagens}
 	\label{fig:trocamensagens}
 \end{figure}
 \end{frame}
