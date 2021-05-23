@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2019/dev/Debian) (preloaded format=pdflatex 2020.3.22)  19 MAY 2021 09:13
+This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2019/dev/Debian) (preloaded format=pdflatex 2020.3.22)  23 MAY 2021 12:47
 entering extended mode
  \write18 enabled.
  %&-line parsing enabled.
@@ -844,6 +844,42 @@ Package: everysel 2011/10/28 v1.2 EverySelectfont Package (MS)
 \RaggedRightParindent=\skip82
 \JustifyingParindent=\skip83
 )
+(/usr/share/texlive/texmf-dist/tex/latex/abntex2/abntex2cite.sty
+Package: abntex2cite 2018/11/24 v-1.9.7 abnTeX2
+
+(/usr/share/texlive/texmf-dist/tex/latex/abntex2/abntex2abrev.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/setspace/setspace.sty
+Package: setspace 2011/12/19 v6.7a set line spacing
+)
+\bibindent=\skip84
+\minimumbiblabelwidth=\skip85
+\ABCIauxlen=\skip86
+\c@ABCIaux=\count189
+\c@ABCImax=\count190
+
+(/usr/share/texlive/texmf-dist/tex/latex/relsize/relsize.sty
+Package: relsize 2013/03/29 ver 4.1
+)
+\biblabelsep=\skip87
+LaTeX Info: Redefining \newblock on input line 591.
+LaTeX Info: Redefining \cite on input line 618.
+\ABCItoken=\toks49
+)
+(/usr/share/texlive/texmf-dist/tex/latex/beameraudience/beameraudience.sty
+Package: beameraudience 2011/08/02 v0.1 assembling beamer frames according to a
+udience
+
+(/usr/share/texlive/texmf-dist/tex/latex/cprotect/cprotect.sty
+Package: cprotect 2011/01/27 v1.0e (Bruno Le Floch)
+
+(/usr/share/texlive/texmf-dist/tex/latex/bigfoot/suffix.sty
+Package: suffix 2006/07/15 1.5a Variant command support
+)
+\CPT@WriteOut=\write7
+\c@CPT@WriteCount=\count191
+\c@CPT@numB=\count192
+\CPT@commandatend@toks=\toks50
+))
 (/usr/share/texlive/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
 (/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
 Package: pgf 2019/02/02 v3.1.1 (3.1.1)
@@ -874,8 +910,8 @@ Package: pgffor 2019/02/02 v3.1.1 (3.1.1)
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex)
 \pgffor@iter=\dimen266
 \pgffor@skip=\dimen267
-\pgffor@stack=\toks49
-\pgffor@toks=\toks50
+\pgffor@stack=\toks51
+\pgffor@toks=\toks52
 ))
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
 Package: tikz 2019/02/02 v3.1.1 (3.1.1)
@@ -883,7 +919,7 @@ Package: tikz 2019/02/02 v3.1.1 (3.1.1)
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers
 .code.tex
 File: pgflibraryplothandlers.code.tex 2019/02/02 v3.1.1 (3.1.1)
-\pgf@plot@mark@count=\count189
+\pgf@plot@mark@count=\count193
 \pgfplotmarksize=\dimen268
 )
 \tikz@lastx=\dimen269
@@ -896,18 +932,18 @@ File: pgflibraryplothandlers.code.tex 2019/02/02 v3.1.1 (3.1.1)
 \tikz@figbox@bg=\box66
 \tikz@tempbox=\box67
 \tikz@tempbox@bg=\box68
-\tikztreelevel=\count190
-\tikznumberofchildren=\count191
-\tikznumberofcurrentchild=\count192
-\tikz@fig@count=\count193
+\tikztreelevel=\count194
+\tikznumberofchildren=\count195
+\tikznumberofcurrentchild=\count196
+\tikz@fig@count=\count197
 
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
 File: pgfmodulematrix.code.tex 2019/02/02 v3.1.1 (3.1.1)
-\pgfmatrixcurrentrow=\count194
-\pgfmatrixcurrentcolumn=\count195
-\pgf@matrix@numberofcolumns=\count196
+\pgfmatrixcurrentrow=\count198
+\pgfmatrixcurrentcolumn=\count199
+\pgf@matrix@numberofcolumns=\count266
 )
-\tikz@expandcount=\count197
+\tikz@expandcount=\count267
 
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
 zlibrarytopaths.code.tex
@@ -923,11 +959,11 @@ File: tikzlibrarycalc.code.tex 2019/02/02 v3.1.1 (3.1.1)
 )
 
 Package hyperref Warning: Token not allowed in a PDF string (PDFDocEncoding):
-(hyperref)                removing `\new@ifnextchar' on input line 17.
+(hyperref)                removing `\new@ifnextchar' on input line 19.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (PDFDocEncoding):
-(hyperref)                removing `\\' on input line 17.
+(hyperref)                removing `\\' on input line 19.
 
 runsystem(which pygmentize && touch estagDocente_apresentacao.aex)...executed.
 
@@ -936,20 +972,20 @@ runsystem(rm estagDocente_apresentacao.aex)...executed.
 (./estagDocente_apresentacao.aux)
 \openout1 = `estagDocente_apresentacao.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 20.
-LaTeX Font Info:    ... okay on input line 20.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 20.
-LaTeX Font Info:    ... okay on input line 20.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 20.
-LaTeX Font Info:    ... okay on input line 20.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 20.
-LaTeX Font Info:    ... okay on input line 20.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 20.
-LaTeX Font Info:    ... okay on input line 20.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 20.
-LaTeX Font Info:    ... okay on input line 20.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 20.
-LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -987,17 +1023,17 @@ LaTeX Font Info:    ... okay on input line 20.
 
 (/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count198
+\scratchcounter=\count268
 \scratchdimen=\dimen275
 \scratchbox=\box69
-\nofMPsegments=\count199
-\nofMParguments=\count266
-\everyMPshowfont=\toks51
-\MPscratchCnt=\count267
+\nofMPsegments=\count269
+\nofMParguments=\count270
+\everyMPshowfont=\toks53
+\MPscratchCnt=\count271
 \MPscratchDim=\dimen276
-\MPnumerator=\count268
-\makeMPintoPDFobject=\count269
-\everyMPtoPDFconversion=\toks52
+\MPnumerator=\count272
+\makeMPintoPDFobject=\count273
+\everyMPtoPDFconversion=\toks54
 ) (/usr/share/texlive/texmf-dist/tex/latex/oberdiek/epstopdf-base.sty
 Package: epstopdf-base 2016/05/15 v2.6 Base part for package epstopdf
 
@@ -1017,7 +1053,7 @@ e
 ))
 ABD: EveryShipout initializing macros
 \AtBeginShipoutBox=\box70
-Package hyperref Info: Link coloring OFF on input line 20.
+Package hyperref Info: Link coloring OFF on input line 25.
 
 (/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
 Package: nameref 2016/05/21 v2.44 Cross-referencing by name of section
@@ -1025,68 +1061,68 @@ Package: nameref 2016/05/21 v2.44 Cross-referencing by name of section
 (/usr/share/texlive/texmf-dist/tex/generic/oberdiek/gettitlestring.sty
 Package: gettitlestring 2016/05/16 v1.5 Cleanup title references (HO)
 )
-\c@section@level=\count270
+\c@section@level=\count274
 )
-LaTeX Info: Redefining \ref on input line 20.
-LaTeX Info: Redefining \pageref on input line 20.
-LaTeX Info: Redefining \nameref on input line 20.
+LaTeX Info: Redefining \ref on input line 25.
+LaTeX Info: Redefining \pageref on input line 25.
+LaTeX Info: Redefining \nameref on input line 25.
 
 (./estagDocente_apresentacao.out) (./estagDocente_apresentacao.out)
-\@outlinefile=\write7
-\openout7 = `estagDocente_apresentacao.out'.
+\@outlinefile=\write8
+\openout8 = `estagDocente_apresentacao.out'.
 
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> OT1/cmss/m/n on input line 20.
+(Font)                  OT1/cmr/m/n --> OT1/cmss/m/n on input line 25.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmr/bx/n --> OT1/cmss/bx/n on input line 20.
+(Font)                  OT1/cmr/bx/n --> OT1/cmss/bx/n on input line 25.
 \symnumbers=\mathgroup6
 \sympureletters=\mathgroup7
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `normal'
-(Font)                  OT1/cmss/m/n --> OT1/cmr/m/n on input line 20.
-LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 20.
+(Font)                  OT1/cmss/m/n --> OT1/cmr/m/n on input line 25.
+LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 25.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/cmr/bx/n --> OT1/cmss/bx/n on input line 20.
+(Font)                  OT1/cmr/bx/n --> OT1/cmss/bx/n on input line 25.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  OT1/cmr/bx/n --> OT1/cmss/bx/n on input line 20.
-LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 20.
+(Font)                  OT1/cmr/bx/n --> OT1/cmss/bx/n on input line 25.
+LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 25.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> OT1/cmss/m/n on input line 20.
+(Font)                  OT1/cmss/m/n --> OT1/cmss/m/n on input line 25.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> OT1/cmss/m/n on input line 20.
-LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 20.
+(Font)                  OT1/cmss/bx/n --> OT1/cmss/m/n on input line 25.
+LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 25.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/cmr/m/it --> OT1/cmss/m/it on input line 20.
+(Font)                  OT1/cmr/m/it --> OT1/cmss/m/it on input line 25.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmr/bx/it --> OT1/cmss/m/it on input line 20.
-LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 20.
+(Font)                  OT1/cmr/bx/it --> OT1/cmss/m/it on input line 25.
+LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 25.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 20.
+(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 25.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 20.
+(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 25.
 LaTeX Font Info:    Overwriting symbol font `numbers' in version `bold'
-(Font)                  OT1/cmss/m/n --> OT1/cmss/bx/n on input line 20.
+(Font)                  OT1/cmss/m/n --> OT1/cmss/bx/n on input line 25.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
-(Font)                  OT1/cmss/m/it --> OT1/cmss/bx/it on input line 20.
+(Font)                  OT1/cmss/m/it --> OT1/cmss/bx/it on input line 25.
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `bold'
-(Font)                  OT1/cmss/bx/n --> OT1/cmr/bx/n on input line 20.
+(Font)                  OT1/cmss/bx/n --> OT1/cmr/bx/n on input line 25.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> OT1/cmss/bx/n on input line 20.
+(Font)                  OT1/cmss/bx/n --> OT1/cmss/bx/n on input line 25.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/m/n --> OT1/cmss/bx/n on input line 20.
+(Font)                  OT1/cmss/m/n --> OT1/cmss/bx/n on input line 25.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmss/m/it --> OT1/cmss/bx/it on input line 20.
+(Font)                  OT1/cmss/m/it --> OT1/cmss/bx/it on input line 25.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> OT1/cmtt/bx/n on input line 20.
-LaTeX Font Info:    Redeclaring symbol font `pureletters' on input line 20.
+(Font)                  OT1/cmtt/m/n --> OT1/cmtt/bx/n on input line 25.
+LaTeX Font Info:    Redeclaring symbol font `pureletters' on input line 25.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `normal'
 (Font)                  OT1/cmss/m/it --> OT1/mathkerncmss/m/sl on input line 2
-0.
+5.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
 (Font)                  OT1/cmss/bx/it --> OT1/mathkerncmss/m/sl on input line 
-20.
+25.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
 (Font)                  OT1/mathkerncmss/m/sl --> OT1/mathkerncmss/bx/sl on inp
-ut line 20.
+ut line 25.
 
 (/usr/share/texlive/texmf-dist/tex/latex/translator/translator-basic-dictionary
 -English.dict
@@ -1112,13 +1148,13 @@ Dictionary: translator-numbers-dictionary, Language: English
 ry-English.dict
 Dictionary: translator-theorem-dictionary, Language: English 
 ) ABD: EverySelectfont initializing macros
-LaTeX Info: Redefining \selectfont on input line 20.
+LaTeX Info: Redefining \selectfont on input line 25.
 
 (./estagDocente_apresentacao.nav)
 <figuras/Bolota2021.png, id=69, 265.74281pt x 372.64218pt>
 File: figuras/Bolota2021.png Graphic file (type png)
 <use figuras/Bolota2021.png>
-Package pdftex.def Info: figuras/Bolota2021.png  used on input line 25.
+Package pdftex.def Info: figuras/Bolota2021.png  used on input line 30.
 (pdftex.def)             Requested size: 75.07248pt x 105.2751pt.
  [1
 
@@ -1133,31 +1169,31 @@ e.jpg Graphic file (type jpg)
 <use figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlife
 .jpg>
 Package pdftex.def Info: figuras/bison-european-bison-animal-large-wild-anger-b
-ull-animals-wildlife.jpg  used on input line 47.
+ull-animals-wildlife.jpg  used on input line 52.
 (pdftex.def)             Requested size: 142.46548pt x 95.3531pt.
 <figuras/bees-4954665_960_720.jpg, id=167, 963.6pt x 642.4pt>
 File: figuras/bees-4954665_960_720.jpg Graphic file (type jpg)
 <use figuras/bees-4954665_960_720.jpg>
-Package pdftex.def Info: figuras/bees-4954665_960_720.jpg  used on input line 4
-7.
+Package pdftex.def Info: figuras/bees-4954665_960_720.jpg  used on input line 5
+2.
 (pdftex.def)             Requested size: 142.46548pt x 94.97372pt.
 
 [3
 
  <./figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlife.
 jpg> <./figuras/bees-4954665_960_720.jpg>]
-LaTeX Font Info:    Try loading font information for U+msa on input line 66.
+LaTeX Font Info:    Try loading font information for U+msa on input line 71.
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Try loading font information for U+msb on input line 66.
+LaTeX Font Info:    Try loading font information for U+msb on input line 71.
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 LaTeX Font Info:    Try loading font information for OT1+mathkerncmss on input 
-line 66.
+line 71.
 
 (/usr/share/texlive/texmf-dist/tex/latex/sansmathaccent/ot1mathkerncmss.fd
 File: ot1mathkerncmss.fd 2013/03/27 Fontinst v1.933 font definitions for OT1/ma
@@ -1171,7 +1207,7 @@ thkerncmss.
 <figuras/speedUp00.png, id=296, 284.9847pt x 145.7445pt>
 File: figuras/speedUp00.png Graphic file (type png)
 <use figuras/speedUp00.png>
-Package pdftex.def Info: figuras/speedUp00.png  used on input line 101.
+Package pdftex.def Info: figuras/speedUp00.png  used on input line 106.
 (pdftex.def)             Requested size: 261.66658pt x 133.82637pt.
  [6
 
@@ -1180,10 +1216,10 @@ Package pdftex.def Info: figuras/speedUp00.png  used on input line 101.
 File: figuras/ProcParalelo_alocTarefas.png Graphic file (type png)
 <use figuras/ProcParalelo_alocTarefas.png>
 Package pdftex.def Info: figuras/ProcParalelo_alocTarefas.png  used on input li
-ne 112.
+ne 117.
 (pdftex.def)             Requested size: 167.93512pt x 201.85995pt.
 
-Overfull \vbox (1.66719pt too high) detected at line 112
+Overfull \vbox (1.66719pt too high) detected at line 117
  []
 
 [7
@@ -1192,17 +1228,17 @@ Overfull \vbox (1.66719pt too high) detected at line 112
 <figuras/pipeline.png, id=383, 284.9847pt x 99.4917pt>
 File: figuras/pipeline.png Graphic file (type png)
 <use figuras/pipeline.png>
-Package pdftex.def Info: figuras/pipeline.png  used on input line 127.
+Package pdftex.def Info: figuras/pipeline.png  used on input line 132.
 (pdftex.def)             Requested size: 203.51895pt x 71.05403pt.
  [8
 
  <./figuras/pipeline.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 148--148
+Underfull \hbox (badness 10000) in paragraph at lines 153--153
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 148--148
+Underfull \hbox (badness 10000) in paragraph at lines 153--153
 
  []
 
@@ -1210,14 +1246,14 @@ Underfull \hbox (badness 10000) in paragraph at lines 148--148
 File: figuras/Row_of_2_nm_nanosheet_devices.jpg Graphic file (type jpg)
 <use figuras/Row_of_2_nm_nanosheet_devices.jpg>
 Package pdftex.def Info: figuras/Row_of_2_nm_nanosheet_devices.jpg  used on inp
-ut line 148.
+ut line 153.
 (pdftex.def)             Requested size: 193.65054pt x 80.7448pt.
 [9
 
  <./figuras/Row_of_2_nm_nanosheet_devices.jpg>]
 
 LaTeX Font Warning: Font shape `OT1/cmss/bx/it' undefined
-(Font)              using `OT1/cmss/bx/n' instead on input line 162.
+(Font)              using `OT1/cmss/bx/n' instead on input line 167.
 
 [10
 
@@ -1226,12 +1262,12 @@ LaTeX Font Warning: Font shape `OT1/cmss/bx/it' undefined
 File: figuras/42-years-processor-trend.png Graphic file (type png)
 <use figuras/42-years-processor-trend.png>
 Package pdftex.def Info: figuras/42-years-processor-trend.png  used on input li
-ne 172.
+ne 177.
 (pdftex.def)             Requested size: 276.2046pt x 175.03949pt.
  [11
 
  <./figuras/42-years-processor-trend.png>]
-Overfull \hbox (5.39447pt too wide) in paragraph at lines 191--191
+Overfull \hbox (5.39447pt too wide) in paragraph at lines 196--196
 \OT1/cmss/m/n/10.95 Sistema cu-jos com-po-nen-tes se en-con-tram em di-fe-ren-t
 es m^^Saquinas,
  []
@@ -1239,7 +1275,7 @@ es m^^Saquinas,
 <figuras/inpe-DSC00561.jpg, id=552, 546.04pt x 364.36125pt>
 File: figuras/inpe-DSC00561.jpg Graphic file (type jpg)
 <use figuras/inpe-DSC00561.jpg>
-Package pdftex.def Info: figuras/inpe-DSC00561.jpg  used on input line 191.
+Package pdftex.def Info: figuras/inpe-DSC00561.jpg  used on input line 196.
 (pdftex.def)             Requested size: 121.00401pt x 80.7448pt.
 [12
 
@@ -1250,10 +1286,10 @@ File: figuras/xeon-phi-processor-block-diagram_invertedColors.png Graphic file
 (type png)
 <use figuras/xeon-phi-processor-block-diagram_invertedColors.png>
 Package pdftex.def Info: figuras/xeon-phi-processor-block-diagram_invertedColor
-s.png  used on input line 207.
+s.png  used on input line 212.
 (pdftex.def)             Requested size: 174.02211pt x 94.20296pt.
 
-Overfull \vbox (3.79495pt too high) detected at line 207
+Overfull \vbox (3.79495pt too high) detected at line 212
  []
 
 [13
@@ -1261,204 +1297,211 @@ Overfull \vbox (3.79495pt too high) detected at line 207
  <./figuras/xeon-phi-processor-block-diagram_invertedColors.png>] [14
 
 ]
+<figuras/PE.png, id=681, 405.4347pt x 284.9847pt>
+File: figuras/PE.png Graphic file (type png)
+<use figuras/PE.png>
+Package pdftex.def Info: figuras/PE.png  used on input line 240.
+(pdftex.def)             Requested size: 203.51895pt x 143.0573pt.
+
 [15
 
-] [16
+ <./figuras/PE.png>] [16
 
 ]
-<figuras/speedUp01.png, id=760, 569.9694pt x 455.301pt>
-File: figuras/speedUp01.png Graphic file (type png)
-<use figuras/speedUp01.png>
-Package pdftex.def Info: figuras/speedUp01.png  used on input line 247.
-(pdftex.def)             Requested size: 232.59499pt x 185.79926pt.
+<figuras/multiplicacaoMatrizes.png, id=763, 968.8998pt x 284.9847pt>
+File: figuras/multiplicacaoMatrizes.png Graphic file (type png)
+<use figuras/multiplicacaoMatrizes.png>
+Package pdftex.def Info: figuras/multiplicacaoMatrizes.png  used on input line 
+258.
+(pdftex.def)             Requested size: 261.66658pt x 76.96428pt.
  [17
 
- <./figuras/speedUp01.png>] [18
+ <./figuras/multiplicacaoMatrizes.png>]
+<figuras/multiplicacaoMatrizes_CPUs.png, id=808, 541.5432pt x 369.27328pt>
+File: figuras/multiplicacaoMatrizes_CPUs.png Graphic file (type png)
+<use figuras/multiplicacaoMatrizes_CPUs.png>
+Package pdftex.def Info: figuras/multiplicacaoMatrizes_CPUs.png  used on input 
+line 269.
+(pdftex.def)             Requested size: 261.66658pt x 178.4268pt.
 
-] [19
+[18
 
-] [20
-
-]
-<figuras/nn_dense.png, id=935, 570.13pt x 632.3625pt>
-File: figuras/nn_dense.png Graphic file (type png)
-<use figuras/nn_dense.png>
-Package pdftex.def Info: figuras/nn_dense.png  used on input line 334.
-(pdftex.def)             Requested size: 174.44734pt x 193.483pt.
-
-Overfull \vbox (3.69023pt too high) detected at line 334
- []
-
-[21
-
- <./figuras/nn_dense.png>] [22
-
-] [23
+ <./figuras/multiplicacaoMatrizes_CPUs.png>] [19
 
 ]
-<figuras/memCompartilhada.png, id=1059, 284.9847pt x 135.1449pt>
+<figuras/speedUp01.png, id=892, 569.9694pt x 455.301pt>
+File: figuras/speedUp01.png Graphic file (type png)
+<use figuras/speedUp01.png>
+Package pdftex.def Info: figuras/speedUp01.png  used on input line 366.
+(pdftex.def)             Requested size: 232.59499pt x 185.79926pt.
+ [20
+
+ <./figuras/speedUp01.png>] [21
+
+] [22
+
+]
+<figuras/memCompartilhada.png, id=1017, 491.436pt x 284.9847pt>
 File: figuras/memCompartilhada.png Graphic file (type png)
 <use figuras/memCompartilhada.png>
-Package pdftex.def Info: figuras/memCompartilhada.png  used on input line 371.
-(pdftex.def)             Requested size: 203.51895pt x 96.51651pt.
- [24
+Package pdftex.def Info: figuras/memCompartilhada.png  used on input line 403.
+(pdftex.def)             Requested size: 203.51895pt x 118.02292pt.
+ [23
 
  <./figuras/memCompartilhada.png>]
-<figuras/trocaMensagens.png, id=1101, 284.9847pt x 257.5221pt>
+<figuras/trocaMensagens.png, id=1059, 284.9847pt x 257.5221pt>
 File: figuras/trocaMensagens.png Graphic file (type png)
 <use figuras/trocaMensagens.png>
-Package pdftex.def Info: figuras/trocaMensagens.png  used on input line 381.
+Package pdftex.def Info: figuras/trocaMensagens.png  used on input line 413.
 (pdftex.def)             Requested size: 203.51895pt x 183.9147pt.
+ [24
 
-[25
-
- <./figuras/trocaMensagens.png (PNG copy)>] [26
+ <./figuras/trocaMensagens.png (PNG copy)>] [25
 
 ]
-<figuras/SISD.png, id=1185, 284.9847pt x 1157.5245pt>
+<figuras/SISD.png, id=1146, 284.9847pt x 1157.5245pt>
 File: figuras/SISD.png Graphic file (type png)
 <use figuras/SISD.png>
-Package pdftex.def Info: figuras/SISD.png  used on input line 413.
+Package pdftex.def Info: figuras/SISD.png  used on input line 447.
 (pdftex.def)             Requested size: 39.75842pt x 161.48961pt.
- [27
+ [26
 
  <./figuras/SISD.png>]
-<figuras/SIMD.png, id=1229, 284.9847pt x 259.54774pt>
+<figuras/Hennessy_NVidia_FermiArchitecture.jpg, id=1189, 337.041pt x 264.771pt>
+
+File: figuras/Hennessy_NVidia_FermiArchitecture.jpg Graphic file (type jpg)
+<use figuras/Hennessy_NVidia_FermiArchitecture.jpg>
+Package pdftex.def Info: figuras/Hennessy_NVidia_FermiArchitecture.jpg  used on
+ input line 458.
+(pdftex.def)             Requested size: 130.83328pt x 102.7795pt.
+<figuras/SIMD.png, id=1190, 284.9847pt x 259.54774pt>
 File: figuras/SIMD.png Graphic file (type png)
 <use figuras/SIMD.png>
-Package pdftex.def Info: figuras/SIMD.png  used on input line 422.
-(pdftex.def)             Requested size: 177.31487pt x 161.48961pt.
+Package pdftex.def Info: figuras/SIMD.png  used on input line 458.
+(pdftex.def)             Requested size: 130.83328pt x 119.15973pt.
+ [27
 
-[28
-
- <./figuras/SIMD.png>]
-<figuras/MISD.png, id=1272, 284.9847pt x 259.54774pt>
-File: figuras/MISD.png Graphic file (type png)
-<use figuras/MISD.png>
-Package pdftex.def Info: figuras/MISD.png  used on input line 431.
-(pdftex.def)             Requested size: 177.31487pt x 161.48961pt.
- [29
-
- <./figuras/MISD.png>]
-<figuras/MIMD.png, id=1315, 284.9847pt x 259.54774pt>
+ <./figuras/Hennessy_NVidia_FermiArchitecture.jpg> <./figuras/SIMD.png>]
+<figuras/MIMD.png, id=1238, 284.9847pt x 259.54774pt>
 File: figuras/MIMD.png Graphic file (type png)
 <use figuras/MIMD.png>
-Package pdftex.def Info: figuras/MIMD.png  used on input line 440.
+Package pdftex.def Info: figuras/MIMD.png  used on input line 476.
 (pdftex.def)             Requested size: 177.31487pt x 161.48961pt.
- [30
+ [28
 
  <./figuras/MIMD.png>]
-<figuras/brinquedao.jpg, id=1358, 1003.75pt x 543.02875pt>
+<figuras/brinquedao.jpg, id=1280, 1003.75pt x 543.02875pt>
 File: figuras/brinquedao.jpg Graphic file (type jpg)
 <use figuras/brinquedao.jpg>
-Package pdftex.def Info: figuras/brinquedao.jpg  used on input line 450.
-(pdftex.def)             Requested size: 232.59499pt x 125.83029pt.
+Package pdftex.def Info: figuras/brinquedao.jpg  used on input line 486.
+(pdftex.def)             Requested size: 261.66658pt x 141.56529pt.
 
-[31
+[29
 
- <./figuras/brinquedao.jpg>] [32
+ <./figuras/brinquedao.jpg>] [30
 
-] [33
+] [31
 
-] [34
+] [32
 
 ]
-<figuras/PEs_NoC_mesh.png, id=1518, 569.9694pt x 290.5254pt>
+<figuras/PEs_NoC_mesh.png, id=1441, 569.9694pt x 290.5254pt>
 File: figuras/PEs_NoC_mesh.png Graphic file (type png)
 <use figuras/PEs_NoC_mesh.png>
-Package pdftex.def Info: figuras/PEs_NoC_mesh.png  used on input line 485.
+Package pdftex.def Info: figuras/PEs_NoC_mesh.png  used on input line 521.
 (pdftex.def)             Requested size: 261.66658pt x 133.38174pt.
- [35
+ [33
 
- <./figuras/PEs_NoC_mesh.png>] [36
+ <./figuras/PEs_NoC_mesh.png>] [34
+
+] [35
+
+] [36
 
 ] [37
 
-] [38
-
-] [39
-
 ]
-<figuras/MensagemPacoteFlit.png, id=1723, 258.34724pt x 284.9847pt>
+<figuras/MensagemPacoteFlit.png, id=1646, 258.34724pt x 284.9847pt>
 File: figuras/MensagemPacoteFlit.png Graphic file (type png)
 <use figuras/MensagemPacoteFlit.png>
-Package pdftex.def Info: figuras/MensagemPacoteFlit.png  used on input line 531
+Package pdftex.def Info: figuras/MensagemPacoteFlit.png  used on input line 567
 .
 (pdftex.def)             Requested size: 170.79747pt x 188.40181pt.
- [40
+ [38
 
  <./figuras/MensagemPacoteFlit.png>]
-<figuras/Memphis.png, id=1767, 501.37312pt x 499.8675pt>
+<figuras/Memphis.png, id=1689, 501.37312pt x 499.8675pt>
 File: figuras/Memphis.png Graphic file (type png)
 <use figuras/Memphis.png>
-Package pdftex.def Info: figuras/Memphis.png  used on input line 546.
+Package pdftex.def Info: figuras/Memphis.png  used on input line 582.
 (pdftex.def)             Requested size: 174.44734pt x 173.92654pt.
- [41
+ [39
 
- <./figuras/Memphis.png>] [42
+ <./figuras/Memphis.png>]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [40
+
+]
+[41] [42
 
 ] [43
 
-] [44
+] (./estagDocente_apresentacao.bbl) [44
 
-]
-<figuras/logo_uerj_cinza.png, id=1929, 292.4526pt x 321.8424pt>
+ </usr/share/texlive/texmf-dist/tex/latex/beamer/beamericonarticle.pdf>]
+<figuras/logo_uerj_cinza.png, id=1939, 292.4526pt x 321.8424pt>
 File: figuras/logo_uerj_cinza.png Graphic file (type png)
 <use figuras/logo_uerj_cinza.png>
-Package pdftex.def Info: figuras/logo_uerj_cinza.png  used on input line 590.
+Package pdftex.def Info: figuras/logo_uerj_cinza.png  used on input line 630.
 (pdftex.def)             Requested size: 73.37178pt x 80.7448pt.
  [45
 
  <./figuras/logo_uerj_cinza.png>]
-\tf@nav=\write8
-\openout8 = `estagDocente_apresentacao.nav'.
+\tf@nav=\write9
+\openout9 = `estagDocente_apresentacao.nav'.
 
-\tf@toc=\write9
-\openout9 = `estagDocente_apresentacao.toc'.
+\tf@toc=\write10
+\openout10 = `estagDocente_apresentacao.toc'.
 
-\tf@snm=\write10
-\openout10 = `estagDocente_apresentacao.snm'.
+\tf@snm=\write11
+\openout11 = `estagDocente_apresentacao.snm'.
 
-Package atveryend Info: Empty hook `BeforeClearDocument' on input line 603.
-Package atveryend Info: Empty hook `AfterLastShipout' on input line 603.
-
-(./estagDocente_apresentacao.aux)
-Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 603.
-Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 603.
+Package atveryend Info: Empty hook `BeforeClearDocument' on input line 643.
+Package atveryend Info: Empty hook `AfterLastShipout' on input line 643.
+ (./estagDocente_apresentacao.aux)
+Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 643.
+Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 643.
 Package rerunfilecheck Info: File `estagDocente_apresentacao.out' has not chang
 ed.
-(rerunfilecheck)             Checksum: F17297909A65A9052AFD81F85E3F425E;922.
+(rerunfilecheck)             Checksum: 82457F235F42A33CA4F2089022A3485F;926.
 
 
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
  ) 
 Here is how much of TeX's memory you used:
- 24288 strings out of 492615
- 481371 string characters out of 6131390
- 611575 words of memory out of 5000000
- 27495 multiletter control sequences out of 15000+600000
- 25492 words of font info for 92 fonts, out of 8000000 for 9000
+ 24631 strings out of 492615
+ 486619 string characters out of 6131390
+ 615172 words of memory out of 5000000
+ 27808 multiletter control sequences out of 15000+600000
+ 19459 words of font info for 70 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 56i,16n,94p,811b,837s stack positions out of 5000i,500n,10000p,200000b,80000s
-</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></us
-r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/shar
-e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/share/texl
-ive/texmf-dist/fonts/type1/public/amsfonts/cm/cmss10.pfb></usr/share/texlive/te
-xmf-dist/fonts/type1/public/amsfonts/cm/cmss12.pfb></usr/share/texlive/texmf-di
-st/fonts/type1/public/amsfonts/cm/cmss17.pfb></usr/share/texlive/texmf-dist/fon
-ts/type1/public/amsfonts/cm/cmss8.pfb></usr/share/texlive/texmf-dist/fonts/type
-1/public/amsfonts/cm/cmss9.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
-c/amsfonts/cm/cmssbx10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/am
-sfonts/cm/cmssi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfont
-s/cm/cmssi12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/
-cmssi8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10
-.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></
-usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt8.pfb>
-Output written on estagDocente_apresentacao.pdf (45 pages, 4178979 bytes).
+ 56i,16n,94p,811b,631s stack positions out of 5000i,500n,10000p,200000b,80000s
+</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmss10.pfb></us
+r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmss12.pfb></usr/shar
+e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmss8.pfb></usr/share/texli
+ve/texmf-dist/fonts/type1/public/amsfonts/cm/cmss9.pfb></usr/share/texlive/texm
+f-dist/fonts/type1/public/amsfonts/cm/cmssbx10.pfb></usr/share/texlive/texmf-di
+st/fonts/type1/public/amsfonts/cm/cmssi10.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmssi12.pfb></usr/share/texlive/texmf-dist/fonts/t
+ype1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/p
+ublic/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/a
+msfonts/cm/cmsy9.pfb>
+Output written on estagDocente_apresentacao.pdf (45 pages, 4389874 bytes).
 PDF statistics:
- 2052 PDF objects out of 2073 (max. 8388607)
- 1925 compressed objects within 20 object streams
- 124 named destinations out of 1000 (max. 500000)
- 270 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 2045 PDF objects out of 2073 (max. 8388607)
+ 1915 compressed objects within 20 object streams
+ 125 named destinations out of 1000 (max. 500000)
+ 280 words of extra memory for PDF output out of 10000 (max. 10000000)
 

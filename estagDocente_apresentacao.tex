@@ -9,12 +9,17 @@
 \usepackage{graphbox}
 \usepackage{ragged2e}
 \usepackage{url}
+\usepackage[alf]{abntex2cite}
+\usepackage[audience=Graduacao]{beameraudience}  % Definidas: PEL, 
 
 \usepackage{tikz}
 \usetikzlibrary{positioning, calc}
 
 \title{Sobre Paralelismo e Redes Intra-chip}
 \author[Alexandre N. Cardoso]{\includegraphics[height=3.7cm]{figuras/Bolota2021}\\Alexandre N. Cardoso}
+%\logo{}
+\date{Segunda-feira, 24.05.2021}
+\institute{Programa de Pós-Graduação em Engenharia Eletrônica, UERJ}
 
 
 \begin{document}
@@ -122,7 +127,7 @@ Provocação: ``Tem mercado..?''
 \vfill
 \begin{itemize}
 	\item Em quanto tempo será entregue o primeiro resultado
-	\item E em quanto tempo depois, entrega-se os demais..?
+	\item E em quanto tempo depois, entregam-se os demais..?
 \end{itemize}
 \end{frame}
 
@@ -135,7 +140,7 @@ Provocação: ``Tem mercado..?''
 {\Large Lei de Moore (1965):}\\
 ``O número de componentes que se pode colocar em um circuito integrado dobra (sem custo em área) a cada um ou dois anos.''\\
 \vfill
-Implica dizer que os transistores poderiam ser reduzidos mais e mais, permitindo mais componentes por pastilha.\\
+Implica dizer que os transistores poderiam ser reduzidos mais e mais, permitindo-se mais componentes por pastilha.\\
 \vfill
 
 \begin{figure}
@@ -225,26 +230,104 @@ Definições várias:
 
 
 \begin{frame}{Elemento Processador: "Computador Completo"}
-content...
+\begin{figure}
+	\centering
+	\includegraphics[width=0.7\linewidth]{figuras/PE}
+	\caption[Componentes ``gerais'' de um Elemento Processador]{Componentes ``gerais'' de um Elemento Processador}
+	\label{fig:pe}
+\end{figure}
+
 \end{frame}
 
 
 \begin{frame}{Elemento Processador: Comunicação}
-content...
+(dúvida: como abordar? Arquiteturas?)
 \end{frame}
 
 
 \subsection{Programação Paralela}
 
+\begin{frame}{O que é paralelizar?}
+\begin{figure}
+	\centering
+	\includegraphics[width=0.9\linewidth]{figuras/multiplicacaoMatrizes}
+	\caption[A multiplicação de matrizes é um exemplo de problema ``embaraçosamente paralelo'']{A multiplicação de matrizes é um exemplo de problema ``embaraçosamente paralelo''}
+	\label{fig:multiplicacaomatrizes}
+\end{figure}
 
-\begin{frame}{O que é "paralelizar"?}
-	\begin{figure}
-		\centering
-		\includegraphics[width=0.8\linewidth]{figuras/speedUp01}
-		\caption[``Paralelizando'' trechos ``caros'' do seu programa.]{``Paralelizando'' trechos ``caros'' do seu programa.}
-		\label{speedup01}
-	\end{figure}
 \end{frame}
+
+
+\begin{frame}{O que é paralelizar?}
+\begin{figure}
+\centering
+\includegraphics[width=0.9\linewidth]{figuras/multiplicacaoMatrizes_CPUs}
+\caption[A multiplicação de matrizes é um exemplo de problema ``embaraçosamente paralelo'']{A multiplicação de matrizes é um exemplo de problema ``embaraçosamente paralelo''}
+\label{fig:multiplicacaomatrizes_CPUs}
+\end{figure}
+
+\end{frame}
+
+
+\justfor{PEL}{\begin{frame}{O que é "paralelizar"?}
+	\begin{figure}
+		\centering		
+		\begin{tikzpicture}
+		[
+		node distance=3mm and 20mm, >=stealth, auto,
+		circulogrande/.style={circle, draw=black!10, fill=black!90, very thick, minimum size=7mm},
+		circulopequeno/.style={circle, draw=black!10, fill=black!90, very thick, minimum size=3mm},
+		quadrado/.style={rectangle, draw=black!10, fill=black!90, very thick, minimum size=7mm},
+		]
+		
+		\node[circulogrande, label={[align=center] \scriptsize f.transferência}]  (combinador)                              {\Huge $\Sigma$};
+		\node[quadrado, label={[align=center] \scriptsize f.ativação}]       (ativacao)  [right=10mm of combinador]      {\Huge $\varphi$};
+		\node[circulopequeno, label={[align=center] \scriptsize pesos}] (w1j)          [above left=of combinador] {$w_{1j}$};
+		\node[circulopequeno] (w2j)          [below=of w1j] {$w_{2j}$};
+		\node[circulopequeno] (w3j)          [below=of w2j] {$w_{3j}$};
+		\node[circulopequeno] (wnj)          [below=7mm of w3j] {$w_{nj}$};
+		\node at ($(w3j)!.45!(wnj)$) {\vdots};
+		\node[draw=none,fill=none] (x1) [left=10mm of w1j] {$x_1$};
+		\node[draw=none,fill=none] (x2) [left=10mm of w2j] {$x_2$};
+		\node[draw=none,fill=none] (x3) [left=10mm of w3j] {$x_3$};
+		\node[draw=none,fill=none] (xn) [left=10mm of wnj] {$x_n$};
+		\node at ($(x3)!.45!(xn)$) {\vdots};
+		\node[draw=none,fill=none, label=below: \scriptsize (bias)] (tetaj) [below=10mm of combinador] {$x_0 \cdot w_{0j}$};
+		\node[draw=none,fill=none, label=below: \scriptsize (saída)] (yj) [right=10mm of ativacao] {$y_j$};
+		
+		\draw[->] (combinador) -- (ativacao);
+		\draw[->] (w1j) -- (combinador);
+		\draw[->] (w2j) -- (combinador);
+		\draw[->] (w3j) -- (combinador);
+		\draw[->] (wnj) -- (combinador);
+		
+		\draw[->] (x1) -- (w1j);
+		\draw[->] (x2) -- (w2j);
+		\draw[->] (x3) -- (w3j);
+		\draw[->] (xn) -- (wnj);
+		
+		\draw[->] (tetaj) -- (combinador);
+		\draw[->] (ativacao) -- (yj);
+		
+		
+		\end{tikzpicture}	
+		
+		%\includegraphics[width=0.54\linewidth]{figuras/Rosenblattperceptron}
+		
+		\caption[Um Perceptron de Rosenblatt]{Um Perceptron de Rosenblatt}
+		\label{rosenblatt_perceptron}
+	\end{figure}
+\end{frame}}
+
+
+\justfor{PEL}{\begin{frame}{O que é "paralelizar"?}
+\begin{figure}
+	\centering
+	\includegraphics[width=0.60\linewidth]{figuras/nn_dense}	
+	\caption[Vários Perceptrons formando uma rede. Alguns problemas são ``embaraçosamente paralelos''.]{Vários Perceptrons formando uma rede. Alguns problemas são ``embaraçosamente paralelos''.}
+	\label{nn_dense}
+\end{figure}
+\end{frame}}
 
 
 \begin{frame}{Máquinas Paralelas - Lei de Amdahl}
@@ -254,7 +337,7 @@ content...
 \end{frame}
 
 
-\begin{frame}{Máquinas Paralelas - Lei de Amdahl}
+\justfor{PEL}{\begin{frame}{Máquinas Paralelas - Lei de Amdahl}
 Seja 
 \\$F_s \in [0,1]$ a fração não-paralelizável do programa,
 \\$S(n)$ o \textit{speedup} para $n$ \textit{threads},
@@ -270,72 +353,21 @@ logo {\Large $S(n) = \frac{T(1)}{T(1) \left(F_s + \frac{1}{n}(1 - F_s)\right)} =
 
 Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 
-\end{frame}
-
-
-\begin{frame}{O que é "paralelizar"?}
-	\begin{figure}
-		\centering		
-		\begin{tikzpicture}
-			[
-			node distance=3mm and 20mm, >=stealth, auto,
-			circulogrande/.style={circle, draw=black!10, fill=black!90, very thick, minimum size=7mm},
-			circulopequeno/.style={circle, draw=black!10, fill=black!90, very thick, minimum size=3mm},
-			quadrado/.style={rectangle, draw=black!10, fill=black!90, very thick, minimum size=7mm},
-			]
-			
-			\node[circulogrande, label={[align=center] \scriptsize f.transferência}]  (combinador)                              {\Huge $\Sigma$};
-			\node[quadrado, label={[align=center] \scriptsize f.ativação}]       (ativacao)  [right=10mm of combinador]      {\Huge $\varphi$};
-			\node[circulopequeno, label={[align=center] \scriptsize pesos}] (w1j)          [above left=of combinador] {$w_{1j}$};
-			\node[circulopequeno] (w2j)          [below=of w1j] {$w_{2j}$};
-			\node[circulopequeno] (w3j)          [below=of w2j] {$w_{3j}$};
-			\node[circulopequeno] (wnj)          [below=7mm of w3j] {$w_{nj}$};
-			\node at ($(w3j)!.45!(wnj)$) {\vdots};
-			\node[draw=none,fill=none] (x1) [left=10mm of w1j] {$x_1$};
-			\node[draw=none,fill=none] (x2) [left=10mm of w2j] {$x_2$};
-			\node[draw=none,fill=none] (x3) [left=10mm of w3j] {$x_3$};
-			\node[draw=none,fill=none] (xn) [left=10mm of wnj] {$x_n$};
-			\node at ($(x3)!.45!(xn)$) {\vdots};
-			\node[draw=none,fill=none, label=below: \scriptsize (bias)] (tetaj) [below=10mm of combinador] {$x_0 \cdot w_{0j}$};
-			\node[draw=none,fill=none, label=below: \scriptsize (saída)] (yj) [right=10mm of ativacao] {$y_j$};
-			
-			\draw[->] (combinador) -- (ativacao);
-			\draw[->] (w1j) -- (combinador);
-			\draw[->] (w2j) -- (combinador);
-			\draw[->] (w3j) -- (combinador);
-			\draw[->] (wnj) -- (combinador);
-			
-			\draw[->] (x1) -- (w1j);
-			\draw[->] (x2) -- (w2j);
-			\draw[->] (x3) -- (w3j);
-			\draw[->] (xn) -- (wnj);
-			
-			\draw[->] (tetaj) -- (combinador);
-			\draw[->] (ativacao) -- (yj);
-			
-			
-		\end{tikzpicture}	
-		
-		%\includegraphics[width=0.54\linewidth]{figuras/Rosenblattperceptron}
-		
-		\caption[Um Perceptron de Rosenblatt]{Um Perceptron de Rosenblatt}
-		\label{rosenblatt_perceptron}
-	\end{figure}
-\end{frame}
+\end{frame}}
 
 
 \begin{frame}{O que é "paralelizar"?}
 \begin{figure}
 	\centering
-	\includegraphics[width=0.60\linewidth]{figuras/nn_dense}	
-	\caption[Vários Perceptrons formando uma rede. Alguns problemas são ``embaraçosamente paralelos''.]{Vários Perceptrons formando uma rede. Alguns problemas são ``embaraçosamente paralelos''.}
-	\label{nn_dense}
+	\includegraphics[width=0.8\linewidth]{figuras/speedUp01}
+	\caption[``Paralelizando'' trechos ``caros'' do seu programa.]{``Paralelizando'' trechos ``caros'' do seu programa.}
+	\label{speedup01}
 \end{figure}
 \end{frame}
 
 
 \begin{frame}{Multiprocessamento e Paralelismo - Conceito}
-(um diagrama para ilustrar o conceito geral de máquinas paralelas)
+(um diagrama para ilustrar o conceito geral de máquinas paralelas)(dúvida: como diagramar sem antecipar os diagramas ilustrando as topologias "Flynn"?)
 \end{frame}
 
 
@@ -393,13 +425,15 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 			\multicolumn{2}{c}{} & única & múltiplas \\ 
 			\hline 
 			\multirow{4}{*}{\rotatebox{90}{dados}} & \multirow{2}{*}{únicos} & \tiny{Single Instruction, Single Data} & \tiny{Multiple Instructions, Single Data} \\ 
-			&  & SISD & MISD \\ 
+			&  & SISD & MISD*\\ 
 			\cline{2-4} 
 			&  \multirow{2}{*}{múltiplos} & \tiny{Single Instruction, Multiple Data} & \tiny{Multiple Instructions, Multiple Data} \\ 
 			&  & SIMD & MIMD \\ 
 			\hline 
 		\end{tabular} 
 	\end{center}
+	\vspace{1cm}
+	{\scriptsize * De todas as classes da Taxonomia de Flynn, a MISD é a única que não tem uma implementação comercial em sistemas embutidos. \\ \cite{Hennessy2012}}
 \end{frame}
 
 
@@ -415,20 +449,22 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 \begin{frame}{Paralelismo - Taxonomia de Flynn}
 	\begin{figure}
 		\centering
-		\includegraphics[height=0.6\textheight]{figuras/SIMD}
-		\caption[De certa maneira, uma GPU pode ser considerada uma arquitetura SIMD.]{De certa maneira, uma GPU pode ser considerada uma arquitetura SIMD.}
+		\includegraphics[width=0.45\textwidth]{figuras/Hennessy_NVidia_FermiArchitecture}
+		\hfill
+		\includegraphics[width=0.45\textwidth]{figuras/SIMD}
+		\caption[GPUs são exemplos de arquiteturas SIMD. (À esquerda) diagrama simplificado de uma arquitetura Fermi (NVidia GTX480). \cite{Hennessy2012}]{GPUs são exemplos de arquiteturas SIMD. (À esquerda) diagrama simplificado de uma arquitetura Fermi (NVidia GTX480). \cite{Hennessy2012}}
 		\label{fig:simd}
 	\end{figure}
 \end{frame}
 
-\begin{frame}{Paralelismo - Taxonomia de Flynn}
-\begin{figure}
-	\centering
-	\includegraphics[height=0.6\textheight]{figuras/MISD}
-	\caption[Arquiteturas MISD são comuns em, porém não limitadas a, cenários de multimídia ou que demandam tolerância a falhas.]{Arquiteturas MISD são comuns em, porém não limitadas a, cenários de multimídia ou que demandam tolerância a falhas.}
-	\label{fig:misd}
-\end{figure}
-\end{frame}
+%\begin{frame}{Paralelismo - Taxonomia de Flynn}
+%\begin{figure}
+%	\centering
+%	\includegraphics[height=0.6\textheight]{figuras/MISD}
+%	\caption[Arquiteturas MISD]{Arquiteturas MISD}
+%	\label{fig:misd}
+%\end{figure}
+%\end{frame}
 
 \begin{frame}{Paralelismo - Taxonomia de Flynn}
 \begin{figure}
@@ -443,7 +479,7 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 \begin{frame}{Paralelismo - Taxonomia de Flynn}
 \begin{figure}
 	\centering
-	\includegraphics[width=0.8\linewidth]{figuras/brinquedao}
+	\includegraphics[width=0.9\linewidth]{figuras/brinquedao}
 	\caption[Nem todas as arquiteturas são naturalmente acomodadas em uma classe na Taxonomia de Flynn.]{Nem todas as arquiteturas são naturalmente acomodadas em uma classe na Taxonomia de Flynn.}
 	\label{fig:pipeline_brinquedao}
 \end{figure}
@@ -478,7 +514,7 @@ content...
 \begin{figure}
 	\centering
 	\includegraphics[width=0.9\linewidth]{figuras/PEs_NoC_mesh}
-	\caption[Um conjunto de PEs conectados por uma rede em malha.]{Um conjunto de PEs conectados por uma rede em malha.}
+	\caption[Um conjunto de PEs conectados por uma rede em malha 2D]{Um conjunto de PEs conectados por uma rede em malha 2D}
 	\label{fig:pesnocmesh}
 \end{figure}
 
@@ -524,7 +560,7 @@ content...
 \begin{figure}
 	\centering
 	\includegraphics[height=0.7\textheight]{figuras/MensagemPacoteFlit}
-	\caption[Mensagens, Pacotes e Flits.]{Mensagens, Pacotes e Flits.}
+	\caption[Mensagens, Pacotes e Flits]{Mensagens, Pacotes e Flits}
 	\label{fig:mensagempacoteflit}
 \end{figure}
 
@@ -549,12 +585,12 @@ MEMPHIS \\
 
 \section{Conclusão}
 
-\begin{frame}{Não mencionamos...}
+\justfor[nobody]{\begin{frame}{Não mencionamos...}
 	\begin{itemize}
 		\item Superposição entre I/O e operações de CPU
 	\end{itemize}
 	
-\end{frame}
+\end{frame}}
 
 
 \begin{frame}{``Mensagem de Amor Fraterno'' $\heartsuit$}
@@ -566,16 +602,20 @@ MEMPHIS \\
 \end{frame}
 
 
-\section{Referências}
+\section{Para saber mais...}
 
-\begin{frame}{Referências}
+\begin{frame}{Para saber mais...}
 \begin{itemize}
-	\item Mourelle, Luiza (Profª.): curso de Arquitetura de Computadores (2021)
-	\item Nedjah, Nadia (Profª.): curso de Sistemas Embutidos (2020)
-	\item Bentes, Cristiana (Profª.): curso de Microcomputadores e Microprocessadores (2016)
-	\item Stenström, Per (D.Sc.): "Efficient Computing in the Post-Moore Era" (2017)
-	\item Jerger, Natalie D. Enright / Peh, Li-Shiuan: "On-Chip Networks". Morgan \& Claypool Publishers, 2009.
+	\item Mourelle, Luiza (Profª.): curso de Arquitetura de Computadores (DESC/PEL)
+	\item Nedjah, Nadia (Profª.): curso de Sistemas Embutidos (PEL)
+	\item Bentes, Cristiana (Profª.): curso de Microcomputadores e Microprocessadores (DESC)
+	\item Motta, Douglas (Prof.): curso de Programação Paralela (PEL)
 \end{itemize}
+\end{frame}
+
+
+\begin{frame}{Referências Bibliográficas}
+	\bibliography{./bibliografia.bib}
 \end{frame}
 
 
