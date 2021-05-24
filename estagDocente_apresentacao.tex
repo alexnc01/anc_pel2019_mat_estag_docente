@@ -212,6 +212,25 @@ Sistema cujos componentes se encontram em diferentes elementos processadores, à
 \end{frame}
 
 
+\subsection{System(s) on Chip(s)}
+
+
+\begin{frame}{\textit{Multiprocessor Systems-on-Chip} (MPSoCs)}
+\begin{figure}
+	\centering
+	\includegraphics[width=0.9\linewidth]{figuras/AMD-Ryzen-5000-Zen-3-Desktop-CPU_Vermeer_Die-Shot_1-scaled}
+	\caption[Máscara anotada de litografia de um processador AMD Ryzen 5000 \cite{Fritz2020}]{Máscara anotada de litografia de um processador AMD Ryzen 5000 \cite{Fritz2020}}
+	\label{fig:amd-ryzen-5000-zen-3-desktop-cpuvermeerdie-shot1-scaled}
+\end{figure}
+
+\end{frame}
+
+\begin{frame}{\textit{Multiprocessor Systems-on-Chip} (MPSoCs)}
+(um diagrama que ilustre o conceito de MPSoC)
+
+\end{frame}
+
+
 \begin{frame}{Elemento Processador: Conceito}
 
 {\Large Elemento Processador (\textit{Processing Unit - PE})}
@@ -230,6 +249,7 @@ Definições várias:
 
 
 \begin{frame}{Elemento Processador: "Computador Completo"}
+% TODO: melhorar
 \begin{figure}
 	\centering
 	\includegraphics[width=0.7\linewidth]{figuras/PE}
@@ -241,8 +261,43 @@ Definições várias:
 
 
 \begin{frame}{Elemento Processador: Comunicação}
-(dúvida: como abordar? Arquiteturas?)
+
+{\Large Tipos de Redes de Interconexão}
+\begin{itemize}
+	\item Mídia Compartilhada (estaticamente entre dispositivos)
+	\item Redes baseadas em Roteamento (de pacotes/mensagens)
+	\item Redes baseadas em Chaveamento (de circuitos)
+	\item Redes Híbridas
+\end{itemize}
+\vfill
+\flushright \cite{Duato2002}
+
 \end{frame}
+
+\begin{frame}{Mídia Compartilhada :: Barramentos}
+content...
+\end{frame}
+
+\begin{frame}{Roteamento \& Chaveamento \\:: Conexões Ponto a Ponto}
+Conexões ponto-a-ponto permitem o chaveamento de circuitos e, também, o roteamento de pacotes de dados.
+\vfill
+\begin{figure}
+	\centering
+	\includegraphics[width=0.9\linewidth]{figuras/PEs_NoC_mesh}
+	\caption[Um conjunto de PEs conectados por uma rede em malha 2D]{Um conjunto de PEs conectados por uma rede em malha 2D}
+	\label{fig:pesnocmesh}
+\end{figure}
+\end{frame}
+
+\begin{frame}{Roteamento \& Chaveamento \\:: Conexões Ponto a Ponto}
+\begin{figure}
+	\centering
+	\includegraphics[width=0.7\linewidth]{figuras/PEs_NoC_mesh_mensagens}
+	\caption[As tarefas T1 e T2 enviando mensagens a T3]{As tarefas T1 e T2 enviando mensagens a T3}
+	\label{fig:pesnocmeshmensagens}
+\end{figure}
+\end{frame}
+
 
 
 \subsection{Programação Paralela}
@@ -370,25 +425,23 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 (um diagrama para ilustrar o conceito geral de máquinas paralelas)(dúvida: como diagramar sem antecipar os diagramas ilustrando as topologias "Flynn"?)
 \end{frame}
 
-
 \begin{frame}{Estratégias de Comunicação}
 \begin{itemize}
-	\item {\large Compartilhamento de Memória}
+	\item Compartilhamento de Memória
+	\item Troca de Mensagens
+\end{itemize}
+\end{frame}
+
+
+\begin{frame}{Estratégias de Comunicação}
+
+\large Compartilhamento de Memória
 	\begin{itemize}
 			\item ``Multiprocessadores''
 		    \item Todos os PEs compartilham alguns níveis da hierarquia de memória.
 			\item É necessário garantir a proteção de áreas de memória em uso pelas tarefas executando nas PEs.
 			\item A banda passante dos níveis de memória pode ser um complicador.
 	\end{itemize}
-	\item {\large Troca de Mensagens}
-	\begin{itemize}
-			\item ``Multicomputadores''
-		    \item Cada PE terá seu próprio sistema de memória.
-			\item As mensagens transportarão dados a processar, mas também serão usadas para controle e coordenação entre PEs. 
-			\item Novamente, o meio de comunicação pode representar um gargalo.
-			\item O \textit{overhead} de comunicação é outro fator a ser considerado.
-	\end{itemize}
-\end{itemize}
 \end{frame}
 
 
@@ -402,6 +455,17 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 \end{figure}
 \end{frame}
 
+\begin{frame}{Estratégias de Comunicação}
+
+\large Troca de Mensagens
+	\begin{itemize}
+		\item ``Multicomputadores''
+		\item Cada PE terá seu próprio sistema de memória.
+		\item As mensagens transportarão dados a processar, mas também serão usadas para controle e coordenação entre PEs. 
+		\item Novamente, o meio de comunicação pode representar um gargalo.
+		\item O \textit{overhead} de comunicação é outro fator a ser considerado.
+	\end{itemize}
+\end{frame}
 
 \begin{frame}{Comunicação :: Troca de Mensagens}
 \begin{figure}
@@ -437,7 +501,7 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 \end{frame}
 
 
-\begin{frame}{Paralelismo - Taxonomia de Flynn}
+\begin{frame}{Paralelismo - Taxonomia de Flynn :: SISD}
 	\begin{figure}
 		\centering
 		\includegraphics[height=0.6\textheight]{figuras/SISD}
@@ -446,18 +510,25 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 	\end{figure}
 \end{frame}
 
-\begin{frame}{Paralelismo - Taxonomia de Flynn}
+\begin{frame}{Paralelismo - Taxonomia de Flynn :: SIMD}
+\begin{figure}
+	\centering
+	\includegraphics[width=0.6\textwidth]{figuras/SIMD}
+	\caption[Em uma arquitetura SIMD, uma mesma operação é executada sobre múltiplos dados simultaneamente]{Em uma arquitetura SIMD, uma mesma operação é executada sobre múltiplos dados simultaneamente}
+	\label{fig:simd}
+\end{figure}
+\end{frame}
+
+\begin{frame}{Paralelismo - Taxonomia de Flynn :: SIMD}
 	\begin{figure}
 		\centering
-		\includegraphics[width=0.45\textwidth]{figuras/Hennessy_NVidia_FermiArchitecture}
-		\hfill
-		\includegraphics[width=0.45\textwidth]{figuras/SIMD}
-		\caption[GPUs são exemplos de arquiteturas SIMD. (À esquerda) diagrama simplificado de uma arquitetura Fermi (NVidia GTX480). \cite{Hennessy2012}]{GPUs são exemplos de arquiteturas SIMD. (À esquerda) diagrama simplificado de uma arquitetura Fermi (NVidia GTX480). \cite{Hennessy2012}}
-		\label{fig:simd}
+		\includegraphics[width=0.7\textwidth]{figuras/Hennessy_NVidia_FermiArchitecture}
+		\caption[GPUs são exemplos de arquiteturas SIMD. Diagrama simplificado de uma arquitetura Fermi (NVidia GTX480). \cite{Hennessy2012}]{GPUs são exemplos de arquiteturas SIMD. Diagrama simplificado de uma arquitetura Fermi (NVidia GTX480). \cite{Hennessy2012}}
+		\label{fig:simd_fermi}
 	\end{figure}
 \end{frame}
 
-%\begin{frame}{Paralelismo - Taxonomia de Flynn}
+%\begin{frame}{Paralelismo - Taxonomia de Flynn :: MISD}
 %\begin{figure}
 %	\centering
 %	\includegraphics[height=0.6\textheight]{figuras/MISD}
@@ -466,7 +537,7 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 %\end{figure}
 %\end{frame}
 
-\begin{frame}{Paralelismo - Taxonomia de Flynn}
+\begin{frame}{Paralelismo - Taxonomia de Flynn :: MIMD}
 \begin{figure}
 	\centering
 	\includegraphics[height=0.6\textheight]{figuras/MIMD}
@@ -486,42 +557,28 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 \end{frame}
 
 
-\subsection{System(s) on Chip(s)}
-
-
-\begin{frame}{MPSoCs}
-content...
-\end{frame}
-
-
-\subsection{Esquemas clássicos de interconexão}
-
-
-\begin{frame}{Conexões Ponto a Ponto}
-content...
-\end{frame}
-
-
-\begin{frame}{Barramentos}
-content...
-\end{frame}
-
-
 \section{Sobre Redes Intra-chip}
 
-
-\begin{frame}{Redes de Comutação de Pacotes (\textit{intra-chip?!})}
+\begin{frame}{Evolução das Arquiteturas de Comunicação \textit{On-Chip}}
 \begin{figure}
 	\centering
-	\includegraphics[width=0.9\linewidth]{figuras/PEs_NoC_mesh}
-	\caption[Um conjunto de PEs conectados por uma rede em malha 2D]{Um conjunto de PEs conectados por uma rede em malha 2D}
-	\label{fig:pesnocmesh}
+	\includegraphics[width=0.9\linewidth]{figuras/Pasricha2010/evolucaoArquiteturasComunicacao}
+	\caption[A evolução das arquiteturas de comunicação ``on-chip'' \cite{Pasricha2008}]{A evolução das arquiteturas de comunicação ``on-chip'' \cite{Pasricha2008}}
+	\label{fig:evolucaoarquiteturascomunicacao}
 \end{figure}
 
 \end{frame}
 
+\begin{frame}{Evolução das Arquiteturas de Comunicação \textit{On-Chip}}
+\begin{figure}
+	\centering
+	\includegraphics[width=0.45\linewidth]{figuras/Pasricha2010/MPSoC_AdHocBus}
+	\caption[Arquitetura baseada em barramentos \cite{Pasricha2008}]{Arquitetura baseada em barramentos \cite{Pasricha2008}}
+	\label{fig:mpsocadhocbus}
+\end{figure}
 
-\subsection{Network(s) on Chip(s)}
+
+\end{frame}
 
 \begin{frame}{Redes Intra-chip - Vantagens}
 \begin{itemize}
@@ -560,7 +617,7 @@ content...
 \begin{figure}
 	\centering
 	\includegraphics[height=0.7\textheight]{figuras/MensagemPacoteFlit}
-	\caption[Mensagens, Pacotes e Flits]{Mensagens, Pacotes e Flits}
+	\caption[Mensagens, Pacotes e Flits \cite{Pasricha2008}]{Mensagens, Pacotes e Flits \cite{Pasricha2008}}
 	\label{fig:mensagempacoteflit}
 \end{figure}
 
@@ -568,7 +625,6 @@ content...
 
 
 \section{Demonstração}
-
 
 \begin{frame}{Prática}
 
@@ -585,12 +641,12 @@ MEMPHIS \\
 
 \section{Conclusão}
 
-\justfor[nobody]{\begin{frame}{Não mencionamos...}
+\justfor{nobody}{ \begin{frame}{Não mencionamos...}
 	\begin{itemize}
 		\item Superposição entre I/O e operações de CPU
 	\end{itemize}
 	
-\end{frame}}
+\end{frame} }
 
 
 \begin{frame}{``Mensagem de Amor Fraterno'' $\heartsuit$}
@@ -600,7 +656,6 @@ MEMPHIS \\
 		\item Na chamada "Era Pós-Moore" associada a um tempo que demanda computação mais e mais, os \textit{chips} voltam a ser concebidos sob certo grau de especialização ou são simplesmente customizáveis (a exemplo dos FPGAs), além de ``verdes''. O raciocínio paralelo pode ajudar a viabilizar o uso ótimo de recursos de hardware.
 	\end{enumerate}
 \end{frame}
-
 
 \section{Para saber mais...}
 
@@ -620,6 +675,16 @@ MEMPHIS \\
 
 
 \section*{:: fim ::}
+
+\begin{frame}{Serial x Paralelo}
+Provocação: qual animal seria o mais perigoso?
+\begin{figure}
+	\centering
+	\includegraphics[align=c,width=0.49\linewidth]{figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlife}
+	\includegraphics[align=c,width=0.49\linewidth]{figuras/bees-4954665_960_720}
+	\label{fig:animais}
+\end{figure}
+\end{frame}
 
 \begin{frame}
 \begin{center}

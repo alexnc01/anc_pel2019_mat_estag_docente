@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2019/dev/Debian) (preloaded format=pdflatex 2020.3.22)  23 MAY 2021 12:47
+This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2019/dev/Debian) (preloaded format=pdflatex 2020.3.22)  24 MAY 2021 07:14
 entering extended mode
  \write18 enabled.
  %&-line parsing enabled.
@@ -969,7 +969,11 @@ runsystem(which pygmentize && touch estagDocente_apresentacao.aex)...executed.
 
 runsystem(rm estagDocente_apresentacao.aex)...executed.
 
-(./estagDocente_apresentacao.aux)
+(./estagDocente_apresentacao.aux
+
+LaTeX Warning: Label `fig:animais' multiply defined.
+
+)
 \openout1 = `estagDocente_apresentacao.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 25.
@@ -1151,7 +1155,7 @@ Dictionary: translator-theorem-dictionary, Language: English
 LaTeX Info: Redefining \selectfont on input line 25.
 
 (./estagDocente_apresentacao.nav)
-<figuras/Bolota2021.png, id=69, 265.74281pt x 372.64218pt>
+<figuras/Bolota2021.png, id=61, 265.74281pt x 372.64218pt>
 File: figuras/Bolota2021.png Graphic file (type png)
 <use figuras/Bolota2021.png>
 Package pdftex.def Info: figuras/Bolota2021.png  used on input line 30.
@@ -1163,7 +1167,7 @@ Package pdftex.def Info: figuras/Bolota2021.png  used on input line 30.
 
 ]
 <figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlife.jpg
-, id=166, 883.3pt x 591.20876pt>
+, id=152, 883.3pt x 591.20876pt>
 File: figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlif
 e.jpg Graphic file (type jpg)
 <use figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlife
@@ -1171,7 +1175,7 @@ e.jpg Graphic file (type jpg)
 Package pdftex.def Info: figuras/bison-european-bison-animal-large-wild-anger-b
 ull-animals-wildlife.jpg  used on input line 52.
 (pdftex.def)             Requested size: 142.46548pt x 95.3531pt.
-<figuras/bees-4954665_960_720.jpg, id=167, 963.6pt x 642.4pt>
+<figuras/bees-4954665_960_720.jpg, id=153, 963.6pt x 642.4pt>
 File: figuras/bees-4954665_960_720.jpg Graphic file (type jpg)
 <use figuras/bees-4954665_960_720.jpg>
 Package pdftex.def Info: figuras/bees-4954665_960_720.jpg  used on input line 5
@@ -1204,7 +1208,7 @@ thkerncmss.
 ] [5
 
 ]
-<figuras/speedUp00.png, id=296, 284.9847pt x 145.7445pt>
+<figuras/speedUp00.png, id=277, 284.9847pt x 145.7445pt>
 File: figuras/speedUp00.png Graphic file (type png)
 <use figuras/speedUp00.png>
 Package pdftex.def Info: figuras/speedUp00.png  used on input line 106.
@@ -1212,7 +1216,7 @@ Package pdftex.def Info: figuras/speedUp00.png  used on input line 106.
  [6
 
  <./figuras/speedUp00.png>]
-<figuras/ProcParalelo_alocTarefas.png, id=340, 284.9847pt x 342.5598pt>
+<figuras/ProcParalelo_alocTarefas.png, id=319, 284.9847pt x 342.5598pt>
 File: figuras/ProcParalelo_alocTarefas.png Graphic file (type png)
 <use figuras/ProcParalelo_alocTarefas.png>
 Package pdftex.def Info: figuras/ProcParalelo_alocTarefas.png  used on input li
@@ -1225,7 +1229,7 @@ Overfull \vbox (1.66719pt too high) detected at line 117
 [7
 
  <./figuras/ProcParalelo_alocTarefas.png>]
-<figuras/pipeline.png, id=383, 284.9847pt x 99.4917pt>
+<figuras/pipeline.png, id=359, 284.9847pt x 99.4917pt>
 File: figuras/pipeline.png Graphic file (type png)
 <use figuras/pipeline.png>
 Package pdftex.def Info: figuras/pipeline.png  used on input line 132.
@@ -1242,7 +1246,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 153--153
 
  []
 
-<figuras/Row_of_2_nm_nanosheet_devices.jpg, id=425, 592.2125pt x 246.9225pt>
+<figuras/Row_of_2_nm_nanosheet_devices.jpg, id=400, 592.2125pt x 246.9225pt>
 File: figuras/Row_of_2_nm_nanosheet_devices.jpg Graphic file (type jpg)
 <use figuras/Row_of_2_nm_nanosheet_devices.jpg>
 Package pdftex.def Info: figuras/Row_of_2_nm_nanosheet_devices.jpg  used on inp
@@ -1258,7 +1262,7 @@ LaTeX Font Warning: Font shape `OT1/cmss/bx/it' undefined
 [10
 
 ]
-<figuras/42-years-processor-trend.png, id=510, 380.1402pt x 240.9pt>
+<figuras/42-years-processor-trend.png, id=481, 380.1402pt x 240.9pt>
 File: figuras/42-years-processor-trend.png Graphic file (type png)
 <use figuras/42-years-processor-trend.png>
 Package pdftex.def Info: figuras/42-years-processor-trend.png  used on input li
@@ -1272,7 +1276,7 @@ Overfull \hbox (5.39447pt too wide) in paragraph at lines 196--196
 es m^^Saquinas,
  []
 
-<figuras/inpe-DSC00561.jpg, id=552, 546.04pt x 364.36125pt>
+<figuras/inpe-DSC00561.jpg, id=521, 546.04pt x 364.36125pt>
 File: figuras/inpe-DSC00561.jpg Graphic file (type jpg)
 <use figuras/inpe-DSC00561.jpg>
 Package pdftex.def Info: figuras/inpe-DSC00561.jpg  used on input line 196.
@@ -1280,7 +1284,7 @@ Package pdftex.def Info: figuras/inpe-DSC00561.jpg  used on input line 196.
 [12
 
  <./figuras/inpe-DSC00561.jpg>]
-<figuras/xeon-phi-processor-block-diagram_invertedColors.png, id=596, 792.71156
+<figuras/xeon-phi-processor-block-diagram_invertedColors.png, id=561, 792.71156
 pt x 429.10312pt>
 File: figuras/xeon-phi-processor-block-diagram_invertedColors.png Graphic file 
 (type png)
@@ -1294,168 +1298,230 @@ Overfull \vbox (3.79495pt too high) detected at line 212
 
 [13
 
- <./figuras/xeon-phi-processor-block-diagram_invertedColors.png>] [14
+ <./figuras/xeon-phi-processor-block-diagram_invertedColors.png>]
+<figuras/AMD-Ryzen-5000-Zen-3-Desktop-CPU_Vermeer_Die-Shot_1-scaled.jpg, id=603
+, 2569.6pt x 1694.33pt>
+File: figuras/AMD-Ryzen-5000-Zen-3-Desktop-CPU_Vermeer_Die-Shot_1-scaled.jpg Gr
+aphic file (type jpg)
+<use figuras/AMD-Ryzen-5000-Zen-3-Desktop-CPU_Vermeer_Die-Shot_1-scaled.jpg>
+Package pdftex.def Info: figuras/AMD-Ryzen-5000-Zen-3-Desktop-CPU_Vermeer_Die-S
+hot_1-scaled.jpg  used on input line 226.
+(pdftex.def)             Requested size: 261.66658pt x 172.51947pt.
+ [14
+
+ <./figuras/AMD-Ryzen-5000-Zen-3-Desktop-CPU_Vermeer_Die-Shot_1-scaled.jpg>] [1
+5
 
 ]
-<figuras/PE.png, id=681, 405.4347pt x 284.9847pt>
+[16
+
+]
+<figuras/PE.png, id=727, 405.4347pt x 284.9847pt>
 File: figuras/PE.png Graphic file (type png)
 <use figuras/PE.png>
-Package pdftex.def Info: figuras/PE.png  used on input line 240.
+Package pdftex.def Info: figuras/PE.png  used on input line 260.
 (pdftex.def)             Requested size: 203.51895pt x 143.0573pt.
+ [17
 
-[15
+ <./figuras/PE.png>] [18
 
- <./figuras/PE.png>] [16
+] [19
 
 ]
-<figuras/multiplicacaoMatrizes.png, id=763, 968.8998pt x 284.9847pt>
+<figuras/PEs_NoC_mesh.png, id=849, 569.9694pt x 290.5254pt>
+File: figuras/PEs_NoC_mesh.png Graphic file (type png)
+<use figuras/PEs_NoC_mesh.png>
+Package pdftex.def Info: figuras/PEs_NoC_mesh.png  used on input line 290.
+(pdftex.def)             Requested size: 261.66658pt x 133.38174pt.
+ [20
+
+ <./figuras/PEs_NoC_mesh.png>]
+<figuras/PEs_NoC_mesh_mensagens.png, id=889, 342.078pt x 202.1151pt>
+File: figuras/PEs_NoC_mesh_mensagens.png Graphic file (type png)
+<use figuras/PEs_NoC_mesh_mensagens.png>
+Package pdftex.def Info: figuras/PEs_NoC_mesh_mensagens.png  used on input line
+ 299.
+(pdftex.def)             Requested size: 203.51895pt x 120.25226pt.
+
+[21
+
+ <./figuras/PEs_NoC_mesh_mensagens.png>]
+<figuras/multiplicacaoMatrizes.png, id=930, 968.8998pt x 284.9847pt>
 File: figuras/multiplicacaoMatrizes.png Graphic file (type png)
 <use figuras/multiplicacaoMatrizes.png>
 Package pdftex.def Info: figuras/multiplicacaoMatrizes.png  used on input line 
-258.
+313.
 (pdftex.def)             Requested size: 261.66658pt x 76.96428pt.
- [17
+ [22
 
  <./figuras/multiplicacaoMatrizes.png>]
-<figuras/multiplicacaoMatrizes_CPUs.png, id=808, 541.5432pt x 369.27328pt>
+<figuras/multiplicacaoMatrizes_CPUs.png, id=972, 541.5432pt x 369.27328pt>
 File: figuras/multiplicacaoMatrizes_CPUs.png Graphic file (type png)
 <use figuras/multiplicacaoMatrizes_CPUs.png>
 Package pdftex.def Info: figuras/multiplicacaoMatrizes_CPUs.png  used on input 
-line 269.
+line 324.
 (pdftex.def)             Requested size: 261.66658pt x 178.4268pt.
-
-[18
-
- <./figuras/multiplicacaoMatrizes_CPUs.png>] [19
-
-]
-<figuras/speedUp01.png, id=892, 569.9694pt x 455.301pt>
-File: figuras/speedUp01.png Graphic file (type png)
-<use figuras/speedUp01.png>
-Package pdftex.def Info: figuras/speedUp01.png  used on input line 366.
-(pdftex.def)             Requested size: 232.59499pt x 185.79926pt.
- [20
-
- <./figuras/speedUp01.png>] [21
-
-] [22
-
-]
-<figuras/memCompartilhada.png, id=1017, 491.436pt x 284.9847pt>
-File: figuras/memCompartilhada.png Graphic file (type png)
-<use figuras/memCompartilhada.png>
-Package pdftex.def Info: figuras/memCompartilhada.png  used on input line 403.
-(pdftex.def)             Requested size: 203.51895pt x 118.02292pt.
  [23
 
- <./figuras/memCompartilhada.png>]
-<figuras/trocaMensagens.png, id=1059, 284.9847pt x 257.5221pt>
-File: figuras/trocaMensagens.png Graphic file (type png)
-<use figuras/trocaMensagens.png>
-Package pdftex.def Info: figuras/trocaMensagens.png  used on input line 413.
-(pdftex.def)             Requested size: 203.51895pt x 183.9147pt.
- [24
-
- <./figuras/trocaMensagens.png (PNG copy)>] [25
+ <./figuras/multiplicacaoMatrizes_CPUs.png>] [24
 
 ]
-<figuras/SISD.png, id=1146, 284.9847pt x 1157.5245pt>
+<figuras/speedUp01.png, id=1052, 569.9694pt x 455.301pt>
+File: figuras/speedUp01.png Graphic file (type png)
+<use figuras/speedUp01.png>
+Package pdftex.def Info: figuras/speedUp01.png  used on input line 421.
+(pdftex.def)             Requested size: 232.59499pt x 185.79926pt.
+ [25
+
+ <./figuras/speedUp01.png>] [26
+
+] [27
+
+] [28
+
+]
+<figuras/memCompartilhada.png, id=1209, 491.436pt x 284.9847pt>
+File: figuras/memCompartilhada.png Graphic file (type png)
+<use figuras/memCompartilhada.png>
+Package pdftex.def Info: figuras/memCompartilhada.png  used on input line 456.
+(pdftex.def)             Requested size: 203.51895pt x 118.02292pt.
+ [29
+
+ <./figuras/memCompartilhada.png>] [30
+
+]
+<figuras/trocaMensagens.png, id=1288, 284.9847pt x 257.5221pt>
+File: figuras/trocaMensagens.png Graphic file (type png)
+<use figuras/trocaMensagens.png>
+Package pdftex.def Info: figuras/trocaMensagens.png  used on input line 477.
+(pdftex.def)             Requested size: 203.51895pt x 183.9147pt.
+ [31
+
+ <./figuras/trocaMensagens.png (PNG copy)>] [32
+
+]
+<figuras/SISD.png, id=1370, 284.9847pt x 1157.5245pt>
 File: figuras/SISD.png Graphic file (type png)
 <use figuras/SISD.png>
-Package pdftex.def Info: figuras/SISD.png  used on input line 447.
+Package pdftex.def Info: figuras/SISD.png  used on input line 511.
 (pdftex.def)             Requested size: 39.75842pt x 161.48961pt.
- [26
+ [33
 
  <./figuras/SISD.png>]
-<figuras/Hennessy_NVidia_FermiArchitecture.jpg, id=1189, 337.041pt x 264.771pt>
+<figuras/SIMD.png, id=1411, 284.9847pt x 259.54774pt>
+File: figuras/SIMD.png Graphic file (type png)
+<use figuras/SIMD.png>
+Package pdftex.def Info: figuras/SIMD.png  used on input line 520.
+(pdftex.def)             Requested size: 174.44734pt x 158.8823pt.
+ [34
+
+ <./figuras/SIMD.png>]
+<figuras/Hennessy_NVidia_FermiArchitecture.jpg, id=1453, 337.041pt x 264.771pt>
 
 File: figuras/Hennessy_NVidia_FermiArchitecture.jpg Graphic file (type jpg)
 <use figuras/Hennessy_NVidia_FermiArchitecture.jpg>
 Package pdftex.def Info: figuras/Hennessy_NVidia_FermiArchitecture.jpg  used on
- input line 458.
-(pdftex.def)             Requested size: 130.83328pt x 102.7795pt.
-<figuras/SIMD.png, id=1190, 284.9847pt x 259.54774pt>
-File: figuras/SIMD.png Graphic file (type png)
-<use figuras/SIMD.png>
-Package pdftex.def Info: figuras/SIMD.png  used on input line 458.
-(pdftex.def)             Requested size: 130.83328pt x 119.15973pt.
- [27
+ input line 529.
+(pdftex.def)             Requested size: 203.51895pt x 159.88191pt.
+ [35
 
- <./figuras/Hennessy_NVidia_FermiArchitecture.jpg> <./figuras/SIMD.png>]
-<figuras/MIMD.png, id=1238, 284.9847pt x 259.54774pt>
+ <./figuras/Hennessy_NVidia_FermiArchitecture.jpg>]
+<figuras/MIMD.png, id=1497, 284.9847pt x 259.54774pt>
 File: figuras/MIMD.png Graphic file (type png)
 <use figuras/MIMD.png>
-Package pdftex.def Info: figuras/MIMD.png  used on input line 476.
+Package pdftex.def Info: figuras/MIMD.png  used on input line 547.
 (pdftex.def)             Requested size: 177.31487pt x 161.48961pt.
- [28
+
+[36
 
  <./figuras/MIMD.png>]
-<figuras/brinquedao.jpg, id=1280, 1003.75pt x 543.02875pt>
+<figuras/brinquedao.jpg, id=1537, 1003.75pt x 543.02875pt>
 File: figuras/brinquedao.jpg Graphic file (type jpg)
 <use figuras/brinquedao.jpg>
-Package pdftex.def Info: figuras/brinquedao.jpg  used on input line 486.
+Package pdftex.def Info: figuras/brinquedao.jpg  used on input line 557.
 (pdftex.def)             Requested size: 261.66658pt x 141.56529pt.
+ [37
 
-[29
-
- <./figuras/brinquedao.jpg>] [30
-
-] [31
-
-] [32
-
-]
-<figuras/PEs_NoC_mesh.png, id=1441, 569.9694pt x 290.5254pt>
-File: figuras/PEs_NoC_mesh.png Graphic file (type png)
-<use figuras/PEs_NoC_mesh.png>
-Package pdftex.def Info: figuras/PEs_NoC_mesh.png  used on input line 521.
-(pdftex.def)             Requested size: 261.66658pt x 133.38174pt.
- [33
-
- <./figuras/PEs_NoC_mesh.png>] [34
-
-] [35
-
-] [36
-
-] [37
-
-]
-<figuras/MensagemPacoteFlit.png, id=1646, 258.34724pt x 284.9847pt>
-File: figuras/MensagemPacoteFlit.png Graphic file (type png)
-<use figuras/MensagemPacoteFlit.png>
-Package pdftex.def Info: figuras/MensagemPacoteFlit.png  used on input line 567
-.
-(pdftex.def)             Requested size: 170.79747pt x 188.40181pt.
+ <./figuras/brinquedao.jpg>]
+<figuras/Pasricha2010/evolucaoArquiteturasComunicacao.png, id=1578, 802.4379pt 
+x 284.9847pt>
+File: figuras/Pasricha2010/evolucaoArquiteturasComunicacao.png Graphic file (ty
+pe png)
+<use figuras/Pasricha2010/evolucaoArquiteturasComunicacao.png>
+Package pdftex.def Info: figuras/Pasricha2010/evolucaoArquiteturasComunicacao.p
+ng  used on input line 570.
+(pdftex.def)             Requested size: 261.66658pt x 92.932pt.
  [38
 
- <./figuras/MensagemPacoteFlit.png>]
-<figuras/Memphis.png, id=1689, 501.37312pt x 499.8675pt>
-File: figuras/Memphis.png Graphic file (type png)
-<use figuras/Memphis.png>
-Package pdftex.def Info: figuras/Memphis.png  used on input line 582.
-(pdftex.def)             Requested size: 174.44734pt x 173.92654pt.
+ <./figuras/Pasricha2010/evolucaoArquiteturasComunicacao.png>]
+<figuras/Pasricha2010/MPSoC_AdHocBus.png, id=1625, 108.1641pt x 80.4606pt>
+File: figuras/Pasricha2010/MPSoC_AdHocBus.png Graphic file (type png)
+<use figuras/Pasricha2010/MPSoC_AdHocBus.png>
+Package pdftex.def Info: figuras/Pasricha2010/MPSoC_AdHocBus.png  used on input
+ line 581.
+(pdftex.def)             Requested size: 130.83328pt x 97.32938pt.
  [39
 
- <./figuras/Memphis.png>]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+ <./figuras/Pasricha2010/MPSoC_AdHocBus.png>] [40
 
- [40
+] [41
 
-]
-[41] [42
+] [42
 
 ] [43
 
-] (./estagDocente_apresentacao.bbl) [44
+]
+<figuras/MensagemPacoteFlit.png, id=1824, 258.34724pt x 284.9847pt>
+File: figuras/MensagemPacoteFlit.png Graphic file (type png)
+<use figuras/MensagemPacoteFlit.png>
+Package pdftex.def Info: figuras/MensagemPacoteFlit.png  used on input line 624
+.
+(pdftex.def)             Requested size: 170.79747pt x 188.40181pt.
+ [44
+
+ <./figuras/MensagemPacoteFlit.png>]
+<figuras/Memphis.png, id=1867, 501.37312pt x 499.8675pt>
+File: figuras/Memphis.png Graphic file (type png)
+<use figuras/Memphis.png>
+Package pdftex.def Info: figuras/Memphis.png  used on input line 638.
+(pdftex.def)             Requested size: 174.44734pt x 173.92654pt.
+
+[45
+
+ <./figuras/Memphis.png>] [46
+
+] [47
+
+] (./estagDocente_apresentacao.bbl)
+[48
 
  </usr/share/texlive/texmf-dist/tex/latex/beamer/beamericonarticle.pdf>]
-<figuras/logo_uerj_cinza.png, id=1939, 292.4526pt x 321.8424pt>
+File: figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlif
+e.jpg Graphic file (type jpg)
+<use figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlife
+.jpg>
+Package pdftex.def Info: figuras/bison-european-bison-animal-large-wild-anger-b
+ull-animals-wildlife.jpg  used on input line 687.
+(pdftex.def)             Requested size: 142.46548pt x 95.3531pt.
+File: figuras/bees-4954665_960_720.jpg Graphic file (type jpg)
+<use figuras/bees-4954665_960_720.jpg>
+Package pdftex.def Info: figuras/bees-4954665_960_720.jpg  used on input line 6
+87.
+(pdftex.def)             Requested size: 142.46548pt x 94.97372pt.
+pdfTeX warning (ext4): destination with the same identifier (name{fig:animais})
+ has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.687 \end{frame}
+                  [49
+
+]
+<figuras/logo_uerj_cinza.png, id=2070, 292.4526pt x 321.8424pt>
 File: figuras/logo_uerj_cinza.png Graphic file (type png)
 <use figuras/logo_uerj_cinza.png>
-Package pdftex.def Info: figuras/logo_uerj_cinza.png  used on input line 630.
+Package pdftex.def Info: figuras/logo_uerj_cinza.png  used on input line 695.
 (pdftex.def)             Requested size: 73.37178pt x 80.7448pt.
- [45
+ [50
 
  <./figuras/logo_uerj_cinza.png>]
 \tf@nav=\write9
@@ -1467,27 +1533,31 @@ Package pdftex.def Info: figuras/logo_uerj_cinza.png  used on input line 630.
 \tf@snm=\write11
 \openout11 = `estagDocente_apresentacao.snm'.
 
-Package atveryend Info: Empty hook `BeforeClearDocument' on input line 643.
-Package atveryend Info: Empty hook `AfterLastShipout' on input line 643.
- (./estagDocente_apresentacao.aux)
-Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 643.
-Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 643.
+Package atveryend Info: Empty hook `BeforeClearDocument' on input line 708.
+Package atveryend Info: Empty hook `AfterLastShipout' on input line 708.
+
+(./estagDocente_apresentacao.aux)
+Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 708.
+Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 708.
 Package rerunfilecheck Info: File `estagDocente_apresentacao.out' has not chang
 ed.
-(rerunfilecheck)             Checksum: 82457F235F42A33CA4F2089022A3485F;926.
+(rerunfilecheck)             Checksum: B455F7096358704F4E606FD73EFDC58B;759.
 
 
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
+
+LaTeX Warning: There were multiply-defined labels.
+
  ) 
 Here is how much of TeX's memory you used:
- 24631 strings out of 492615
- 486619 string characters out of 6131390
- 615172 words of memory out of 5000000
- 27808 multiletter control sequences out of 15000+600000
- 19459 words of font info for 70 fonts, out of 8000000 for 9000
+ 24697 strings out of 492615
+ 488406 string characters out of 6131390
+ 614836 words of memory out of 5000000
+ 27853 multiletter control sequences out of 15000+600000
+ 21468 words of font info for 77 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 56i,16n,94p,811b,631s stack positions out of 5000i,500n,10000p,200000b,80000s
+ 56i,16n,94p,811b,624s stack positions out of 5000i,500n,10000p,200000b,80000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmss10.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmss12.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmss8.pfb></usr/share/texli
@@ -1498,10 +1568,10 @@ nts/type1/public/amsfonts/cm/cmssi12.pfb></usr/share/texlive/texmf-dist/fonts/t
 ype1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/p
 ublic/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/a
 msfonts/cm/cmsy9.pfb>
-Output written on estagDocente_apresentacao.pdf (45 pages, 4389874 bytes).
+Output written on estagDocente_apresentacao.pdf (50 pages, 5893105 bytes).
 PDF statistics:
- 2045 PDF objects out of 2073 (max. 8388607)
- 1915 compressed objects within 20 object streams
- 125 named destinations out of 1000 (max. 500000)
- 280 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 2176 PDF objects out of 2487 (max. 8388607)
+ 2027 compressed objects within 21 object streams
+ 141 named destinations out of 1000 (max. 500000)
+ 284 words of extra memory for PDF output out of 10000 (max. 10000000)
 

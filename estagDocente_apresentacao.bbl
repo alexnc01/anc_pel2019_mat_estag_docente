@@ -5,10 +5,27 @@
 \providecommand{\abntbstabout}[1]{}
 \abntbstabout{v-1.9.7 }
 
+\bibitem[Duato, Yalamanchili e Ni 2002]{Duato2002}
+\abntrefinfo{Duato, Yalamanchili e Ni}{DUATO; YALAMANCHILI; NI}{2002}
+{DUATO, J.; YALAMANCHILI, S.; NI, L. \emph{Interconnection Networks}: An
+  engineering approach. [s.l.]: Elsevier textbooks, 2002.
+ (The Morgan Kaufmann Series in Computer Architecture and Design).}
+
+\bibitem[Fritz 2020]{Fritz2020}
+\abntrefinfo{Fritz}{FRITZ}{2020}
+{FRITZ, F. \emph{AMD/Zen3/Ryzen/Vermeer}. Flickr, 2020.
+Dispon{\'\i}vel em:
+  \url{https://www.flickr.com/photos/130561288@N04/sets/72157716803186398/with/50579552573/}.}
+
 \bibitem[Hennessy e Patterson 2012]{Hennessy2012}
 \abntrefinfo{Hennessy e Patterson}{HENNESSY; PATTERSON}{2012}
 {HENNESSY, J.~L.; PATTERSON, D.~A. \emph{Computer Architecture - {A}
   Quantitative Approach, 5th Edition}. [S.l.]: Morgan Kaufmann, 2012.
 ISBN 978-0-12-383872-8.}
+
+\bibitem[Pasricha e Dutt 2008]{Pasricha2008}
+\abntrefinfo{Pasricha e Dutt}{PASRICHA; DUTT}{2008}
+{PASRICHA, S.; DUTT, N. \emph{On-Chip Communication Architectures}. [S.l.]:
+  Elsevier, 2008.}
 
 \end{thebibliography}
