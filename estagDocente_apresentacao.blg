@@ -24,42 +24,42 @@ Reallocated glb_str_end (elt_size=4) to 20 items from 10.
 +---------------------------------------------------------+
 You've used 5 entries,
             6714 wiz_defined-function locations,
-            1229 strings with 10025 characters,
-and the built_in function-call counts, 5620 in all, are:
-= -- 677
-> -- 130
-< -- 85
-+ -- 179
-- -- 40
-* -- 349
-:= -- 763
-add.period$ -- 15
+            1230 strings with 10039 characters,
+and the built_in function-call counts, 4258 in all, are:
+= -- 450
+> -- 148
+< -- 2
++ -- 101
+- -- 45
+* -- 292
+:= -- 614
+add.period$ -- 17
 call.type$ -- 5
-change.case$ -- 44
-chr.to.int$ -- 5
+change.case$ -- 48
+chr.to.int$ -- 8
 cite$ -- 4
-duplicate$ -- 392
-empty$ -- 301
-format.name$ -- 187
-if$ -- 1213
+duplicate$ -- 157
+empty$ -- 304
+format.name$ -- 211
+if$ -- 1018
 int.to.chr$ -- 0
 int.to.str$ -- 0
-missing$ -- 85
-newline$ -- 27
+missing$ -- 89
+newline$ -- 26
 num.names$ -- 20
-pop$ -- 138
+pop$ -- 143
 preamble$ -- 1
-purify$ -- 19
+purify$ -- 20
 quote$ -- 0
-skip$ -- 495
+skip$ -- 247
 stack$ -- 1
-substring$ -- 203
-swap$ -- 147
+substring$ -- 118
+swap$ -- 73
 text.length$ -- 1
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 0
 warning$ -- 0
-while$ -- 27
+while$ -- 26
 width$ -- 0
-write$ -- 67
+write$ -- 69

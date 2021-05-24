@@ -11,17 +11,17 @@
   engineering approach. [s.l.]: Elsevier textbooks, 2002.
  (The Morgan Kaufmann Series in Computer Architecture and Design).}
 
-\bibitem[Fritz 2020]{Fritz2020}
-\abntrefinfo{Fritz}{FRITZ}{2020}
-{FRITZ, F. \emph{AMD/Zen3/Ryzen/Vermeer}. Flickr, 2020.
-Dispon{\'\i}vel em:
-  \url{https://www.flickr.com/photos/130561288@N04/sets/72157716803186398/with/50579552573/}.}
-
 \bibitem[Hennessy e Patterson 2012]{Hennessy2012}
 \abntrefinfo{Hennessy e Patterson}{HENNESSY; PATTERSON}{2012}
 {HENNESSY, J.~L.; PATTERSON, D.~A. \emph{Computer Architecture - {A}
   Quantitative Approach, 5th Edition}. [S.l.]: Morgan Kaufmann, 2012.
 ISBN 978-0-12-383872-8.}
+
+\bibitem[Jerger e Peh 2009]{Jerger2009}
+\abntrefinfo{Jerger e Peh}{JERGER; PEH}{2009}
+{JERGER, N. D.~E.; PEH, L. \emph{On-Chip Networks}. [S.l.]: Morgan {\&}
+  Claypool Publishers, 2009. v.~4. 1--141~p.  (Synthesis Lectures on Computer
+  Architecture, 1).}
 
 \bibitem[Pasricha e Dutt 2008]{Pasricha2008}
 \abntrefinfo{Pasricha e Dutt}{PASRICHA; DUTT}{2008}

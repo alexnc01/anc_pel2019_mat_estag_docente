@@ -219,14 +219,9 @@ Sistema cujos componentes se encontram em diferentes elementos processadores, à
 \begin{figure}
 	\centering
 	\includegraphics[width=0.9\linewidth]{figuras/AMD-Ryzen-5000-Zen-3-Desktop-CPU_Vermeer_Die-Shot_1-scaled}
-	\caption[Máscara anotada de litografia de um processador AMD Ryzen 5000 \cite{Fritz2020}]{Máscara anotada de litografia de um processador AMD Ryzen 5000 \cite{Fritz2020}}
+	\caption[Máscara anotada de litografia de um processador AMD Ryzen 5000 ]{Máscara anotada de litografia de um processador AMD Ryzen 5000}
 	\label{fig:amd-ryzen-5000-zen-3-desktop-cpuvermeerdie-shot1-scaled}
 \end{figure}
-
-\end{frame}
-
-\begin{frame}{\textit{Multiprocessor Systems-on-Chip} (MPSoCs)}
-(um diagrama que ilustre o conceito de MPSoC)
 
 \end{frame}
 
@@ -274,8 +269,29 @@ Definições várias:
 
 \end{frame}
 
+\begin{frame}{Evolução das Arquiteturas de Comunicação \textit{On-Chip}}
+\begin{figure}
+	\centering
+	\includegraphics[width=0.9\linewidth]{figuras/Pasricha2010/evolucaoArquiteturasComunicacao}
+	\caption[A evolução das arquiteturas de comunicação ``on-chip'' \cite{Pasricha2008}]{A evolução das arquiteturas de comunicação ``on-chip'' \cite{Pasricha2008}}
+	\label{fig:evolucaoarquiteturascomunicacao}
+\end{figure}
+
+\end{frame}
+
 \begin{frame}{Mídia Compartilhada :: Barramentos}
-content...
+% TODO: melhorar!
+\begin{figure}
+	\centering
+	\includegraphics[width=0.3\linewidth]{figuras/Pasricha2010/MPSoC_AdHocBus}
+	\hfill
+	\includegraphics[width=0.3\linewidth]{figuras/Pasricha2010/MPSoC_CrossBarBus}
+	\hfill
+	\includegraphics[width=0.3\linewidth]{figuras/Pasricha2010/MPSoC_hierarchicalBus}
+	\caption[Arquiteturas baseadas em barramentos: \textit{Ad-Hoc}, \textit{Cross Bar} e Hierarquia de Barramentos \cite{Pasricha2008}]{Arquiteturas baseadas em barramentos: \textit{Ad-Hoc}, \textit{Cross Bar} e Hierarquia de Barramentos \cite{Pasricha2008}}
+	\label{fig:mpsocadhocbus}
+\end{figure}
+
 \end{frame}
 
 \begin{frame}{Roteamento \& Chaveamento \\:: Conexões Ponto a Ponto}
@@ -293,7 +309,7 @@ Conexões ponto-a-ponto permitem o chaveamento de circuitos e, também, o roteam
 \begin{figure}
 	\centering
 	\includegraphics[width=0.7\linewidth]{figuras/PEs_NoC_mesh_mensagens}
-	\caption[As tarefas T1 e T2 enviando mensagens a T3]{As tarefas T1 e T2 enviando mensagens a T3}
+	\caption[O roteamento de mensagens de T1 e T2 a T3 \cite{Jerger2009}]{O roteamento de mensagens de T1 e T2 a T3 \cite{Jerger2009}}
 	\label{fig:pesnocmeshmensagens}
 \end{figure}
 \end{frame}
@@ -301,6 +317,16 @@ Conexões ponto-a-ponto permitem o chaveamento de circuitos e, também, o roteam
 
 
 \subsection{Programação Paralela}
+
+\begin{frame}{Multiprocessamento e Paralelismo - Conceito}
+\begin{figure}
+	\centering
+	\includegraphics[width=0.9\linewidth]{figuras/UltimateEpicBattleSimulator_10KSpartansVersusChuckNorris}
+	\caption[UEBS: 10.000 Espartanos contra Chuck Norris]{UEBS: 10.000 Espartanos contra Chuck Norris}
+	\label{fig:ultimateepicbattlesimulator10kspartansversuschucknorris}
+\end{figure}
+
+\end{frame}
 
 \begin{frame}{O que é paralelizar?}
 \begin{figure}
@@ -421,9 +447,7 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 \end{frame}
 
 
-\begin{frame}{Multiprocessamento e Paralelismo - Conceito}
-(um diagrama para ilustrar o conceito geral de máquinas paralelas)(dúvida: como diagramar sem antecipar os diagramas ilustrando as topologias "Flynn"?)
-\end{frame}
+
 
 \begin{frame}{Estratégias de Comunicação}
 \begin{itemize}
@@ -559,26 +583,10 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 
 \section{Sobre Redes Intra-chip}
 
-\begin{frame}{Evolução das Arquiteturas de Comunicação \textit{On-Chip}}
-\begin{figure}
-	\centering
-	\includegraphics[width=0.9\linewidth]{figuras/Pasricha2010/evolucaoArquiteturasComunicacao}
-	\caption[A evolução das arquiteturas de comunicação ``on-chip'' \cite{Pasricha2008}]{A evolução das arquiteturas de comunicação ``on-chip'' \cite{Pasricha2008}}
-	\label{fig:evolucaoarquiteturascomunicacao}
-\end{figure}
+\begin{frame}{Sobre Redes Intra-chip}
 
 \end{frame}
 
-\begin{frame}{Evolução das Arquiteturas de Comunicação \textit{On-Chip}}
-\begin{figure}
-	\centering
-	\includegraphics[width=0.45\linewidth]{figuras/Pasricha2010/MPSoC_AdHocBus}
-	\caption[Arquitetura baseada em barramentos \cite{Pasricha2008}]{Arquitetura baseada em barramentos \cite{Pasricha2008}}
-	\label{fig:mpsocadhocbus}
-\end{figure}
-
-
-\end{frame}
 
 \begin{frame}{Redes Intra-chip - Vantagens}
 \begin{itemize}
@@ -589,6 +597,17 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 \end{itemize}
 \end{frame}
 
+\begin{frame}{Sobre Roteadores}
+\begin{figure}
+	\centering
+	\includegraphics[width=0.45\linewidth]{figuras/PE}
+	\hfill
+	\includegraphics[width=0.45\linewidth]{figuras/Pasricha2010/ElementoRoteador_detalhe}
+	\caption[Roteador - detalhe]{Roteador - detalhe}
+	\label{fig:roteador}
+\end{figure}
+
+\end{frame}
 
 \begin{frame}{Redes Intra-chip - Topologias}
 content...
