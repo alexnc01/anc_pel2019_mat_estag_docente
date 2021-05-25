@@ -64,7 +64,7 @@ Provocação: qual animal seria o mais perigoso?
 	\item Alta Disponibilidade e Tolerância a Falhas
 	\item Multimídia
 	\item Microsserviços
-	\item ...
+	\item …
 \end{itemize}
 \vfill
 Provocação: ``Tem mercado..?''
@@ -318,13 +318,53 @@ Conexões ponto-a-ponto permitem o chaveamento de circuitos e, também, o roteam
 
 \subsection{Programação Paralela}
 
-\begin{frame}{Multiprocessamento e Paralelismo - Conceito}
+\begin{frame}{Paralelismo - Conceitos}
 \begin{figure}
 	\centering
 	\includegraphics[width=0.9\linewidth]{figuras/UltimateEpicBattleSimulator_10KSpartansVersusChuckNorris}
 	\caption[UEBS: 10.000 Espartanos contra Chuck Norris]{UEBS: 10.000 Espartanos contra Chuck Norris}
 	\label{fig:ultimateepicbattlesimulator10kspartansversuschucknorris}
 \end{figure}
+
+\end{frame}
+
+
+\begin{frame}{Paralelismo - Conceitos}
+
+\underline{Multiprogramação} permite ``esconder'' a latência inerente a operações de entrada e saída, garantindo o uso ótimo de um elemento processador.
+
+(diagramas de tempo - referência: AAD 08-7)
+
+\end{frame}
+
+
+\begin{frame}{Paralelismo - Conceitos}
+
+\underline{Multiprocessamento} habilita elencar mais de uma tarefa em um mesmo sistema, para processamento simultâneo.
+
+(diagrama de multiprocessador - referência AAD 10-2)
+
+\end{frame}
+
+
+\begin{frame}{Paralelismo - Conceitos}
+
+\underline{Paralelismo} é o efeito do uso competente de Multiprogramação eventualmente aliada a Multiprocessamento. A consequência esperada é, via de regra, um maior desempenho computacional.
+
+(diagramas de tempo - mutiprocessamento - referência AAD 08-7 (multiplicar))
+
+\end{frame}
+
+
+
+\begin{frame}{Paralelismo - Motivações}
+\begin{itemize}
+	\item Poder quebrar um problema em partes menores - ``tarefas'' - e tratá-las simultaneamente.
+	\item Obliteração da latência própria de operações de I/O.
+	\item Tarefas sem dependências podem ser executadas em qualquer ordem.
+	\item Computação preemptiva: tarefas sem dependências podem ser processadas sem que se saiba se e quando serão necessárias.
+	\item ...
+\end{itemize}
 
 \end{frame}
 
@@ -583,19 +623,31 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 
 \section{Sobre Redes Intra-chip}
 
-\begin{frame}{Sobre Redes Intra-chip}
-
+\begin{frame}{Redes Intra-chip}
+(definição)
 \end{frame}
 
-
-\begin{frame}{Redes Intra-chip - Vantagens}
+\begin{frame}{Sobre Redes Intra-chip - Vantagens}
 \begin{itemize}
-	\item O meio de interconexão é pouco sujeito a disputas.
-	\item Robustez: as rotas podem ser reconfiguradas dinamicamente.
-	\item Flexibilidade: a estrutura física não é restrição à arquitetura lógica.
+	\item Redes Intra-chip contribuem para a performance
+	\begin{itemize}
+		\item Minorizam esperas por meios de transmissão. O meio de interconexão é pouco sujeito a disputas.
+		\item Atenuam o efeito de operações bloqueantes.
+	\end{itemize}
+	\item Redes Intra-chip contribuem têm interesse econômico
+	\begin{itemize}
+		\item O reuso do \textit{chip} é simplificado.
+		\item Robustecimento: defeitos podem ser contornados em regime de operação. As rotas podem ser reconfiguradas dinamicamente.
+		\item A estrutura física não é restrição à arquitetura lógica.
+	\end{itemize}
+	\item Redes Intra-chip podem ser usadas na mimetização de sistemas complexos
+	\begin{itemize}
+		\item O \textit{hardware} pode emular sistemas dinâmicos.
+	\end{itemize}
 	\item Princípios gerais de Redes de Computadores podem ser aplicados aqui.
 \end{itemize}
 \end{frame}
+
 
 \begin{frame}{Sobre Roteadores}
 \begin{figure}
@@ -673,6 +725,7 @@ MEMPHIS \\
 		\item O domínio de técnicas de processamento paralelo não é uma unanimidade.
 		\item O raciocínio paralelo pode ser aplicado a domínios tão diversos quanto os de computação em nuvem ou neblina, ou o \textit{intra-chip}.
 		\item Na chamada "Era Pós-Moore" associada a um tempo que demanda computação mais e mais, os \textit{chips} voltam a ser concebidos sob certo grau de especialização ou são simplesmente customizáveis (a exemplo dos FPGAs), além de ``verdes''. O raciocínio paralelo pode ajudar a viabilizar o uso ótimo de recursos de hardware.
+		\item Domínios de computação intensiva, como aplicações em IA, são corriqueiras e alavanca as indústrias de multicomputação,  multiprocessamento e SoCs reconfiguráveis e/ou especializados.
 	\end{enumerate}
 \end{frame}
 

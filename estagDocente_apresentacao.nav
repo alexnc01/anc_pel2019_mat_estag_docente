@@ -73,63 +73,71 @@
 \headcommand {\beamer@framepages {30}{30}}
 \headcommand {\slideentry {1}{5}{10}{31/31}{Programa\IeC {\c c}\IeC {\~a}o Paralela}{0}}
 \headcommand {\beamer@framepages {31}{31}}
-\headcommand {\beamer@subsectionpages {22}{31}}
-\headcommand {\beamer@subsectionentry {0}{1}{6}{32}{Taxonomia de Flynn}}
-\headcommand {\slideentry {1}{6}{1}{32/32}{Taxonomia de Flynn}{0}}
+\headcommand {\slideentry {1}{5}{11}{32/32}{Programa\IeC {\c c}\IeC {\~a}o Paralela}{0}}
 \headcommand {\beamer@framepages {32}{32}}
-\headcommand {\slideentry {1}{6}{2}{33/33}{Taxonomia de Flynn}{0}}
+\headcommand {\slideentry {1}{5}{12}{33/33}{Programa\IeC {\c c}\IeC {\~a}o Paralela}{0}}
 \headcommand {\beamer@framepages {33}{33}}
-\headcommand {\slideentry {1}{6}{3}{34/34}{Taxonomia de Flynn}{0}}
+\headcommand {\slideentry {1}{5}{13}{34/34}{Programa\IeC {\c c}\IeC {\~a}o Paralela}{0}}
 \headcommand {\beamer@framepages {34}{34}}
-\headcommand {\slideentry {1}{6}{4}{35/35}{Taxonomia de Flynn}{0}}
+\headcommand {\slideentry {1}{5}{14}{35/35}{Programa\IeC {\c c}\IeC {\~a}o Paralela}{0}}
 \headcommand {\beamer@framepages {35}{35}}
-\headcommand {\slideentry {1}{6}{5}{36/36}{Taxonomia de Flynn}{0}}
+\headcommand {\beamer@subsectionpages {22}{35}}
+\headcommand {\beamer@subsectionentry {0}{1}{6}{36}{Taxonomia de Flynn}}
+\headcommand {\slideentry {1}{6}{1}{36/36}{Taxonomia de Flynn}{0}}
 \headcommand {\beamer@framepages {36}{36}}
-\headcommand {\slideentry {1}{6}{6}{37/37}{Taxonomia de Flynn}{0}}
+\headcommand {\slideentry {1}{6}{2}{37/37}{Taxonomia de Flynn}{0}}
 \headcommand {\beamer@framepages {37}{37}}
-\headcommand {\beamer@sectionpages {3}{37}}
-\headcommand {\beamer@subsectionpages {32}{37}}
-\headcommand {\sectionentry {2}{Sobre Redes Intra-chip}{38}{Sobre Redes Intra-chip}{0}}
-\headcommand {\slideentry {2}{0}{1}{38/38}{}{0}}
+\headcommand {\slideentry {1}{6}{3}{38/38}{Taxonomia de Flynn}{0}}
 \headcommand {\beamer@framepages {38}{38}}
-\headcommand {\slideentry {2}{0}{2}{39/39}{}{0}}
+\headcommand {\slideentry {1}{6}{4}{39/39}{Taxonomia de Flynn}{0}}
 \headcommand {\beamer@framepages {39}{39}}
-\headcommand {\slideentry {2}{0}{3}{40/40}{}{0}}
+\headcommand {\slideentry {1}{6}{5}{40/40}{Taxonomia de Flynn}{0}}
 \headcommand {\beamer@framepages {40}{40}}
-\headcommand {\slideentry {2}{0}{4}{41/41}{}{0}}
+\headcommand {\slideentry {1}{6}{6}{41/41}{Taxonomia de Flynn}{0}}
 \headcommand {\beamer@framepages {41}{41}}
-\headcommand {\slideentry {2}{0}{5}{42/42}{}{0}}
+\headcommand {\beamer@sectionpages {3}{41}}
+\headcommand {\beamer@subsectionpages {36}{41}}
+\headcommand {\sectionentry {2}{Sobre Redes Intra-chip}{42}{Sobre Redes Intra-chip}{0}}
+\headcommand {\slideentry {2}{0}{1}{42/42}{}{0}}
 \headcommand {\beamer@framepages {42}{42}}
-\headcommand {\slideentry {2}{0}{6}{43/43}{}{0}}
+\headcommand {\slideentry {2}{0}{2}{43/43}{}{0}}
 \headcommand {\beamer@framepages {43}{43}}
-\headcommand {\slideentry {2}{0}{7}{44/44}{}{0}}
+\headcommand {\slideentry {2}{0}{3}{44/44}{}{0}}
 \headcommand {\beamer@framepages {44}{44}}
-\headcommand {\beamer@sectionpages {38}{44}}
-\headcommand {\beamer@subsectionpages {38}{44}}
-\headcommand {\sectionentry {3}{Demonstra\IeC {\c c}\IeC {\~a}o}{45}{Demonstra\IeC {\c c}\IeC {\~a}o}{0}}
-\headcommand {\slideentry {3}{0}{1}{45/45}{}{0}}
+\headcommand {\slideentry {2}{0}{4}{45/45}{}{0}}
 \headcommand {\beamer@framepages {45}{45}}
-\headcommand {\beamer@sectionpages {45}{45}}
-\headcommand {\beamer@subsectionpages {45}{45}}
-\headcommand {\sectionentry {4}{Conclus\IeC {\~a}o}{46}{Conclus\IeC {\~a}o}{0}}
-\headcommand {\slideentry {4}{0}{1}{46/46}{}{0}}
+\headcommand {\slideentry {2}{0}{5}{46/46}{}{0}}
 \headcommand {\beamer@framepages {46}{46}}
-\headcommand {\beamer@sectionpages {46}{46}}
-\headcommand {\beamer@subsectionpages {46}{46}}
-\headcommand {\sectionentry {5}{Para saber mais...}{47}{Para saber mais...}{0}}
-\headcommand {\slideentry {5}{0}{1}{47/47}{}{0}}
+\headcommand {\slideentry {2}{0}{6}{47/47}{}{0}}
 \headcommand {\beamer@framepages {47}{47}}
-\headcommand {\slideentry {5}{0}{2}{48/48}{}{0}}
+\headcommand {\slideentry {2}{0}{7}{48/48}{}{0}}
 \headcommand {\beamer@framepages {48}{48}}
-\headcommand {\beamer@sectionpages {47}{48}}
-\headcommand {\beamer@subsectionpages {47}{48}}
-\headcommand {\sectionentry {6}{:: fim ::}{49}{:: fim ::}{0}}
-\headcommand {\slideentry {6}{0}{1}{49/49}{}{0}}
+\headcommand {\beamer@sectionpages {42}{48}}
+\headcommand {\beamer@subsectionpages {42}{48}}
+\headcommand {\sectionentry {3}{Demonstra\IeC {\c c}\IeC {\~a}o}{49}{Demonstra\IeC {\c c}\IeC {\~a}o}{0}}
+\headcommand {\slideentry {3}{0}{1}{49/49}{}{0}}
 \headcommand {\beamer@framepages {49}{49}}
-\headcommand {\slideentry {6}{0}{2}{50/50}{}{0}}
+\headcommand {\beamer@sectionpages {49}{49}}
+\headcommand {\beamer@subsectionpages {49}{49}}
+\headcommand {\sectionentry {4}{Conclus\IeC {\~a}o}{50}{Conclus\IeC {\~a}o}{0}}
+\headcommand {\slideentry {4}{0}{1}{50/50}{}{0}}
 \headcommand {\beamer@framepages {50}{50}}
-\headcommand {\beamer@partpages {1}{50}}
-\headcommand {\beamer@subsectionpages {49}{50}}
-\headcommand {\beamer@sectionpages {49}{50}}
-\headcommand {\beamer@documentpages {50}}
-\headcommand {\gdef \inserttotalframenumber {50}}
+\headcommand {\beamer@sectionpages {50}{50}}
+\headcommand {\beamer@subsectionpages {50}{50}}
+\headcommand {\sectionentry {5}{Para saber mais...}{51}{Para saber mais...}{0}}
+\headcommand {\slideentry {5}{0}{1}{51/51}{}{0}}
+\headcommand {\beamer@framepages {51}{51}}
+\headcommand {\slideentry {5}{0}{2}{52/52}{}{0}}
+\headcommand {\beamer@framepages {52}{52}}
+\headcommand {\beamer@sectionpages {51}{52}}
+\headcommand {\beamer@subsectionpages {51}{52}}
+\headcommand {\sectionentry {6}{:: fim ::}{53}{:: fim ::}{0}}
+\headcommand {\slideentry {6}{0}{1}{53/53}{}{0}}
+\headcommand {\beamer@framepages {53}{53}}
+\headcommand {\slideentry {6}{0}{2}{54/54}{}{0}}
+\headcommand {\beamer@framepages {54}{54}}
+\headcommand {\beamer@partpages {1}{54}}
+\headcommand {\beamer@subsectionpages {53}{54}}
+\headcommand {\beamer@sectionpages {53}{54}}
+\headcommand {\beamer@documentpages {54}}
+\headcommand {\gdef \inserttotalframenumber {54}}
