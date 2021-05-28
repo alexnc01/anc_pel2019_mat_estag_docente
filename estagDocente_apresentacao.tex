@@ -75,7 +75,7 @@ Provocação: ``Tem mercado..?''
 
 {\Large As dificuldades:}
 \begin{itemize}
-	\item Computação / Tempo: demanda (eternamente) crescente.
+	\item Computação x Tempo: demanda (eternamente) crescente.
 	\begin{itemize}
 		\item Velocidade: ``quero resolver um problema mais rapidamente.''
 		\item Escalabilidade:
@@ -99,36 +99,10 @@ Provocação: ``Tem mercado..?''
 \begin{figure}
 	\centering
 	\includegraphics[width=0.9\linewidth]{figuras/speedUp00}
-	\caption[Paralelizando etapas do processo sem interdependência]{Paralelizando tarefas sem interdependência}
+	\caption[Paralelizando tarefas]{Paralelizando tarefas}
 	\label{fig:speedup00}
 \end{figure}
 
-\end{frame}
-
-
-\begin{frame}{Processamento: Serial x Paralelo}
-
-\begin{figure}
-	\centering
-	\includegraphics[height=0.75\textheight]{figuras/ProcParalelo_alocTarefas}
-	\caption[Alocação de tarefas em diferentes unidades de processamento]{Alocação de tarefas em diferentes unidades de processamento}
-\end{figure}
-
-\end{frame}
-
-
-\begin{frame}{Processamento: Serial x Paralelo}
-\begin{figure}
-	\centering
-	\includegraphics[width=0.70\linewidth]{figuras/pipeline}
-	\caption[Processamento paralelo: Pipeline]{Processamento paralelo: Pipeline}
-	\label{fig:pipeline}
-\end{figure}
-\vfill
-\begin{itemize}
-	\item Em quanto tempo será entregue o primeiro resultado
-	\item E em quanto tempo depois, entregam-se os demais..?
-\end{itemize}
 \end{frame}
 
 
@@ -168,6 +142,8 @@ Implica dizer que os transistores poderiam ser reduzidos mais e mais, permitindo
 
 
 \begin{frame}{A "Era Pós-Moore"}
+
+% TODO: incluir um gráfico falando sobre a dissipação de potência - há um clássico, mencionando foguetes e a superfície do sol...
 	\begin{figure}
 		\centering
 		\includegraphics[width=0.95\linewidth]{figuras/42-years-processor-trend}
@@ -365,8 +341,34 @@ Conexões ponto-a-ponto permitem o chaveamento de circuitos e, também, o roteam
 \begin{frame}{Paralelismo - Conceitos}
 
 % TODO: trocar!
-{\Large \underline{Paralelismo} é tipo de conceito arquitetural em computação no qual um conjunto de recursos de processamento é utilizado para processar as múltiplas, pequenas partes de um problema normalmente muito maior e complexo, simultaneamente.}
+{\Large \underline{Paralelismo} é um conceito arquitetural em Computação no qual um conjunto de recursos de processamento é utilizado para tratar simultaneamente de múltiplas, pequenas partes de um problema grande e complexo.}
 
+\end{frame}
+
+
+\begin{frame}{Processamento: Serial x Paralelo}
+
+\begin{figure}
+	\centering
+	\includegraphics[height=0.75\textheight]{figuras/ProcParalelo_alocTarefas}
+	\caption[Alocação de tarefas em diferentes unidades de processamento]{Alocação de tarefas em diferentes unidades de processamento}
+\end{figure}
+
+\end{frame}
+
+
+\begin{frame}{Processamento: Serial x Paralelo}
+\begin{figure}
+\centering
+\includegraphics[width=0.70\linewidth]{figuras/pipeline}
+\caption[Processamento paralelo em \textit{Pipeline}]{Processamento paralelo em \textit{Pipeline}}
+\label{fig:pipeline}
+\end{figure}
+\vfill
+\begin{itemize}
+\item Em quanto tempo será entregue o primeiro resultado
+\item E em quanto tempo depois, entregam-se os demais..?
+\end{itemize}
 \end{frame}
 
 

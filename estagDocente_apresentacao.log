@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2019/dev/Debian) (preloaded format=pdflatex 2020.3.22)  28 MAY 2021 09:35
+This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2019/dev/Debian) (preloaded format=pdflatex 2020.3.22)  28 MAY 2021 10:42
 entering extended mode
  \write18 enabled.
  %&-line parsing enabled.
@@ -1212,7 +1212,7 @@ thkerncmss.
 ] [5
 
 ]
-<figuras/speedUp00.png, id=277, 284.9847pt x 145.7445pt>
+<figuras/speedUp00.png, id=276, 284.9847pt x 145.7445pt>
 File: figuras/speedUp00.png Graphic file (type png)
 <use figuras/speedUp00.png>
 Package pdftex.def Info: figuras/speedUp00.png  used on input line 106.
@@ -1220,205 +1220,206 @@ Package pdftex.def Info: figuras/speedUp00.png  used on input line 106.
  [6
 
  <./figuras/speedUp00.png>]
-<figuras/ProcParalelo_alocTarefas.png, id=319, 284.9847pt x 342.5598pt>
-File: figuras/ProcParalelo_alocTarefas.png Graphic file (type png)
-<use figuras/ProcParalelo_alocTarefas.png>
-Package pdftex.def Info: figuras/ProcParalelo_alocTarefas.png  used on input li
-ne 117.
-(pdftex.def)             Requested size: 167.93512pt x 201.85995pt.
-
-Overfull \vbox (1.66719pt too high) detected at line 117
- []
-
-[7
-
- <./figuras/ProcParalelo_alocTarefas.png>]
-<figuras/pipeline.png, id=359, 284.9847pt x 99.4917pt>
-File: figuras/pipeline.png Graphic file (type png)
-<use figuras/pipeline.png>
-Package pdftex.def Info: figuras/pipeline.png  used on input line 132.
-(pdftex.def)             Requested size: 203.51895pt x 71.05403pt.
- [8
-
- <./figuras/pipeline.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 153--153
+Underfull \hbox (badness 10000) in paragraph at lines 127--127
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 153--153
+Underfull \hbox (badness 10000) in paragraph at lines 127--127
 
  []
 
-<figuras/Row_of_2_nm_nanosheet_devices.jpg, id=400, 592.2125pt x 246.9225pt>
+<figuras/Row_of_2_nm_nanosheet_devices.jpg, id=317, 592.2125pt x 246.9225pt>
 File: figuras/Row_of_2_nm_nanosheet_devices.jpg Graphic file (type jpg)
 <use figuras/Row_of_2_nm_nanosheet_devices.jpg>
 Package pdftex.def Info: figuras/Row_of_2_nm_nanosheet_devices.jpg  used on inp
-ut line 153.
+ut line 127.
 (pdftex.def)             Requested size: 193.65054pt x 80.7448pt.
-[9
+[7
 
  <./figuras/Row_of_2_nm_nanosheet_devices.jpg>]
 
 LaTeX Font Warning: Font shape `OT1/cmss/bx/it' undefined
-(Font)              using `OT1/cmss/bx/n' instead on input line 167.
+(Font)              using `OT1/cmss/bx/n' instead on input line 141.
 
-[10
+[8
 
 ]
-<figuras/42-years-processor-trend.png, id=481, 380.1402pt x 240.9pt>
+<figuras/42-years-processor-trend.png, id=399, 380.1402pt x 240.9pt>
 File: figuras/42-years-processor-trend.png Graphic file (type png)
 <use figuras/42-years-processor-trend.png>
 Package pdftex.def Info: figuras/42-years-processor-trend.png  used on input li
-ne 177.
+ne 153.
 (pdftex.def)             Requested size: 276.2046pt x 175.03949pt.
- [11
+ [9
 
  <./figuras/42-years-processor-trend.png>]
-Overfull \hbox (5.39447pt too wide) in paragraph at lines 196--196
+Overfull \hbox (5.39447pt too wide) in paragraph at lines 172--172
 \OT1/cmss/m/n/10.95 Sistema cu-jos com-po-nen-tes se en-con-tram em di-fe-ren-t
 es m^^Saquinas,
  []
 
-<figuras/inpe-DSC00561.jpg, id=521, 546.04pt x 364.36125pt>
+<figuras/inpe-DSC00561.jpg, id=439, 546.04pt x 364.36125pt>
 File: figuras/inpe-DSC00561.jpg Graphic file (type jpg)
 <use figuras/inpe-DSC00561.jpg>
-Package pdftex.def Info: figuras/inpe-DSC00561.jpg  used on input line 196.
+Package pdftex.def Info: figuras/inpe-DSC00561.jpg  used on input line 172.
 (pdftex.def)             Requested size: 121.00401pt x 80.7448pt.
-[12
+[10
 
  <./figuras/inpe-DSC00561.jpg>]
-<figuras/xeon-phi-processor-block-diagram_invertedColors.png, id=561, 792.71156
+<figuras/xeon-phi-processor-block-diagram_invertedColors.png, id=480, 792.71156
 pt x 429.10312pt>
 File: figuras/xeon-phi-processor-block-diagram_invertedColors.png Graphic file 
 (type png)
 <use figuras/xeon-phi-processor-block-diagram_invertedColors.png>
 Package pdftex.def Info: figuras/xeon-phi-processor-block-diagram_invertedColor
-s.png  used on input line 212.
+s.png  used on input line 188.
 (pdftex.def)             Requested size: 174.02211pt x 94.20296pt.
 
-Overfull \vbox (3.79495pt too high) detected at line 212
+Overfull \vbox (3.79495pt too high) detected at line 188
  []
 
-[13
+[11
 
  <./figuras/xeon-phi-processor-block-diagram_invertedColors.png>]
-<figuras/AMD-Ryzen-5000-Zen-3-Desktop-CPU_Vermeer_Die-Shot_1-scaled.jpg, id=603
+<figuras/AMD-Ryzen-5000-Zen-3-Desktop-CPU_Vermeer_Die-Shot_1-scaled.jpg, id=520
 , 2569.6pt x 1694.33pt>
 File: figuras/AMD-Ryzen-5000-Zen-3-Desktop-CPU_Vermeer_Die-Shot_1-scaled.jpg Gr
 aphic file (type jpg)
 <use figuras/AMD-Ryzen-5000-Zen-3-Desktop-CPU_Vermeer_Die-Shot_1-scaled.jpg>
 Package pdftex.def Info: figuras/AMD-Ryzen-5000-Zen-3-Desktop-CPU_Vermeer_Die-S
-hot_1-scaled.jpg  used on input line 226.
+hot_1-scaled.jpg  used on input line 202.
 (pdftex.def)             Requested size: 261.66658pt x 172.51947pt.
- [14
+ [12
 
  <./figuras/AMD-Ryzen-5000-Zen-3-Desktop-CPU_Vermeer_Die-Shot_1-scaled.jpg>] [1
-5
+3
 
 ]
-<figuras/PE.png, id=683, 405.4347pt x 284.9847pt>
+<figuras/PE.png, id=602, 405.4347pt x 284.9847pt>
 File: figuras/PE.png Graphic file (type png)
 <use figuras/PE.png>
-Package pdftex.def Info: figuras/PE.png  used on input line 255.
+Package pdftex.def Info: figuras/PE.png  used on input line 231.
 (pdftex.def)             Requested size: 203.51895pt x 143.0573pt.
 
-[16
+[14
 
- <./figuras/PE.png>] [17
+ <./figuras/PE.png>] [15
 
 ]
-<figuras/Pasricha2010/evolucaoArquiteturasComunicacao.png, id=766, 802.4379pt x
+<figuras/Pasricha2010/evolucaoArquiteturasComunicacao.png, id=684, 802.4379pt x
  284.9847pt>
 File: figuras/Pasricha2010/evolucaoArquiteturasComunicacao.png Graphic file (ty
 pe png)
 <use figuras/Pasricha2010/evolucaoArquiteturasComunicacao.png>
 Package pdftex.def Info: figuras/Pasricha2010/evolucaoArquiteturasComunicacao.p
-ng  used on input line 280.
+ng  used on input line 256.
 (pdftex.def)             Requested size: 261.66658pt x 92.932pt.
- [18
+ [16
 
  <./figuras/Pasricha2010/evolucaoArquiteturasComunicacao.png>]
-<figuras/Pasricha2010/MPSoC_AdHocBus.png, id=813, 108.1641pt x 80.4606pt>
+<figuras/Pasricha2010/MPSoC_AdHocBus.png, id=731, 108.1641pt x 80.4606pt>
 File: figuras/Pasricha2010/MPSoC_AdHocBus.png Graphic file (type png)
 <use figuras/Pasricha2010/MPSoC_AdHocBus.png>
 Package pdftex.def Info: figuras/Pasricha2010/MPSoC_AdHocBus.png  used on input
- line 295.
+ line 271.
 (pdftex.def)             Requested size: 87.22366pt x 64.8879pt.
-<figuras/Pasricha2010/MPSoC_CrossBarBus.png, id=814, 110.3322pt x 79.2561pt>
+<figuras/Pasricha2010/MPSoC_CrossBarBus.png, id=732, 110.3322pt x 79.2561pt>
 File: figuras/Pasricha2010/MPSoC_CrossBarBus.png Graphic file (type png)
 <use figuras/Pasricha2010/MPSoC_CrossBarBus.png>
 Package pdftex.def Info: figuras/Pasricha2010/MPSoC_CrossBarBus.png  used on in
-put line 295.
+put line 271.
 (pdftex.def)             Requested size: 87.22366pt x 62.65758pt.
-<figuras/Pasricha2010/MPSoC_hierarchicalBus.png, id=815, 112.0185pt x 71.7882pt
+<figuras/Pasricha2010/MPSoC_hierarchicalBus.png, id=733, 112.0185pt x 71.7882pt
 >
 File: figuras/Pasricha2010/MPSoC_hierarchicalBus.png Graphic file (type png)
 <use figuras/Pasricha2010/MPSoC_hierarchicalBus.png>
 Package pdftex.def Info: figuras/Pasricha2010/MPSoC_hierarchicalBus.png  used o
-n input line 295.
+n input line 271.
 (pdftex.def)             Requested size: 87.22366pt x 55.89925pt.
- [19
+ [17
 
  <./figuras/Pasricha2010/MPSoC_AdHocBus.png> <./figuras/Pasricha2010/MPSoC_Cros
 sBarBus.png> <./figuras/Pasricha2010/MPSoC_hierarchicalBus.png>]
-<figuras/PEs_NoC_mesh_mensagens.png, id=862, 342.078pt x 202.1151pt>
+<figuras/PEs_NoC_mesh_mensagens.png, id=779, 342.078pt x 202.1151pt>
 File: figuras/PEs_NoC_mesh_mensagens.png Graphic file (type png)
 <use figuras/PEs_NoC_mesh_mensagens.png>
 Package pdftex.def Info: figuras/PEs_NoC_mesh_mensagens.png  used on input line
- 308.
+ 284.
 (pdftex.def)             Requested size: 203.51895pt x 120.25226pt.
- [20
+ [18
 
  <./figuras/PEs_NoC_mesh_mensagens.png>]
-<figuras/UltimateEpicBattleSimulator_10KSpartansVersusChuckNorris.jpg, id=908, 
+<figuras/UltimateEpicBattleSimulator_10KSpartansVersusChuckNorris.jpg, id=826, 
 1284.8pt x 722.7pt>
 File: figuras/UltimateEpicBattleSimulator_10KSpartansVersusChuckNorris.jpg Grap
 hic file (type jpg)
 <use figuras/UltimateEpicBattleSimulator_10KSpartansVersusChuckNorris.jpg>
 Package pdftex.def Info: figuras/UltimateEpicBattleSimulator_10KSpartansVersusC
-huckNorris.jpg  used on input line 322.
+huckNorris.jpg  used on input line 298.
 (pdftex.def)             Requested size: 261.66658pt x 147.18404pt.
- [21
+ [19
 
  <./figuras/UltimateEpicBattleSimulator_10KSpartansVersusChuckNorris.jpg>]
-<figuras/esconderLatenciaIO.png, id=950, 427.5975pt x 147.9126pt>
+<figuras/esconderLatenciaIO.png, id=868, 427.5975pt x 147.9126pt>
 File: figuras/esconderLatenciaIO.png Graphic file (type png)
 <use figuras/esconderLatenciaIO.png>
-Package pdftex.def Info: figuras/esconderLatenciaIO.png  used on input line 336
+Package pdftex.def Info: figuras/esconderLatenciaIO.png  used on input line 312
 .
 (pdftex.def)             Requested size: 261.66658pt x 90.51318pt.
- [22
+ [20
 
  <./figuras/esconderLatenciaIO.png>]
-<figuras/PEs_NoC_mesh.png, id=991, 569.9694pt x 290.5254pt>
+<figuras/PEs_NoC_mesh.png, id=909, 569.9694pt x 290.5254pt>
 File: figuras/PEs_NoC_mesh.png Graphic file (type png)
 <use figuras/PEs_NoC_mesh.png>
-Package pdftex.def Info: figuras/PEs_NoC_mesh.png  used on input line 350.
+Package pdftex.def Info: figuras/PEs_NoC_mesh.png  used on input line 326.
 (pdftex.def)             Requested size: 261.66658pt x 133.38174pt.
- [23
+ [21
 
  <./figuras/PEs_NoC_mesh.png>]
-<figuras/esconderLatenciaIO_multiprocessadores.png, id=1033, 398.9304pt x 321.9
-7365pt>
+<figuras/esconderLatenciaIO_multiprocessadores.png, id=951, 398.9304pt x 321.97
+365pt>
 File: figuras/esconderLatenciaIO_multiprocessadores.png Graphic file (type png)
 
 <use figuras/esconderLatenciaIO_multiprocessadores.png>
 Package pdftex.def Info: figuras/esconderLatenciaIO_multiprocessadores.png  use
-d on input line 362.
+d on input line 338.
 (pdftex.def)             Requested size: 218.05696pt x 175.99538pt.
- [24
+ [22
 
- <./figuras/esconderLatenciaIO_multiprocessadores.png>] [25
+ <./figuras/esconderLatenciaIO_multiprocessadores.png>] [23
 
-] [26
+]
+<figuras/ProcParalelo_alocTarefas.png, id=1031, 284.9847pt x 342.5598pt>
+File: figuras/ProcParalelo_alocTarefas.png Graphic file (type png)
+<use figuras/ProcParalelo_alocTarefas.png>
+Package pdftex.def Info: figuras/ProcParalelo_alocTarefas.png  used on input li
+ne 357.
+(pdftex.def)             Requested size: 167.93512pt x 201.85995pt.
+
+Overfull \vbox (1.66719pt too high) detected at line 357
+ []
+
+[24
+
+ <./figuras/ProcParalelo_alocTarefas.png>]
+<figuras/pipeline.png, id=1071, 284.9847pt x 99.4917pt>
+File: figuras/pipeline.png Graphic file (type png)
+<use figuras/pipeline.png>
+Package pdftex.def Info: figuras/pipeline.png  used on input line 372.
+(pdftex.def)             Requested size: 203.51895pt x 71.05403pt.
+ [25
+
+ <./figuras/pipeline.png>]
+[26
 
 ]
 <figuras/multiplicacaoMatrizes.png, id=1152, 968.8998pt x 284.9847pt>
 File: figuras/multiplicacaoMatrizes.png Graphic file (type png)
 <use figuras/multiplicacaoMatrizes.png>
 Package pdftex.def Info: figuras/multiplicacaoMatrizes.png  used on input line 
-392.
+394.
 (pdftex.def)             Requested size: 261.66658pt x 76.96428pt.
  [27
 
@@ -1427,10 +1428,9 @@ Package pdftex.def Info: figuras/multiplicacaoMatrizes.png  used on input line
 File: figuras/multiplicacaoMatrizes_CPUs.png Graphic file (type png)
 <use figuras/multiplicacaoMatrizes_CPUs.png>
 Package pdftex.def Info: figuras/multiplicacaoMatrizes_CPUs.png  used on input 
-line 403.
+line 405.
 (pdftex.def)             Requested size: 261.66658pt x 178.4268pt.
-
-[28
+ [28
 
  <./figuras/multiplicacaoMatrizes_CPUs.png>] [29
 
@@ -1438,7 +1438,7 @@ line 403.
 <figuras/speedUp01.png, id=1273, 569.9694pt x 455.301pt>
 File: figuras/speedUp01.png Graphic file (type png)
 <use figuras/speedUp01.png>
-Package pdftex.def Info: figuras/speedUp01.png  used on input line 500.
+Package pdftex.def Info: figuras/speedUp01.png  used on input line 502.
 (pdftex.def)             Requested size: 232.59499pt x 185.79926pt.
  [30
 
@@ -1450,7 +1450,7 @@ Package pdftex.def Info: figuras/speedUp01.png  used on input line 500.
 <figuras/memCompartilhada.png, id=1392, 491.436pt x 284.9847pt>
 File: figuras/memCompartilhada.png Graphic file (type png)
 <use figuras/memCompartilhada.png>
-Package pdftex.def Info: figuras/memCompartilhada.png  used on input line 533.
+Package pdftex.def Info: figuras/memCompartilhada.png  used on input line 535.
 (pdftex.def)             Requested size: 203.51895pt x 118.02292pt.
  [33
 
@@ -1460,17 +1460,18 @@ Package pdftex.def Info: figuras/memCompartilhada.png  used on input line 533.
 <figuras/trocaMensagens.png, id=1471, 284.9847pt x 257.5221pt>
 File: figuras/trocaMensagens.png Graphic file (type png)
 <use figuras/trocaMensagens.png>
-Package pdftex.def Info: figuras/trocaMensagens.png  used on input line 554.
+Package pdftex.def Info: figuras/trocaMensagens.png  used on input line 556.
 (pdftex.def)             Requested size: 203.51895pt x 183.9147pt.
  [35
 
- <./figuras/trocaMensagens.png (PNG copy)>] [36
+ <./figuras/trocaMensagens.png (PNG copy)>]
+[36
 
 ]
 <figuras/SISD.png, id=1551, 284.9847pt x 1157.5245pt>
 File: figuras/SISD.png Graphic file (type png)
 <use figuras/SISD.png>
-Package pdftex.def Info: figuras/SISD.png  used on input line 588.
+Package pdftex.def Info: figuras/SISD.png  used on input line 590.
 (pdftex.def)             Requested size: 39.75842pt x 161.48961pt.
  [37
 
@@ -1478,7 +1479,7 @@ Package pdftex.def Info: figuras/SISD.png  used on input line 588.
 <figuras/SIMD.png, id=1594, 284.9847pt x 259.54774pt>
 File: figuras/SIMD.png Graphic file (type png)
 <use figuras/SIMD.png>
-Package pdftex.def Info: figuras/SIMD.png  used on input line 597.
+Package pdftex.def Info: figuras/SIMD.png  used on input line 599.
 (pdftex.def)             Requested size: 174.44734pt x 158.8823pt.
  [38
 
@@ -1488,7 +1489,7 @@ Package pdftex.def Info: figuras/SIMD.png  used on input line 597.
 File: figuras/Hennessy_NVidia_FermiArchitecture.jpg Graphic file (type jpg)
 <use figuras/Hennessy_NVidia_FermiArchitecture.jpg>
 Package pdftex.def Info: figuras/Hennessy_NVidia_FermiArchitecture.jpg  used on
- input line 606.
+ input line 608.
 (pdftex.def)             Requested size: 203.51895pt x 159.88191pt.
  [39
 
@@ -1496,7 +1497,7 @@ Package pdftex.def Info: figuras/Hennessy_NVidia_FermiArchitecture.jpg  used on
 <figuras/MIMD.png, id=1680, 284.9847pt x 259.54774pt>
 File: figuras/MIMD.png Graphic file (type png)
 <use figuras/MIMD.png>
-Package pdftex.def Info: figuras/MIMD.png  used on input line 624.
+Package pdftex.def Info: figuras/MIMD.png  used on input line 626.
 (pdftex.def)             Requested size: 177.31487pt x 161.48961pt.
  [40
 
@@ -1504,7 +1505,7 @@ Package pdftex.def Info: figuras/MIMD.png  used on input line 624.
 <figuras/brinquedao.jpg, id=1720, 1003.75pt x 543.02875pt>
 File: figuras/brinquedao.jpg Graphic file (type jpg)
 <use figuras/brinquedao.jpg>
-Package pdftex.def Info: figuras/brinquedao.jpg  used on input line 634.
+Package pdftex.def Info: figuras/brinquedao.jpg  used on input line 636.
 (pdftex.def)             Requested size: 261.66658pt x 141.56529pt.
  [41
 
@@ -1520,7 +1521,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1532,7 +1533,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1544,7 +1545,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1554,7 +1555,7 @@ If that doesn't work, type  X <return>  to quit.
 File: figuras/Pasricha2010/arch_PontToPoint_cyan.png Graphic file (type png)
 <use figuras/Pasricha2010/arch_PontToPoint_cyan.png>
 Package pdftex.def Info: figuras/Pasricha2010/arch_PontToPoint_cyan.png  used o
-n input line 728.
+n input line 730.
 (pdftex.def)             Requested size: 58.14763pt x 60.82558pt.
 
 ! LaTeX Error: Something's wrong--perhaps a missing \item.
@@ -1563,7 +1564,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1575,7 +1576,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1587,7 +1588,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1599,7 +1600,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1611,7 +1612,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1623,7 +1624,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1632,7 +1633,7 @@ If that doesn't work, type  X <return>  to quit.
 File: figuras/Pasricha2010/arch_Mesh_cyan.png Graphic file (type png)
 <use figuras/Pasricha2010/arch_Mesh_cyan.png>
 Package pdftex.def Info: figuras/Pasricha2010/arch_Mesh_cyan.png  used on input
- line 728.
+ line 730.
 (pdftex.def)             Requested size: 58.14763pt x 58.14803pt.
 
 ! LaTeX Error: Something's wrong--perhaps a missing \item.
@@ -1641,7 +1642,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1653,7 +1654,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1665,7 +1666,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1677,7 +1678,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1689,7 +1690,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1701,7 +1702,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1710,7 +1711,7 @@ If that doesn't work, type  X <return>  to quit.
 File: figuras/Pasricha2010/arch_Ring_cyan.png Graphic file (type png)
 <use figuras/Pasricha2010/arch_Ring_cyan.png>
 Package pdftex.def Info: figuras/Pasricha2010/arch_Ring_cyan.png  used on input
- line 728.
+ line 730.
 (pdftex.def)             Requested size: 58.14763pt x 14.47566pt.
 
 ! LaTeX Error: Something's wrong--perhaps a missing \item.
@@ -1719,7 +1720,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1731,7 +1732,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1743,7 +1744,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1755,7 +1756,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1767,7 +1768,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1779,7 +1780,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1788,7 +1789,7 @@ If that doesn't work, type  X <return>  to quit.
 File: figuras/Pasricha2010/arch_Torus_cyan.png Graphic file (type png)
 <use figuras/Pasricha2010/arch_Torus_cyan.png>
 Package pdftex.def Info: figuras/Pasricha2010/arch_Torus_cyan.png  used on inpu
-t line 728.
+t line 730.
 (pdftex.def)             Requested size: 58.14763pt x 56.66837pt.
 
 ! LaTeX Error: Something's wrong--perhaps a missing \item.
@@ -1797,7 +1798,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1809,7 +1810,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1821,7 +1822,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1833,7 +1834,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1845,7 +1846,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1857,7 +1858,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1867,7 +1868,7 @@ If that doesn't work, type  X <return>  to quit.
 File: figuras/Pasricha2010/arch_FoldedTorus_cyan.png Graphic file (type png)
 <use figuras/Pasricha2010/arch_FoldedTorus_cyan.png>
 Package pdftex.def Info: figuras/Pasricha2010/arch_FoldedTorus_cyan.png  used o
-n input line 728.
+n input line 730.
 (pdftex.def)             Requested size: 58.14763pt x 57.89426pt.
 
 ! LaTeX Error: Something's wrong--perhaps a missing \item.
@@ -1876,7 +1877,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1888,7 +1889,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1900,7 +1901,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1912,7 +1913,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1924,7 +1925,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1936,7 +1937,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1946,7 +1947,7 @@ If that doesn't work, type  X <return>  to quit.
 File: figuras/Pasricha2010/arch_OctaGor_cyan.png Graphic file (type png)
 <use figuras/Pasricha2010/arch_OctaGor_cyan.png>
 Package pdftex.def Info: figuras/Pasricha2010/arch_OctaGor_cyan.png  used on in
-put line 728.
+put line 730.
 (pdftex.def)             Requested size: 58.14763pt x 63.75063pt.
 
 ! LaTeX Error: Something's wrong--perhaps a missing \item.
@@ -1955,7 +1956,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1967,7 +1968,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1979,7 +1980,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -1991,7 +1992,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2003,7 +2004,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2015,7 +2016,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2026,7 +2027,7 @@ File: figuras/Pasricha2010/arch_ReducedMesh_magenta.png Graphic file (type png)
 
 <use figuras/Pasricha2010/arch_ReducedMesh_magenta.png>
 Package pdftex.def Info: figuras/Pasricha2010/arch_ReducedMesh_magenta.png  use
-d on input line 728.
+d on input line 730.
 (pdftex.def)             Requested size: 58.14763pt x 56.95978pt.
 
 ! LaTeX Error: Something's wrong--perhaps a missing \item.
@@ -2035,7 +2036,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2047,7 +2048,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2059,7 +2060,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2071,7 +2072,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2083,7 +2084,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2095,7 +2096,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2106,7 +2107,7 @@ File: figuras/Pasricha2010/arch_HybridMeshRing_magenta.png Graphic file (type p
 ng)
 <use figuras/Pasricha2010/arch_HybridMeshRing_magenta.png>
 Package pdftex.def Info: figuras/Pasricha2010/arch_HybridMeshRing_magenta.png  
-used on input line 728.
+used on input line 730.
 (pdftex.def)             Requested size: 58.14763pt x 51.55078pt.
 
 ! LaTeX Error: Something's wrong--perhaps a missing \item.
@@ -2115,7 +2116,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2127,7 +2128,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2139,7 +2140,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2151,7 +2152,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2163,7 +2164,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2175,7 +2176,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2185,7 +2186,7 @@ pt>
 File: figuras/Pasricha2010/arch_FatTree_yellow.png Graphic file (type png)
 <use figuras/Pasricha2010/arch_FatTree_yellow.png>
 Package pdftex.def Info: figuras/Pasricha2010/arch_FatTree_yellow.png  used on 
-input line 728.
+input line 730.
 (pdftex.def)             Requested size: 58.14763pt x 33.19075pt.
 
 ! LaTeX Error: Something's wrong--perhaps a missing \item.
@@ -2194,7 +2195,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2206,7 +2207,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2218,7 +2219,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2230,7 +2231,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2242,7 +2243,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2254,7 +2255,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2264,7 +2265,7 @@ If that doesn't work, type  X <return>  to quit.
 File: figuras/Pasricha2010/arch_Butterfly_yellow.png Graphic file (type png)
 <use figuras/Pasricha2010/arch_Butterfly_yellow.png>
 Package pdftex.def Info: figuras/Pasricha2010/arch_Butterfly_yellow.png  used o
-n input line 728.
+n input line 730.
 (pdftex.def)             Requested size: 58.14763pt x 55.20383pt.
 
 ! LaTeX Error: Something's wrong--perhaps a missing \item.
@@ -2273,7 +2274,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2285,7 +2286,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2297,7 +2298,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2309,7 +2310,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2321,7 +2322,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2333,7 +2334,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2343,7 +2344,7 @@ If that doesn't work, type  X <return>  to quit.
 File: figuras/Pasricha2010/arch_Clos_yellow.png Graphic file (type png)
 <use figuras/Pasricha2010/arch_Clos_yellow.png>
 Package pdftex.def Info: figuras/Pasricha2010/arch_Clos_yellow.png  used on inp
-ut line 728.
+ut line 730.
 (pdftex.def)             Requested size: 58.14763pt x 75.5679pt.
 
 ! LaTeX Error: Something's wrong--perhaps a missing \item.
@@ -2352,7 +2353,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2364,7 +2365,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2376,7 +2377,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2388,7 +2389,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2400,7 +2401,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2412,7 +2413,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2422,7 +2423,7 @@ If that doesn't work, type  X <return>  to quit.
 File: figuras/Pasricha2010/arch_Benes_yellow.png Graphic file (type png)
 <use figuras/Pasricha2010/arch_Benes_yellow.png>
 Package pdftex.def Info: figuras/Pasricha2010/arch_Benes_yellow.png  used on in
-put line 728.
+put line 730.
 (pdftex.def)             Requested size: 58.14763pt x 37.90167pt.
 
 ! LaTeX Error: Something's wrong--perhaps a missing \item.
@@ -2431,7 +2432,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2443,7 +2444,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2455,7 +2456,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.728 \end{frame}
+l.730 \end{frame}
                  
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -2474,7 +2475,7 @@ sricha2010/arch_Benes_yellow.png>]
 File: figuras/PEs_NoC_mesh_multiplosTiposPE.png Graphic file (type png)
 <use figuras/PEs_NoC_mesh_multiplosTiposPE.png>
 Package pdftex.def Info: figuras/PEs_NoC_mesh_multiplosTiposPE.png  used on inp
-ut line 739.
+ut line 741.
 (pdftex.def)             Requested size: 261.66658pt x 133.42969pt.
  [45
 
@@ -2484,14 +2485,14 @@ ut line 739.
 File: figuras/PEs_NoC_mesh_AplicacoesETarefas.png Graphic file (type png)
 <use figuras/PEs_NoC_mesh_AplicacoesETarefas.png>
 Package pdftex.def Info: figuras/PEs_NoC_mesh_AplicacoesETarefas.png  used on i
-nput line 749.
+nput line 751.
 (pdftex.def)             Requested size: 261.66658pt x 144.51405pt.
  [46
 
  <./figuras/PEs_NoC_mesh_AplicacoesETarefas.png>]
 File: figuras/PE.png Graphic file (type png)
 <use figuras/PE.png>
-Package pdftex.def Info: figuras/PE.png  used on input line 762.
+Package pdftex.def Info: figuras/PE.png  used on input line 764.
 (pdftex.def)             Requested size: 130.83328pt x 91.96664pt.
 <figuras/Pasricha2010/ElementoRoteador_detalhe.png, id=1985, 325.4559pt x 284.9
 847pt>
@@ -2499,7 +2500,7 @@ File: figuras/Pasricha2010/ElementoRoteador_detalhe.png Graphic file (type png)
 
 <use figuras/Pasricha2010/ElementoRoteador_detalhe.png>
 Package pdftex.def Info: figuras/Pasricha2010/ElementoRoteador_detalhe.png  use
-d on input line 762.
+d on input line 764.
 (pdftex.def)             Requested size: 130.83328pt x 114.56151pt.
  [47
 
@@ -2509,7 +2510,7 @@ d on input line 762.
 <figuras/MensagemPacoteFlit.png, id=2064, 258.34724pt x 284.9847pt>
 File: figuras/MensagemPacoteFlit.png Graphic file (type png)
 <use figuras/MensagemPacoteFlit.png>
-Package pdftex.def Info: figuras/MensagemPacoteFlit.png  used on input line 786
+Package pdftex.def Info: figuras/MensagemPacoteFlit.png  used on input line 788
 .
 (pdftex.def)             Requested size: 170.79747pt x 188.40181pt.
  [49
@@ -2518,7 +2519,7 @@ Package pdftex.def Info: figuras/MensagemPacoteFlit.png  used on input line 786
 <figuras/Memphis.png, id=2108, 501.37312pt x 499.8675pt>
 File: figuras/Memphis.png Graphic file (type png)
 <use figuras/Memphis.png>
-Package pdftex.def Info: figuras/Memphis.png  used on input line 800.
+Package pdftex.def Info: figuras/Memphis.png  used on input line 802.
 (pdftex.def)             Requested size: 174.44734pt x 173.92654pt.
  [50
 
@@ -2533,25 +2534,25 @@ e.jpg Graphic file (type jpg)
 <use figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlife
 .jpg>
 Package pdftex.def Info: figuras/bison-european-bison-animal-large-wild-anger-b
-ull-animals-wildlife.jpg  used on input line 851.
+ull-animals-wildlife.jpg  used on input line 853.
 (pdftex.def)             Requested size: 142.46548pt x 95.3531pt.
 File: figuras/bees-4954665_960_720.jpg Graphic file (type jpg)
 <use figuras/bees-4954665_960_720.jpg>
 Package pdftex.def Info: figuras/bees-4954665_960_720.jpg  used on input line 8
-51.
+53.
 (pdftex.def)             Requested size: 142.46548pt x 94.97372pt.
 pdfTeX warning (ext4): destination with the same identifier (name{fig:animais})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.851 \end{frame}
+l.853 \end{frame}
                   [53
 
 ]
 <figuras/logo_uerj_cinza.png, id=2268, 292.4526pt x 321.8424pt>
 File: figuras/logo_uerj_cinza.png Graphic file (type png)
 <use figuras/logo_uerj_cinza.png>
-Package pdftex.def Info: figuras/logo_uerj_cinza.png  used on input line 860.
+Package pdftex.def Info: figuras/logo_uerj_cinza.png  used on input line 862.
 (pdftex.def)             Requested size: 73.37178pt x 80.7448pt.
  [54
 
@@ -2565,15 +2566,15 @@ Package pdftex.def Info: figuras/logo_uerj_cinza.png  used on input line 860.
 \tf@snm=\write11
 \openout11 = `estagDocente_apresentacao.snm'.
 
-Package atveryend Info: Empty hook `BeforeClearDocument' on input line 873.
-Package atveryend Info: Empty hook `AfterLastShipout' on input line 873.
+Package atveryend Info: Empty hook `BeforeClearDocument' on input line 875.
+Package atveryend Info: Empty hook `AfterLastShipout' on input line 875.
 
 (./estagDocente_apresentacao.aux)
-Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 873.
-Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 873.
+Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 875.
+Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 875.
 Package rerunfilecheck Info: File `estagDocente_apresentacao.out' has not chang
 ed.
-(rerunfilecheck)             Checksum: 017EE11A89EA9D38B661C51A20DF93CB;759.
+(rerunfilecheck)             Checksum: 78B702D54863AB57F1787C91D37B8134;759.
 
 
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
@@ -2585,7 +2586,7 @@ LaTeX Warning: There were multiply-defined labels.
 Here is how much of TeX's memory you used:
  24811 strings out of 492615
  493056 string characters out of 6131390
- 618388 words of memory out of 5000000
+ 618364 words of memory out of 5000000
  27933 multiletter control sequences out of 15000+600000
  21468 words of font info for 77 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
@@ -2600,7 +2601,7 @@ nts/type1/public/amsfonts/cm/cmssi12.pfb></usr/share/texlive/texmf-dist/fonts/t
 ype1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/p
 ublic/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/a
 msfonts/cm/cmsy9.pfb>
-Output written on estagDocente_apresentacao.pdf (54 pages, 7123853 bytes).
+Output written on estagDocente_apresentacao.pdf (54 pages, 7123806 bytes).
 PDF statistics:
  2377 PDF objects out of 2487 (max. 8388607)
  2184 compressed objects within 22 object streams
