@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2019/dev/Debian) (preloaded format=pdflatex 2020.3.22)  25 MAY 2021 11:42
+This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2019/dev/Debian) (preloaded format=pdflatex 2020.3.22)  28 MAY 2021 01:12
 entering extended mode
  \write18 enabled.
  %&-line parsing enabled.
@@ -1358,134 +1358,149 @@ n input line 295.
 
  <./figuras/Pasricha2010/MPSoC_AdHocBus.png> <./figuras/Pasricha2010/MPSoC_Cros
 sBarBus.png> <./figuras/Pasricha2010/MPSoC_hierarchicalBus.png>]
-<figuras/PEs_NoC_mesh.png, id=863, 569.9694pt x 290.5254pt>
-File: figuras/PEs_NoC_mesh.png Graphic file (type png)
-<use figuras/PEs_NoC_mesh.png>
-Package pdftex.def Info: figuras/PEs_NoC_mesh.png  used on input line 306.
-(pdftex.def)             Requested size: 261.66658pt x 133.38174pt.
- [20
-
- <./figuras/PEs_NoC_mesh.png>]
-<figuras/PEs_NoC_mesh_mensagens.png, id=903, 342.078pt x 202.1151pt>
+<figuras/PEs_NoC_mesh_mensagens.png, id=862, 342.078pt x 202.1151pt>
 File: figuras/PEs_NoC_mesh_mensagens.png Graphic file (type png)
 <use figuras/PEs_NoC_mesh_mensagens.png>
 Package pdftex.def Info: figuras/PEs_NoC_mesh_mensagens.png  used on input line
- 315.
+ 308.
 (pdftex.def)             Requested size: 203.51895pt x 120.25226pt.
- [21
+ [20
 
  <./figuras/PEs_NoC_mesh_mensagens.png>]
-<figuras/UltimateEpicBattleSimulator_10KSpartansVersusChuckNorris.jpg, id=950, 
+<figuras/UltimateEpicBattleSimulator_10KSpartansVersusChuckNorris.jpg, id=908, 
 1284.8pt x 722.7pt>
 File: figuras/UltimateEpicBattleSimulator_10KSpartansVersusChuckNorris.jpg Grap
 hic file (type jpg)
 <use figuras/UltimateEpicBattleSimulator_10KSpartansVersusChuckNorris.jpg>
 Package pdftex.def Info: figuras/UltimateEpicBattleSimulator_10KSpartansVersusC
-huckNorris.jpg  used on input line 329.
+huckNorris.jpg  used on input line 322.
 (pdftex.def)             Requested size: 261.66658pt x 147.18404pt.
+ [21
+
+ <./figuras/UltimateEpicBattleSimulator_10KSpartansVersusChuckNorris.jpg>]
+<figuras/esconderLatenciaIO.png, id=950, 427.5975pt x 147.9126pt>
+File: figuras/esconderLatenciaIO.png Graphic file (type png)
+<use figuras/esconderLatenciaIO.png>
+Package pdftex.def Info: figuras/esconderLatenciaIO.png  used on input line 336
+.
+(pdftex.def)             Requested size: 261.66658pt x 90.51318pt.
  [22
 
- <./figuras/UltimateEpicBattleSimulator_10KSpartansVersusChuckNorris.jpg>] [23
+ <./figuras/esconderLatenciaIO.png>]
+<figuras/PEs_NoC_mesh.png, id=991, 569.9694pt x 290.5254pt>
+File: figuras/PEs_NoC_mesh.png Graphic file (type png)
+<use figuras/PEs_NoC_mesh.png>
+Package pdftex.def Info: figuras/PEs_NoC_mesh.png  used on input line 350.
+(pdftex.def)             Requested size: 261.66658pt x 133.38174pt.
+ [23
 
-] [24
+ <./figuras/PEs_NoC_mesh.png>]
+<figuras/esconderLatenciaIO_multiprocessadores.png, id=1033, 398.9304pt x 321.9
+7365pt>
+File: figuras/esconderLatenciaIO_multiprocessadores.png Graphic file (type png)
 
-] [25
+<use figuras/esconderLatenciaIO_multiprocessadores.png>
+Package pdftex.def Info: figuras/esconderLatenciaIO_multiprocessadores.png  use
+d on input line 362.
+(pdftex.def)             Requested size: 218.05696pt x 175.99538pt.
+ [24
+
+ <./figuras/esconderLatenciaIO_multiprocessadores.png>] [25
 
 ] [26
 
 ]
-<figuras/multiplicacaoMatrizes.png, id=1146, 968.8998pt x 284.9847pt>
+<figuras/multiplicacaoMatrizes.png, id=1152, 968.8998pt x 284.9847pt>
 File: figuras/multiplicacaoMatrizes.png Graphic file (type png)
 <use figuras/multiplicacaoMatrizes.png>
 Package pdftex.def Info: figuras/multiplicacaoMatrizes.png  used on input line 
-379.
+392.
 (pdftex.def)             Requested size: 261.66658pt x 76.96428pt.
  [27
 
  <./figuras/multiplicacaoMatrizes.png>]
-<figuras/multiplicacaoMatrizes_CPUs.png, id=1187, 541.5432pt x 369.27328pt>
+<figuras/multiplicacaoMatrizes_CPUs.png, id=1193, 541.5432pt x 369.27328pt>
 File: figuras/multiplicacaoMatrizes_CPUs.png Graphic file (type png)
 <use figuras/multiplicacaoMatrizes_CPUs.png>
 Package pdftex.def Info: figuras/multiplicacaoMatrizes_CPUs.png  used on input 
-line 390.
+line 403.
 (pdftex.def)             Requested size: 261.66658pt x 178.4268pt.
- [28
+
+[28
 
  <./figuras/multiplicacaoMatrizes_CPUs.png>] [29
 
 ]
-<figuras/speedUp01.png, id=1267, 569.9694pt x 455.301pt>
+<figuras/speedUp01.png, id=1273, 569.9694pt x 455.301pt>
 File: figuras/speedUp01.png Graphic file (type png)
 <use figuras/speedUp01.png>
-Package pdftex.def Info: figuras/speedUp01.png  used on input line 487.
+Package pdftex.def Info: figuras/speedUp01.png  used on input line 500.
 (pdftex.def)             Requested size: 232.59499pt x 185.79926pt.
  [30
 
  <./figuras/speedUp01.png>] [31
 
-]
-[32
+] [32
 
 ]
-<figuras/memCompartilhada.png, id=1386, 491.436pt x 284.9847pt>
+<figuras/memCompartilhada.png, id=1392, 491.436pt x 284.9847pt>
 File: figuras/memCompartilhada.png Graphic file (type png)
 <use figuras/memCompartilhada.png>
-Package pdftex.def Info: figuras/memCompartilhada.png  used on input line 520.
+Package pdftex.def Info: figuras/memCompartilhada.png  used on input line 533.
 (pdftex.def)             Requested size: 203.51895pt x 118.02292pt.
  [33
 
  <./figuras/memCompartilhada.png>] [34
 
 ]
-<figuras/trocaMensagens.png, id=1465, 284.9847pt x 257.5221pt>
+<figuras/trocaMensagens.png, id=1471, 284.9847pt x 257.5221pt>
 File: figuras/trocaMensagens.png Graphic file (type png)
 <use figuras/trocaMensagens.png>
-Package pdftex.def Info: figuras/trocaMensagens.png  used on input line 541.
+Package pdftex.def Info: figuras/trocaMensagens.png  used on input line 554.
 (pdftex.def)             Requested size: 203.51895pt x 183.9147pt.
  [35
 
  <./figuras/trocaMensagens.png (PNG copy)>] [36
 
 ]
-<figuras/SISD.png, id=1545, 284.9847pt x 1157.5245pt>
+<figuras/SISD.png, id=1551, 284.9847pt x 1157.5245pt>
 File: figuras/SISD.png Graphic file (type png)
 <use figuras/SISD.png>
-Package pdftex.def Info: figuras/SISD.png  used on input line 575.
+Package pdftex.def Info: figuras/SISD.png  used on input line 588.
 (pdftex.def)             Requested size: 39.75842pt x 161.48961pt.
  [37
 
  <./figuras/SISD.png>]
-<figuras/SIMD.png, id=1588, 284.9847pt x 259.54774pt>
+<figuras/SIMD.png, id=1594, 284.9847pt x 259.54774pt>
 File: figuras/SIMD.png Graphic file (type png)
 <use figuras/SIMD.png>
-Package pdftex.def Info: figuras/SIMD.png  used on input line 584.
+Package pdftex.def Info: figuras/SIMD.png  used on input line 597.
 (pdftex.def)             Requested size: 174.44734pt x 158.8823pt.
  [38
 
  <./figuras/SIMD.png>]
-<figuras/Hennessy_NVidia_FermiArchitecture.jpg, id=1629, 337.041pt x 264.771pt>
+<figuras/Hennessy_NVidia_FermiArchitecture.jpg, id=1635, 337.041pt x 264.771pt>
 
 File: figuras/Hennessy_NVidia_FermiArchitecture.jpg Graphic file (type jpg)
 <use figuras/Hennessy_NVidia_FermiArchitecture.jpg>
 Package pdftex.def Info: figuras/Hennessy_NVidia_FermiArchitecture.jpg  used on
- input line 593.
+ input line 606.
 (pdftex.def)             Requested size: 203.51895pt x 159.88191pt.
-
-[39
+ [39
 
  <./figuras/Hennessy_NVidia_FermiArchitecture.jpg>]
-<figuras/MIMD.png, id=1674, 284.9847pt x 259.54774pt>
+<figuras/MIMD.png, id=1680, 284.9847pt x 259.54774pt>
 File: figuras/MIMD.png Graphic file (type png)
 <use figuras/MIMD.png>
-Package pdftex.def Info: figuras/MIMD.png  used on input line 611.
+Package pdftex.def Info: figuras/MIMD.png  used on input line 624.
 (pdftex.def)             Requested size: 177.31487pt x 161.48961pt.
  [40
 
  <./figuras/MIMD.png>]
-<figuras/brinquedao.jpg, id=1714, 1003.75pt x 543.02875pt>
+<figuras/brinquedao.jpg, id=1720, 1003.75pt x 543.02875pt>
 File: figuras/brinquedao.jpg Graphic file (type jpg)
 <use figuras/brinquedao.jpg>
-Package pdftex.def Info: figuras/brinquedao.jpg  used on input line 621.
+Package pdftex.def Info: figuras/brinquedao.jpg  used on input line 634.
 (pdftex.def)             Requested size: 261.66658pt x 141.56529pt.
  [41
 
@@ -1494,50 +1509,1001 @@ Package pdftex.def Info: figuras/brinquedao.jpg  used on input line 621.
 ] [43
 
 ]
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+<figuras/Pasricha2010/arch_PontToPoint_cyan.png, id=1838, 114.4275pt x 119.6971
+9pt>
+File: figuras/Pasricha2010/arch_PontToPoint_cyan.png Graphic file (type png)
+<use figuras/Pasricha2010/arch_PontToPoint_cyan.png>
+Package pdftex.def Info: figuras/Pasricha2010/arch_PontToPoint_cyan.png  used o
+n input line 728.
+(pdftex.def)             Requested size: 58.14763pt x 60.82558pt.
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+<figuras/Pasricha2010/arch_Mesh_cyan.png, id=1839, 178.41656pt x 178.41656pt>
+File: figuras/Pasricha2010/arch_Mesh_cyan.png Graphic file (type png)
+<use figuras/Pasricha2010/arch_Mesh_cyan.png>
+Package pdftex.def Info: figuras/Pasricha2010/arch_Mesh_cyan.png  used on input
+ line 728.
+(pdftex.def)             Requested size: 58.14763pt x 58.14803pt.
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+<figuras/Pasricha2010/arch_Ring_cyan.png, id=1840, 178.41656pt x 44.41594pt>
+File: figuras/Pasricha2010/arch_Ring_cyan.png Graphic file (type png)
+<use figuras/Pasricha2010/arch_Ring_cyan.png>
+Package pdftex.def Info: figuras/Pasricha2010/arch_Ring_cyan.png  used on input
+ line 728.
+(pdftex.def)             Requested size: 58.14763pt x 14.47566pt.
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+<figuras/Pasricha2010/arch_Torus_cyan.png, id=1841, 177.66376pt x 173.14688pt>
+File: figuras/Pasricha2010/arch_Torus_cyan.png Graphic file (type png)
+<use figuras/Pasricha2010/arch_Torus_cyan.png>
+Package pdftex.def Info: figuras/Pasricha2010/arch_Torus_cyan.png  used on inpu
+t line 728.
+(pdftex.def)             Requested size: 58.14763pt x 56.66837pt.
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+<figuras/Pasricha2010/arch_FoldedTorus_cyan.png, id=1842, 173.89969pt x 173.146
+88pt>
+File: figuras/Pasricha2010/arch_FoldedTorus_cyan.png Graphic file (type png)
+<use figuras/Pasricha2010/arch_FoldedTorus_cyan.png>
+Package pdftex.def Info: figuras/Pasricha2010/arch_FoldedTorus_cyan.png  used o
+n input line 728.
+(pdftex.def)             Requested size: 58.14763pt x 57.89426pt.
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+<figuras/Pasricha2010/arch_OctaGor_cyan.png, id=1843, 187.45032pt x 205.5178pt>
+
+File: figuras/Pasricha2010/arch_OctaGor_cyan.png Graphic file (type png)
+<use figuras/Pasricha2010/arch_OctaGor_cyan.png>
+Package pdftex.def Info: figuras/Pasricha2010/arch_OctaGor_cyan.png  used on in
+put line 728.
+(pdftex.def)             Requested size: 58.14763pt x 63.75063pt.
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+<figuras/Pasricha2010/arch_ReducedMesh_magenta.png, id=1844, 184.43906pt x 180.
+675pt>
+File: figuras/Pasricha2010/arch_ReducedMesh_magenta.png Graphic file (type png)
+
+<use figuras/Pasricha2010/arch_ReducedMesh_magenta.png>
+Package pdftex.def Info: figuras/Pasricha2010/arch_ReducedMesh_magenta.png  use
+d on input line 728.
+(pdftex.def)             Requested size: 58.14763pt x 56.95978pt.
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+<figuras/Pasricha2010/arch_HybridMeshRing_magenta.png, id=1845, 179.16937pt x 1
+58.84344pt>
+File: figuras/Pasricha2010/arch_HybridMeshRing_magenta.png Graphic file (type p
+ng)
+<use figuras/Pasricha2010/arch_HybridMeshRing_magenta.png>
+Package pdftex.def Info: figuras/Pasricha2010/arch_HybridMeshRing_magenta.png  
+used on input line 728.
+(pdftex.def)             Requested size: 58.14763pt x 51.55078pt.
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+<figuras/Pasricha2010/arch_FatTree_yellow.png, id=1846, 175.40532pt x 100.12407
+pt>
+File: figuras/Pasricha2010/arch_FatTree_yellow.png Graphic file (type png)
+<use figuras/Pasricha2010/arch_FatTree_yellow.png>
+Package pdftex.def Info: figuras/Pasricha2010/arch_FatTree_yellow.png  used on 
+input line 728.
+(pdftex.def)             Requested size: 58.14763pt x 33.19075pt.
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+<figuras/Pasricha2010/arch_Butterfly_yellow.png, id=1847, 178.41656pt x 169.382
+81pt>
+File: figuras/Pasricha2010/arch_Butterfly_yellow.png Graphic file (type png)
+<use figuras/Pasricha2010/arch_Butterfly_yellow.png>
+Package pdftex.def Info: figuras/Pasricha2010/arch_Butterfly_yellow.png  used o
+n input line 728.
+(pdftex.def)             Requested size: 58.14763pt x 55.20383pt.
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+<figuras/Pasricha2010/arch_Clos_yellow.png, id=1848, 178.41656pt x 231.86626pt>
+
+File: figuras/Pasricha2010/arch_Clos_yellow.png Graphic file (type png)
+<use figuras/Pasricha2010/arch_Clos_yellow.png>
+Package pdftex.def Info: figuras/Pasricha2010/arch_Clos_yellow.png  used on inp
+ut line 728.
+(pdftex.def)             Requested size: 58.14763pt x 75.5679pt.
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+<figuras/Pasricha2010/arch_Benes_yellow.png, id=1849, 185.94469pt x 121.20282pt
+>
+File: figuras/Pasricha2010/arch_Benes_yellow.png Graphic file (type png)
+<use figuras/Pasricha2010/arch_Benes_yellow.png>
+Package pdftex.def Info: figuras/Pasricha2010/arch_Benes_yellow.png  used on in
+put line 728.
+(pdftex.def)             Requested size: 58.14763pt x 37.90167pt.
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.728 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[44
+
+ <./figuras/Pasricha2010/arch_PontToPoint_cyan.png> <./figuras/Pasricha2010/arc
+h_Mesh_cyan.png> <./figuras/Pasricha2010/arch_Ring_cyan.png> <./figuras/Pasrich
+a2010/arch_Torus_cyan.png> <./figuras/Pasricha2010/arch_FoldedTorus_cyan.png> <
+./figuras/Pasricha2010/arch_OctaGor_cyan.png> <./figuras/Pasricha2010/arch_Redu
+cedMesh_magenta.png> <./figuras/Pasricha2010/arch_HybridMeshRing_magenta.png> <
+./figuras/Pasricha2010/arch_FatTree_yellow.png> <./figuras/Pasricha2010/arch_Bu
+tterfly_yellow.png> <./figuras/Pasricha2010/arch_Clos_yellow.png> <./figuras/Pa
+sricha2010/arch_Benes_yellow.png>] [45
+
+]
 File: figuras/PE.png Graphic file (type png)
 <use figuras/PE.png>
-Package pdftex.def Info: figuras/PE.png  used on input line 662.
+Package pdftex.def Info: figuras/PE.png  used on input line 746.
 (pdftex.def)             Requested size: 130.83328pt x 91.96664pt.
-<figuras/Pasricha2010/ElementoRoteador_detalhe.png, id=1832, 325.4559pt x 284.9
+<figuras/Pasricha2010/ElementoRoteador_detalhe.png, id=1939, 325.4559pt x 284.9
 847pt>
 File: figuras/Pasricha2010/ElementoRoteador_detalhe.png Graphic file (type png)
 
 <use figuras/Pasricha2010/ElementoRoteador_detalhe.png>
 Package pdftex.def Info: figuras/Pasricha2010/ElementoRoteador_detalhe.png  use
-d on input line 662.
+d on input line 746.
 (pdftex.def)             Requested size: 130.83328pt x 114.56151pt.
- [44
+ [46
 
- <./figuras/Pasricha2010/ElementoRoteador_detalhe.png>] [45
-
-] [46
-
-] [47
+ <./figuras/Pasricha2010/ElementoRoteador_detalhe.png>] [47
 
 ]
-<figuras/MensagemPacoteFlit.png, id=1988, 258.34724pt x 284.9847pt>
+<figuras/MensagemPacoteFlit.png, id=2018, 258.34724pt x 284.9847pt>
 File: figuras/MensagemPacoteFlit.png Graphic file (type png)
 <use figuras/MensagemPacoteFlit.png>
-Package pdftex.def Info: figuras/MensagemPacoteFlit.png  used on input line 695
+Package pdftex.def Info: figuras/MensagemPacoteFlit.png  used on input line 770
 .
 (pdftex.def)             Requested size: 170.79747pt x 188.40181pt.
  [48
 
  <./figuras/MensagemPacoteFlit.png>]
-<figuras/Memphis.png, id=2031, 501.37312pt x 499.8675pt>
+<figuras/Memphis.png, id=2061, 501.37312pt x 499.8675pt>
 File: figuras/Memphis.png Graphic file (type png)
 <use figuras/Memphis.png>
-Package pdftex.def Info: figuras/Memphis.png  used on input line 709.
+Package pdftex.def Info: figuras/Memphis.png  used on input line 784.
 (pdftex.def)             Requested size: 174.44734pt x 173.92654pt.
-
-[49
+ [49
 
  <./figuras/Memphis.png>] [50
 
-] [51
-
-] (./estagDocente_apresentacao.bbl)
-[52
+] (./estagDocente_apresentacao.bbl) [51
 
  </usr/share/texlive/texmf-dist/tex/latex/beamer/beamericonarticle.pdf>]
 File: figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlif
@@ -1545,27 +2511,27 @@ e.jpg Graphic file (type jpg)
 <use figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlife
 .jpg>
 Package pdftex.def Info: figuras/bison-european-bison-animal-large-wild-anger-b
-ull-animals-wildlife.jpg  used on input line 759.
+ull-animals-wildlife.jpg  used on input line 835.
 (pdftex.def)             Requested size: 142.46548pt x 95.3531pt.
 File: figuras/bees-4954665_960_720.jpg Graphic file (type jpg)
 <use figuras/bees-4954665_960_720.jpg>
-Package pdftex.def Info: figuras/bees-4954665_960_720.jpg  used on input line 7
-59.
+Package pdftex.def Info: figuras/bees-4954665_960_720.jpg  used on input line 8
+35.
 (pdftex.def)             Requested size: 142.46548pt x 94.97372pt.
 pdfTeX warning (ext4): destination with the same identifier (name{fig:animais})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.759 \end{frame}
-                  [53
+l.835 \end{frame}
+                  [52
 
 ]
-<figuras/logo_uerj_cinza.png, id=2230, 292.4526pt x 321.8424pt>
+<figuras/logo_uerj_cinza.png, id=2222, 292.4526pt x 321.8424pt>
 File: figuras/logo_uerj_cinza.png Graphic file (type png)
 <use figuras/logo_uerj_cinza.png>
-Package pdftex.def Info: figuras/logo_uerj_cinza.png  used on input line 767.
+Package pdftex.def Info: figuras/logo_uerj_cinza.png  used on input line 843.
 (pdftex.def)             Requested size: 73.37178pt x 80.7448pt.
- [54
+ [53
 
  <./figuras/logo_uerj_cinza.png>]
 \tf@nav=\write9
@@ -1577,15 +2543,15 @@ Package pdftex.def Info: figuras/logo_uerj_cinza.png  used on input line 767.
 \tf@snm=\write11
 \openout11 = `estagDocente_apresentacao.snm'.
 
-Package atveryend Info: Empty hook `BeforeClearDocument' on input line 780.
-Package atveryend Info: Empty hook `AfterLastShipout' on input line 780.
+Package atveryend Info: Empty hook `BeforeClearDocument' on input line 856.
+Package atveryend Info: Empty hook `AfterLastShipout' on input line 856.
 
 (./estagDocente_apresentacao.aux)
-Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 780.
-Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 780.
+Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 856.
+Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 856.
 Package rerunfilecheck Info: File `estagDocente_apresentacao.out' has not chang
 ed.
-(rerunfilecheck)             Checksum: 199B2D50118AEA94BB36B0101C822A95;759.
+(rerunfilecheck)             Checksum: 017EE11A89EA9D38B661C51A20DF93CB;759.
 
 
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
@@ -1595,10 +2561,10 @@ LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 24724 strings out of 492615
- 489354 string characters out of 6131390
- 614950 words of memory out of 5000000
- 27866 multiletter control sequences out of 15000+600000
+ 24793 strings out of 492615
+ 492449 string characters out of 6131390
+ 618113 words of memory out of 5000000
+ 27921 multiletter control sequences out of 15000+600000
  21468 words of font info for 77 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  56i,16n,94p,811b,624s stack positions out of 5000i,500n,10000p,200000b,80000s
@@ -1612,10 +2578,10 @@ nts/type1/public/amsfonts/cm/cmssi12.pfb></usr/share/texlive/texmf-dist/fonts/t
 ype1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/p
 ublic/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/a
 msfonts/cm/cmsy9.pfb>
-Output written on estagDocente_apresentacao.pdf (54 pages, 6231800 bytes).
+Output written on estagDocente_apresentacao.pdf (53 pages, 6627733 bytes).
 PDF statistics:
- 2339 PDF objects out of 2487 (max. 8388607)
- 2178 compressed objects within 22 object streams
+ 2331 PDF objects out of 2487 (max. 8388607)
+ 2143 compressed objects within 22 object streams
  151 named destinations out of 1000 (max. 500000)
- 304 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 374 words of extra memory for PDF output out of 10000 (max. 10000000)
 

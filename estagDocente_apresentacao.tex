@@ -18,8 +18,8 @@
 \title{Sobre Paralelismo e Redes Intra-chip}
 \author[Alexandre N. Cardoso]{\includegraphics[height=3.7cm]{figuras/Bolota2021}\\Alexandre N. Cardoso}
 %\logo{}
-\date{Segunda-feira, 24.05.2021}
-\institute{Programa de Pós-Graduação em Engenharia Eletrônica, UERJ}
+\date{Sexta-feira, 28.05.2021}
+\institute{Programa de Pós-Graduação em Engenharia Eletrônica\\ Linha de Pesquisa: Sistemas Inteligentes}
 
 
 \begin{document}
@@ -228,15 +228,15 @@ Sistema cujos componentes se encontram em diferentes elementos processadores, à
 
 \begin{frame}{Elemento Processador: Conceito}
 
-{\Large Elemento Processador (\textit{Processing Unit - PE})}
+{\Large Elemento Processador (\textit{Processing Element - PE})}
 
 \vfill
 
 Definições várias:
 
 \begin{itemize}
-	\item Um elemento de \textit{hardware} que execute um programa.
-	\item Um circuito eletrônico que efetue computações sobre um conjunto de dados.
+	\item Um elemento de \textit{hardware} que executa um programa.
+	\item Um circuito eletrônico que efetua computações sobre um conjunto de dados.
 	\item Um artefato que consista em uma Unidade Central de Processamento (CPU), um sistema de Memória e uma Interface de Entrada e Saída (I/O).
 \end{itemize}
 
@@ -294,18 +294,11 @@ Definições várias:
 
 \end{frame}
 
-\begin{frame}{Roteamento \& Chaveamento \\:: Conexões Ponto a Ponto}
-Conexões ponto-a-ponto permitem o chaveamento de circuitos e, também, o roteamento de pacotes de dados.
-\vfill
-\begin{figure}
-	\centering
-	\includegraphics[width=0.9\linewidth]{figuras/PEs_NoC_mesh}
-	\caption[Um conjunto de PEs conectados por uma rede em malha 2D]{Um conjunto de PEs conectados por uma rede em malha 2D}
-	\label{fig:pesnocmesh}
-\end{figure}
-\end{frame}
 
 \begin{frame}{Roteamento \& Chaveamento \\:: Conexões Ponto a Ponto}
+
+Conexões ponto-a-ponto permitem o chaveamento de circuitos e, também, o roteamento de pacotes de dados.
+\vfill
 \begin{figure}
 	\centering
 	\includegraphics[width=0.7\linewidth]{figuras/PEs_NoC_mesh_mensagens}
@@ -330,31 +323,51 @@ Conexões ponto-a-ponto permitem o chaveamento de circuitos e, também, o roteam
 
 
 \begin{frame}{Paralelismo - Conceitos}
+% TODO: revisar!
+\underline{Multiprogramação}: executando mais de um programa em um elemento processador.
 
-\underline{Multiprogramação} permite ``esconder'' a latência inerente a operações de entrada e saída, garantindo o uso ótimo de um elemento processador.
-
-(diagramas de tempo - referência: AAD 08-7)
-
-\end{frame}
-
-
-\begin{frame}{Paralelismo - Conceitos}
-
-\underline{Multiprocessamento} habilita elencar mais de uma tarefa em um mesmo sistema, para processamento simultâneo.
-
-(diagrama de multiprocessador - referência AAD 10-2)
+\begin{figure}
+	\centering
+	\includegraphics[width=0.9\linewidth]{figuras/esconderLatenciaIO}
+	\caption[Multiprogramação habilita a oclusão de latência]{Multiprogramação habilita a oclusão de latência de operações como as de I/O}
+	\label{fig:esconderlatenciaio}
+\end{figure}
 
 \end{frame}
 
 
 \begin{frame}{Paralelismo - Conceitos}
 
-\underline{Paralelismo} é o efeito do uso competente de Multiprogramação eventualmente aliada a Multiprocessamento. A consequência esperada é, via de regra, um maior desempenho computacional.
+\underline{Multiprocessamento} habilita paralelismo espacial, permitindo elencar mais de uma tarefa em um mesmo sistema para processamento simultâneo.
 
-(diagramas de tempo - mutiprocessamento - referência AAD 08-7 (multiplicar))
+\begin{figure}
+	\centering
+	\includegraphics[width=0.9\linewidth]{figuras/PEs_NoC_mesh}
+	\caption[Um conjunto de PEs conectados por uma rede em malha 2D]{Um conjunto de PEs conectados por uma rede intra-chip em malha 2D}
+	\label{fig:pesnocmesh}
+\end{figure}
 
 \end{frame}
 
+
+\begin{frame}{Paralelismo - Conceitos}
+
+\begin{figure}
+	\centering
+	\includegraphics[width=0.75\linewidth]{figuras/esconderLatenciaIO_multiprocessadores}
+	\caption[Aliar multiprogramação a multiprocessamento habilita computação de alto desempenho]{Aliar Multiprogramação a Multiprocessamento habilita computação de alto desempenho por meio de Paralelismo}
+	\label{fig:esconderlatenciaiomultiprocessadores}
+\end{figure}
+
+\end{frame}
+
+
+\begin{frame}{Paralelismo - Conceitos}
+
+% TODO: trocar!
+{\Large \underline{Paralelismo} é tipo de conceito arquitetural em computação no qual um conjunto de recursos de processamento é utilizado para processar as múltiplas, pequenas partes de um problema normalmente muito maior e complexo, simultaneamente.}
+
+\end{frame}
 
 
 \begin{frame}{Paralelismo - Motivações}
@@ -514,7 +527,7 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 \begin{figure}
 	\centering
 	\includegraphics[width=0.7\linewidth]{figuras/memCompartilhada}
-	\caption[Comunicação: memória compartilhada]{Comunicação: memória compartilhada}
+	\caption[Comunicação com memória compartilhada]{Comunicação com memória compartilhada}
 	\label{fig:memcompartilhada}
 \end{figure}
 \end{frame}
@@ -535,7 +548,7 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 \begin{figure}
 	\centering
 	\includegraphics[width=0.7\linewidth]{figuras/trocaMensagens}
-	\caption[Comunicação: troca de mensagens]{Comunicação: troca de mensagens}
+	\caption[Comunicação por troca de mensagens]{Comunicação por troca de mensagens}
 	\label{fig:trocamensagens}
 \end{figure}
 \end{frame}
@@ -624,7 +637,10 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 \section{Sobre Redes Intra-chip}
 
 \begin{frame}{Redes Intra-chip}
-(definição)
+
+{\Large Uma Rede Intra-chip é um subsistema de comunicação que permite interconectar diferentes blocos funcionais em um \textit{chip}\\
+ \\
+Analogias com redes tradicionais de computadores são válidas.}
 \end{frame}
 
 \begin{frame}{Sobre Redes Intra-chip - Vantagens}
@@ -649,6 +665,74 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 \end{frame}
 
 
+\begin{frame}{Redes Intra-chip - Topologias}
+
+	\begin{tabular}{cccc}
+		\rule[-1ex]{0pt}{2.5ex}
+		 \begin{center}
+		 	\includegraphics[width=0.20\linewidth]{figuras/Pasricha2010/arch_PontToPoint_cyan}
+		 \end{center}
+		  &
+		  \begin{center}
+		  	\includegraphics[width=0.20\linewidth]{figuras/Pasricha2010/arch_Mesh_cyan}
+		  \end{center}
+		    &
+		    \begin{center}
+		    	\includegraphics[width=0.20\linewidth]{figuras/Pasricha2010/arch_Ring_cyan}
+		    \end{center}
+		      &
+		      \begin{center}
+		      	\includegraphics[width=0.20\linewidth]{figuras/Pasricha2010/arch_Torus_cyan}
+		      \end{center}
+		        \\
+		\rule[-1ex]{0pt}{2.5ex}
+	     \begin{center}
+	     	\includegraphics[width=0.20\linewidth]{figuras/Pasricha2010/arch_FoldedTorus_cyan}
+	     \end{center}
+	     &
+	     \begin{center}
+	     	\includegraphics[width=0.20\linewidth]{figuras/Pasricha2010/arch_OctaGor_cyan}
+	     \end{center}
+	       &
+	       \begin{center}
+	       	\includegraphics[width=0.20\linewidth]{figuras/Pasricha2010/arch_ReducedMesh_magenta}
+	       \end{center}
+	         &
+	         \begin{center}
+	         	\includegraphics[width=0.20\linewidth]{figuras/Pasricha2010/arch_HybridMeshRing_magenta}
+	         \end{center}
+	           \\ 
+		\rule[-1ex]{0pt}{2.5ex}
+		 \begin{center}
+		 	\includegraphics[width=0.20\linewidth]{figuras/Pasricha2010/arch_FatTree_yellow}
+		 \end{center}
+		 &
+		  \begin{center}
+		  	\includegraphics[width=0.20\linewidth]{figuras/Pasricha2010/arch_Butterfly_yellow}
+		  \end{center}
+		   &
+		   \begin{center}
+		   	\includegraphics[width=0.20\linewidth]{figuras/Pasricha2010/arch_Clos_yellow}
+		   \end{center}
+		     &
+		     \begin{center}
+		     	\includegraphics[width=0.20\linewidth]{figuras/Pasricha2010/arch_Benes_yellow}
+		     \end{center}
+	     		\\
+	\end{tabular} 
+
+	\begin{center}
+		\scriptsize Alguns exemplos de topologias de redes de interconexão intra-chip \cite{Pasricha2008}
+	\end{center}
+
+\end{frame}
+
+
+\begin{frame}{Redes Intra-chip - Nós x Recursos}
+content...
+\end{frame}
+
+
 \begin{frame}{Sobre Roteadores}
 \begin{figure}
 	\centering
@@ -659,15 +743,6 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 	\label{fig:roteador}
 \end{figure}
 
-\end{frame}
-
-\begin{frame}{Redes Intra-chip - Topologias}
-content...
-\end{frame}
-
-
-\begin{frame}{Redes Intra-chip - Nós x Recursos}
-content...
 \end{frame}
 
 
@@ -724,21 +799,22 @@ MEMPHIS \\
 	\begin{itemize}
 		\item O domínio de técnicas de processamento paralelo não é uma unanimidade.
 		\item O raciocínio paralelo pode ser aplicado a domínios tão diversos quanto os de computação em nuvem ou neblina, ou o \textit{intra-chip}.
-		\item Na chamada "Era Pós-Moore" associada a uma crescente demanda por computação, os \textit{chips} voltam a ser concebidos sob certo grau de especialização ou são simplesmente customizáveis (a exemplo dos FPGAs), além de ``verdes''. O raciocínio paralelo pode ajudar a viabilizar o uso ótimo de recursos de \textit{hardware}.
+		\item Na chamada "Era Pós-Moore" associada a uma crescente demanda por computação, os \textit{chips} voltam a ser concebidos sob certo grau de especialização ou são simplesmente customizáveis (a exemplo dos FPGAs).
+		\item ``Verdes'': o dispêndio energético é importante e sistemas intra-chip podem ser otimizados, neste sentido.
 		\item Domínios de computação intensiva, como aplicações em IA, são corriqueiras hoje, e alavancam as indústrias de multicomputação,  multiprocessamento e SoCs reconfiguráveis e/ou especializados, dentre outras.
 	\end{itemize}
 \end{frame}
 
 \section{Para saber mais...}
 
-\begin{frame}{Para saber mais...}
+\justfor{nobody}{\begin{frame}{Para saber mais...}
 \begin{itemize}
 	\item Mourelle, Luiza (Profª.): curso de Arquitetura de Computadores (DESC/PEL)
 	\item Nedjah, Nadia (Profª.): curso de Sistemas Embutidos (PEL)
 	\item Bentes, Cristiana (Profª.): curso de Microcomputadores e Microprocessadores (DESC)
 	\item Motta, Douglas (Prof.): curso de Programação Paralela (PEL)
 \end{itemize}
-\end{frame}
+\end{frame}}
 
 
 \begin{frame}{Referências Bibliográficas}

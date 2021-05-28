@@ -9,9 +9,11 @@
 \beamer@slide {fig:pe}{16}
 \beamer@slide {fig:evolucaoarquiteturascomunicacao}{18}
 \beamer@slide {fig:mpsocadhocbus}{19}
-\beamer@slide {fig:pesnocmesh}{20}
-\beamer@slide {fig:pesnocmeshmensagens}{21}
-\beamer@slide {fig:ultimateepicbattlesimulator10kspartansversuschucknorris}{22}
+\beamer@slide {fig:pesnocmeshmensagens}{20}
+\beamer@slide {fig:ultimateepicbattlesimulator10kspartansversuschucknorris}{21}
+\beamer@slide {fig:esconderlatenciaio}{22}
+\beamer@slide {fig:pesnocmesh}{23}
+\beamer@slide {fig:esconderlatenciaiomultiprocessadores}{24}
 \beamer@slide {fig:multiplicacaomatrizes}{27}
 \beamer@slide {fig:multiplicacaomatrizes_CPUs}{28}
 \beamer@slide {speedup01}{30}
@@ -22,6 +24,6 @@
 \beamer@slide {fig:simd_fermi}{39}
 \beamer@slide {fig:mimd}{40}
 \beamer@slide {fig:pipeline_brinquedao}{41}
-\beamer@slide {fig:roteador}{44}
+\beamer@slide {fig:roteador}{46}
 \beamer@slide {fig:mensagempacoteflit}{48}
-\beamer@slide {fig:animais}{53}
+\beamer@slide {fig:animais}{52}
