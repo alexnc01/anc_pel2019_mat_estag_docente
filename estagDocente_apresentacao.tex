@@ -16,7 +16,7 @@
 \usetikzlibrary{positioning, calc}
 
 \title{Sobre Paralelismo e Redes Intra-chip}
-\author[Alexandre N. Cardoso]{\includegraphics[height=3.7cm]{figuras/Bolota2021}\\Alexandre N. Cardoso}
+\author[Alexandre N. Cardoso]{\includegraphics[height=3.7cm]{figuras/Bolota2021}\\Alexandre N. Cardoso\\{\scriptsize cardoso.alexandre@posgraduacao.uerj.br}}
 %\logo{}
 \date{Sexta-feira, 28.05.2021}
 \institute{Programa de Pós-Graduação em Engenharia Eletrônica\\ Linha de Pesquisa: Sistemas Inteligentes}
@@ -638,9 +638,9 @@ Provocação: o que acontece se $F_s = 1$? E se $F_s = 0$?
 
 \begin{frame}{Redes Intra-chip}
 
-{\Large Uma Rede Intra-chip é um subsistema de comunicação que permite interconectar diferentes blocos funcionais em um \textit{chip}\\
+{\Large Uma Rede Intra-chip é um subsistema de comunicação que permite interconectar diferentes blocos funcionais em um \textit{chip}.} \\
  \\
-Analogias com redes tradicionais de computadores são válidas.}
+Analogias com redes tradicionais de computadores são válidas.
 \end{frame}
 
 \begin{frame}{Sobre Redes Intra-chip - Vantagens}
@@ -722,14 +722,30 @@ Analogias com redes tradicionais de computadores são válidas.}
 	\end{tabular} 
 
 	\begin{center}
-		\scriptsize Alguns exemplos de topologias de redes de interconexão intra-chip \cite{Pasricha2008}
+		\scriptsize Alguns exemplos de topologias de redes intra-chip \cite{Pasricha2008}
 	\end{center}
 
 \end{frame}
 
 
 \begin{frame}{Redes Intra-chip - Nós x Recursos}
-content...
+\begin{figure}
+	\centering
+	\includegraphics[width=0.9\linewidth]{figuras/PEs_NoC_mesh_multiplosTiposPE}
+	\caption[Os PEs podem ser de tipos diversos]{Os PEs podem ser de tipos diversos}
+	\label{fig:pesnocmeshmultiplostipospe}
+\end{figure}
+
+\end{frame}
+
+\begin{frame}{Redes Intra-chip - Nós x Recursos}
+\begin{figure}
+	\centering
+	\includegraphics[width=0.9\linewidth]{figuras/PEs_NoC_mesh_AplicacoesETarefas}
+	\caption[Podemos alocar diferentes aplicações/tarefas ao longo da SoC]{Podemos alocar diferentes aplicações/tarefas ao longo da SoC}
+	\label{fig:pesnocmeshaplicacoesetarefas}
+\end{figure}
+
 \end{frame}
 
 
@@ -836,9 +852,10 @@ Provocação: qual animal seria o mais perigoso?
 
 \begin{frame}
 \begin{center}
-	\Large Obrigado \\
+	\includegraphics[height=0.3\textheight]{figuras/logo_uerj_cinza} \\
 	\vspace{0.5cm}
-	\includegraphics[height=0.3\textheight]{figuras/logo_uerj_cinza}
+	{\Large Obrigado} \\
+	{\scriptsize cardoso.alexandre@posgraduacao.uerj.br}
 \end{center}
 \end{frame}
 

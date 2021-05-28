@@ -7,6 +7,6 @@
 \beamer@subsectionintoc {1}{5}{Programa\IeC {\c c}\IeC {\~a}o Paralela}{21}{0}{1}
 \beamer@subsectionintoc {1}{6}{Taxonomia de Flynn}{36}{0}{1}
 \beamer@sectionintoc {2}{Sobre Redes Intra-chip}{42}{0}{2}
-\beamer@sectionintoc {3}{Demonstra\IeC {\c c}\IeC {\~a}o}{49}{0}{3}
-\beamer@sectionintoc {4}{Conclus\IeC {\~a}o}{50}{0}{4}
-\beamer@sectionintoc {5}{Para saber mais...}{51}{0}{5}
+\beamer@sectionintoc {3}{Demonstra\IeC {\c c}\IeC {\~a}o}{50}{0}{3}
+\beamer@sectionintoc {4}{Conclus\IeC {\~a}o}{51}{0}{4}
+\beamer@sectionintoc {5}{Para saber mais...}{52}{0}{5}

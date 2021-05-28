@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2019/dev/Debian) (preloaded format=pdflatex 2020.3.22)  28 MAY 2021 01:12
+This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2019/dev/Debian) (preloaded format=pdflatex 2020.3.22)  28 MAY 2021 09:19
 entering extended mode
  \write18 enabled.
  %&-line parsing enabled.
@@ -960,6 +960,10 @@ File: tikzlibrarycalc.code.tex 2019/02/02 v3.1.1 (3.1.1)
 
 Package hyperref Warning: Token not allowed in a PDF string (PDFDocEncoding):
 (hyperref)                removing `\new@ifnextchar' on input line 19.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (PDFDocEncoding):
+(hyperref)                removing `\\' on input line 19.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (PDFDocEncoding):
@@ -2465,45 +2469,63 @@ a2010/arch_Torus_cyan.png> <./figuras/Pasricha2010/arch_FoldedTorus_cyan.png> <
 cedMesh_magenta.png> <./figuras/Pasricha2010/arch_HybridMeshRing_magenta.png> <
 ./figuras/Pasricha2010/arch_FatTree_yellow.png> <./figuras/Pasricha2010/arch_Bu
 tterfly_yellow.png> <./figuras/Pasricha2010/arch_Clos_yellow.png> <./figuras/Pa
-sricha2010/arch_Benes_yellow.png>] [45
+sricha2010/arch_Benes_yellow.png>]
+<figuras/PEs_NoC_mesh_multiplosTiposPE.png, id=1903, 558.888pt x 284.9847pt>
+File: figuras/PEs_NoC_mesh_multiplosTiposPE.png Graphic file (type png)
+<use figuras/PEs_NoC_mesh_multiplosTiposPE.png>
+Package pdftex.def Info: figuras/PEs_NoC_mesh_multiplosTiposPE.png  used on inp
+ut line 739.
+(pdftex.def)             Requested size: 261.66658pt x 133.42969pt.
+ [45
 
-]
+ <./figuras/PEs_NoC_mesh_multiplosTiposPE.png>]
+<figuras/PEs_NoC_mesh_AplicacoesETarefas.png, id=1944, 516.0078pt x 284.9847pt>
+
+File: figuras/PEs_NoC_mesh_AplicacoesETarefas.png Graphic file (type png)
+<use figuras/PEs_NoC_mesh_AplicacoesETarefas.png>
+Package pdftex.def Info: figuras/PEs_NoC_mesh_AplicacoesETarefas.png  used on i
+nput line 749.
+(pdftex.def)             Requested size: 261.66658pt x 144.51405pt.
+ [46
+
+ <./figuras/PEs_NoC_mesh_AplicacoesETarefas.png>]
 File: figuras/PE.png Graphic file (type png)
 <use figuras/PE.png>
-Package pdftex.def Info: figuras/PE.png  used on input line 746.
+Package pdftex.def Info: figuras/PE.png  used on input line 762.
 (pdftex.def)             Requested size: 130.83328pt x 91.96664pt.
-<figuras/Pasricha2010/ElementoRoteador_detalhe.png, id=1939, 325.4559pt x 284.9
+<figuras/Pasricha2010/ElementoRoteador_detalhe.png, id=1985, 325.4559pt x 284.9
 847pt>
 File: figuras/Pasricha2010/ElementoRoteador_detalhe.png Graphic file (type png)
 
 <use figuras/Pasricha2010/ElementoRoteador_detalhe.png>
 Package pdftex.def Info: figuras/Pasricha2010/ElementoRoteador_detalhe.png  use
-d on input line 746.
+d on input line 762.
 (pdftex.def)             Requested size: 130.83328pt x 114.56151pt.
- [46
+ [47
 
- <./figuras/Pasricha2010/ElementoRoteador_detalhe.png>] [47
+ <./figuras/Pasricha2010/ElementoRoteador_detalhe.png>] [48
 
 ]
-<figuras/MensagemPacoteFlit.png, id=2018, 258.34724pt x 284.9847pt>
+<figuras/MensagemPacoteFlit.png, id=2064, 258.34724pt x 284.9847pt>
 File: figuras/MensagemPacoteFlit.png Graphic file (type png)
 <use figuras/MensagemPacoteFlit.png>
-Package pdftex.def Info: figuras/MensagemPacoteFlit.png  used on input line 770
+Package pdftex.def Info: figuras/MensagemPacoteFlit.png  used on input line 786
 .
 (pdftex.def)             Requested size: 170.79747pt x 188.40181pt.
- [48
-
- <./figuras/MensagemPacoteFlit.png>]
-<figuras/Memphis.png, id=2061, 501.37312pt x 499.8675pt>
-File: figuras/Memphis.png Graphic file (type png)
-<use figuras/Memphis.png>
-Package pdftex.def Info: figuras/Memphis.png  used on input line 784.
-(pdftex.def)             Requested size: 174.44734pt x 173.92654pt.
  [49
 
- <./figuras/Memphis.png>] [50
+ <./figuras/MensagemPacoteFlit.png>]
+<figuras/Memphis.png, id=2108, 501.37312pt x 499.8675pt>
+File: figuras/Memphis.png Graphic file (type png)
+<use figuras/Memphis.png>
+Package pdftex.def Info: figuras/Memphis.png  used on input line 800.
+(pdftex.def)             Requested size: 174.44734pt x 173.92654pt.
+ [50
 
-] (./estagDocente_apresentacao.bbl) [51
+ <./figuras/Memphis.png>] [51
+
+] (./estagDocente_apresentacao.bbl)
+[52
 
  </usr/share/texlive/texmf-dist/tex/latex/beamer/beamericonarticle.pdf>]
 File: figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlif
@@ -2511,27 +2533,27 @@ e.jpg Graphic file (type jpg)
 <use figuras/bison-european-bison-animal-large-wild-anger-bull-animals-wildlife
 .jpg>
 Package pdftex.def Info: figuras/bison-european-bison-animal-large-wild-anger-b
-ull-animals-wildlife.jpg  used on input line 835.
+ull-animals-wildlife.jpg  used on input line 851.
 (pdftex.def)             Requested size: 142.46548pt x 95.3531pt.
 File: figuras/bees-4954665_960_720.jpg Graphic file (type jpg)
 <use figuras/bees-4954665_960_720.jpg>
 Package pdftex.def Info: figuras/bees-4954665_960_720.jpg  used on input line 8
-35.
+51.
 (pdftex.def)             Requested size: 142.46548pt x 94.97372pt.
 pdfTeX warning (ext4): destination with the same identifier (name{fig:animais})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.835 \end{frame}
-                  [52
+l.851 \end{frame}
+                  [53
 
 ]
-<figuras/logo_uerj_cinza.png, id=2222, 292.4526pt x 321.8424pt>
+<figuras/logo_uerj_cinza.png, id=2268, 292.4526pt x 321.8424pt>
 File: figuras/logo_uerj_cinza.png Graphic file (type png)
 <use figuras/logo_uerj_cinza.png>
-Package pdftex.def Info: figuras/logo_uerj_cinza.png  used on input line 843.
+Package pdftex.def Info: figuras/logo_uerj_cinza.png  used on input line 860.
 (pdftex.def)             Requested size: 73.37178pt x 80.7448pt.
- [53
+ [54
 
  <./figuras/logo_uerj_cinza.png>]
 \tf@nav=\write9
@@ -2543,12 +2565,12 @@ Package pdftex.def Info: figuras/logo_uerj_cinza.png  used on input line 843.
 \tf@snm=\write11
 \openout11 = `estagDocente_apresentacao.snm'.
 
-Package atveryend Info: Empty hook `BeforeClearDocument' on input line 856.
-Package atveryend Info: Empty hook `AfterLastShipout' on input line 856.
+Package atveryend Info: Empty hook `BeforeClearDocument' on input line 873.
+Package atveryend Info: Empty hook `AfterLastShipout' on input line 873.
 
 (./estagDocente_apresentacao.aux)
-Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 856.
-Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 856.
+Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 873.
+Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 873.
 Package rerunfilecheck Info: File `estagDocente_apresentacao.out' has not chang
 ed.
 (rerunfilecheck)             Checksum: 017EE11A89EA9D38B661C51A20DF93CB;759.
@@ -2561,10 +2583,10 @@ LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 24793 strings out of 492615
- 492449 string characters out of 6131390
- 618113 words of memory out of 5000000
- 27921 multiletter control sequences out of 15000+600000
+ 24811 strings out of 492615
+ 493056 string characters out of 6131390
+ 618388 words of memory out of 5000000
+ 27933 multiletter control sequences out of 15000+600000
  21468 words of font info for 77 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  56i,16n,94p,811b,624s stack positions out of 5000i,500n,10000p,200000b,80000s
@@ -2578,10 +2600,10 @@ nts/type1/public/amsfonts/cm/cmssi12.pfb></usr/share/texlive/texmf-dist/fonts/t
 ype1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/p
 ublic/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/a
 msfonts/cm/cmsy9.pfb>
-Output written on estagDocente_apresentacao.pdf (53 pages, 6627733 bytes).
+Output written on estagDocente_apresentacao.pdf (54 pages, 7123849 bytes).
 PDF statistics:
- 2331 PDF objects out of 2487 (max. 8388607)
- 2143 compressed objects within 22 object streams
- 151 named destinations out of 1000 (max. 500000)
- 374 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 2377 PDF objects out of 2487 (max. 8388607)
+ 2184 compressed objects within 22 object streams
+ 155 named destinations out of 1000 (max. 500000)
+ 384 words of extra memory for PDF output out of 10000 (max. 10000000)
 
